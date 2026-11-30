@@ -2,13 +2,16 @@ export interface Data {
     achievements: Achievement[];
     activityrewards: ActivityReward[];
     alienRerollChances: AlienReRollChance[];
+    allianceBattlegroundAreaTypeSpawns: allianceBattlegroundAreaTypeSpawns[];
     allianceBattleGroundDungeons: AllianceBattleGroundDungeon[];
     allianceBattleGroundMaps: AllianceBattleGroundMap[];
+    allianceBattleGroundPhaseTriggers: allianceBattleGroundPhaseTriggers[];
     allianceBattleGroundPreBuiltCastles: AllianceBattleGroundPreBuiltCastle[];
     allianceBattleGroundRankRewards: AllianceBattleGroundRankReward[];
     allianceBattleGroundScorings: AllianceBattleGroundScoring[];
     allianceBattleGroundSettings: AllianceBattleGroundSetting[];
     alliancebuffs: AllianceBuff[];
+    allianceCitadels: allianceCitadels[];
     allianceCoatColors: AllianceCoatColor[];
     allianceCoatLayouts: AllianceCoatLayout[];
     alliancefameranks: AllianceFameRank[];
@@ -198,6 +201,7 @@ export interface Data {
     relicTypes: RelicType[];
     rerollCosts: ReRollCost[];
     researches: Research[];
+    resourceCamps: resourceCamps[];
     resources: Resource[];
     rewardBags: RewardBag[];
     rewards: Reward[];
@@ -235,6 +239,8 @@ export interface Data {
     tmaps: TMap[];
     toolCategories: ToolCategory[];
     townsfolks: Townsfolk[];
+    trades: trades[];
+    tradingCamps: tradingCamps[];
     units: Unit[];
     version: Version;
     versionInfo: VersionInfo;
@@ -284,6 +290,14 @@ export interface AlienReRollChance {
     "isSoftCurrency"?: number;
 }
 
+export interface allianceBattlegroundAreaTypeSpawns {
+    "allianceBattlegroundAreaTypeSpawnID": number;
+    "resourceCampID"?: number;
+    "tradingCampID"?: number;
+    "x": number;
+    "y": number;
+}
+
 export interface AllianceBattleGroundDungeon {
     "allianceBattleGroundDungeonID": number;
     "allianceBattleGroundScoringID": number;
@@ -314,10 +328,22 @@ export interface AllianceBattleGroundMap {
     "name": string;
 }
 
+export interface allianceBattleGroundPhaseTriggers {
+    "allianceShare"?: number;
+    "citadelLevel"?: number;
+    "evaluationDelay"?: number;
+    "minAlliances"?: number;
+    "phaseTriggerID": number;
+    "timerOffset"?: number;
+    "type": number;
+    "warningLeadTime": number;
+}
+
 export interface AllianceBattleGroundPreBuiltCastle {
     "costC2"?: number;
     "preBuiltCastleID": number;
     "questsToFinish": string;
+    "startPlayerLegendLevel"?: number;
     "startPlayerLevel": number;
     "startResourceID": number;
 }
@@ -358,22 +384,31 @@ export interface AllianceBattleGroundSetting {
     "defenceTowerLossMalus"?: number;
     "defenceTowerLossMalusMax"?: number;
     "dialogStatisticIDs": string;
+    "effects"?: string;
+    "isBetaRun"?: number;
     "kingsTowerLandmarkID": number;
+    "lootableCurrencyIDs"?: string;
     "malusCurrencyID"?: number;
     "mapID": number;
     "maxAllianceSize": number;
+    "maxParticipatingAlliances"?: number;
     "metropolisLandmarkID": number;
+    "minLevelToSeeEvent"?: number;
+    "minimumRequiredBuildingWodIDs"?: string;
     "peaceDuration": number;
+    "phaseTriggerIDs"?: number | string;
     "playerRewardSetID": number;
-    "presetIDs": string;
-    "rewardSetID": number;
+    "presetIDs": number | string;
+    "rewardSetID"?: number;
     "scoringID": number;
     "settingID": number;
     "skinID": number;
     "startCurrencyAmount": number;
+    "statuettesVisualizationThresholds"?: string;
 }
 
 export interface AllianceBuff {
+    "allianceBattleGroundScoringIDs"?: number;
     "allianceBuffID": number;
     "allianceBuffSeriesID": number;
     "availableInAllianceFunds"?: number;
@@ -381,6 +416,7 @@ export interface AllianceBuff {
     "costBastionDoubloon"?: number;
     "costC1"?: number;
     "costC2"?: number;
+    "costCaravanIngot"?: number;
     "costFuryDoubloon"?: number;
     "costLegendaryRiftCoin"?: number;
     "costRampartDoubloon"?: number;
@@ -401,6 +437,27 @@ export interface AllianceBuff {
     "level": number;
     "maxLevel": number;
     "requiredBuffID"?: number;
+}
+
+export interface allianceCitadels {
+    "allianceCitadelID": number;
+    "costAncientJadeStatuette": number;
+    "courtyardSize": number;
+    "earlyConversionRatio": number;
+    "exposedStatuettesPercentage": number;
+    "gateBonus": number;
+    "gateLevel": number;
+    "guards": number;
+    "keepLevel": number;
+    "level": number;
+    "moatBonus": number;
+    "moatLevel": number;
+    "protectionModeDuration"?: number;
+    "radius": number;
+    "scatterWeights": number | string;
+    "unitWallCount": number;
+    "wallBonus": number;
+    "wallLevel": number;
 }
 
 export interface AllianceCoatColor {
@@ -703,6 +760,7 @@ export interface Building {
     "costGoldToken"?: number;
     "costImperialDucat"?: number;
     "costIron"?: number;
+    "costJadeStone"?: number;
     "costKhanMedal"?: number;
     "costKhanTablet"?: number;
     "costLegendaryMaterial"?: number;
@@ -890,6 +948,7 @@ export interface ConstructionItemRecipe {
     "costEpicCobblestone"?: number;
     "costEpicPreciousmetals"?: number;
     "costEpicResin"?: number;
+    "costJadeStone"?: number;
     "costLegendaryFabric"?: number;
     "costLegendaryMagmastone"?: number;
     "costLegendarySoulstone"?: number;
@@ -999,6 +1058,7 @@ export interface CraftingQueue {
 }
 
 export interface CraftingRecipe {
+    "allianceBattleGroundScoringIDs"?: number;
     "costC1"?: number;
     "costC2"?: number;
     "costCoal"?: number;
@@ -1010,11 +1070,14 @@ export interface CraftingRecipe {
     "costLegendaryMaterial"?: number;
     "costLegendaryToken"?: number;
     "costOil"?: number;
+    "costRawJadeite"?: number;
+    "costRawSilk"?: number;
     "costRefinedLumber"?: number;
     "costRefinedStone"?: number;
     "costSceatToken"?: number;
     "costSteel"?: number;
     "costStone"?: number;
+    "costVarnish"?: number;
     "costWood"?: number;
     "craftingDuration": number;
     "craftingRecipeId": number;
@@ -1043,6 +1106,7 @@ export interface Currency {
     "assetName": string;
     "crossplayID": number;
     "currencyID": number;
+    "currencySize"?: number;
 }
 
 export interface CurrencyBooster {
@@ -1747,6 +1811,7 @@ export interface GachaEvent {
     "costCarnivalMask"?: number;
     "costFrozenCarrot"?: number;
     "costHollowMoonEgg"?: number;
+    "costJadeGachaToken"?: number;
     "costLuckySlice"?: number;
     "costMerchantsKey"?: number;
     "costOrange"?: number;
@@ -1801,7 +1866,7 @@ export interface Gem {
     "setID"?: number;
     "starLevel"?: number;
     "starRarity"?: number;
-    "triggerChance": number;
+    "triggerChance"?: number;
     "wearerID": number;
 }
 
@@ -2499,6 +2564,7 @@ export interface Package {
     "addHollowMoonEgg"?: number;
     "addImperialPatronageCharter"?: number;
     "addInfluenceBooster"?: number;
+    "addJadeGachaToken"?: number;
     "addKhanTablet"?: number;
     "addKnightToken"?: number;
     "addLegendaryBoosterConsumable"?: number;
@@ -2564,6 +2630,7 @@ export interface Package {
     "constructionItemID"?: number;
     "cost1MinSkip"?: number;
     "costAnniversaryToken"?: number;
+    "costCaravanIngot"?: number;
     "costDecoDust"?: number;
     "costDragonriderLTPEToken"?: number;
     "costFusionCurrency"?: number;
@@ -2780,12 +2847,16 @@ export interface Property {
 export interface Quest {
     "add10MinSkip"?: number;
     "add30MinSkip"?: number;
+    "add5HourSkip"?: number;
     "add60MinSkip"?: number;
     "addApprenticeToken"?: number;
     "addBaronAdvisorToken"?: number;
+    "addCaravanIngot"?: number;
     "addDecoCatalyst4"?: number;
     "addDecoDust"?: number;
     "addFusionCurrency"?: number;
+    "addJadeBlades"?: number;
+    "addJadeGachaToken"?: number;
     "addLuckyWheelTicket"?: number;
     "addRelicFragment"?: number;
     "aquamarine"?: number;
@@ -3026,6 +3097,32 @@ export interface Research {
     "y"?: number;
 }
 
+export interface resourceCamps {
+    "allianceBattleGroundScoringID": number;
+    "cooldownSeconds": number;
+    "defStrength": number;
+    "defenceUnits": string;
+    "dungeonNPToolStacks": number;
+    "dungeonPToolStacks": number;
+    "gateBonus": number;
+    "guards": number;
+    "level": number;
+    "lootBoxTombolaID": number;
+    "lootPoolCapacity": number;
+    "lootPoolCurrencyID": number;
+    "lootPoolCurrencyMultiplier": string;
+    "lootPoolMultiplier": number;
+    "lordID": number;
+    "name": string;
+    "resourceCampID": number;
+    "resourceCampTypeID": number;
+    "scope": number;
+    "speedMultiplier": number;
+    "travelCostMultiplier": number;
+    "unitWallCount": number;
+    "wallBonus": number;
+}
+
 export interface Resource {
     "JSONKey": string;
     "crossplayID": number;
@@ -3073,6 +3170,7 @@ export interface Reward {
     "addAshiraToken"?: number;
     "addBarinToken"?: number;
     "addBastionDoubloon"?: number;
+    "addCaravanIngot"?: number;
     "addCarnivalMask"?: number;
     "addCastlePassageToken"?: number;
     "addCommonStraw"?: number;
@@ -3137,6 +3235,10 @@ export interface Reward {
     "addHollowMoonEgg"?: number;
     "addIceLTPEToken"?: number;
     "addImperialDucat"?: number;
+    "addJadeArrowheads"?: number;
+    "addJadeBlades"?: number;
+    "addJadeGachaToken"?: number;
+    "addJadeStone"?: number;
     "addKaelrithToken"?: number;
     "addKhanMedal"?: number;
     "addKhanTablet"?: number;
@@ -3164,6 +3266,7 @@ export interface Reward {
     "addRefinedLumber"?: number;
     "addRefinedStone"?: number;
     "addRelicFragment"?: number;
+    "addRestoredJadeStatuette"?: number;
     "addRiftCoin"?: number;
     "addSaleDaysLuckyWheelTicket"?: number;
     "addSasakiToken"?: number;
@@ -3185,6 +3288,8 @@ export interface Reward {
     "addShardTom"?: number;
     "addShardToril"?: number;
     "addShardValenta"?: number;
+    "addSilkCoat"?: number;
+    "addSilkVeil"?: number;
     "addSilverToken"?: number;
     "addSoldierBiscuit"?: number;
     "addSpiritDoubloon"?: number;
@@ -3452,9 +3557,12 @@ export interface SpecialCamp {
 
 export interface StartResource {
     "currency1"?: number;
+    "equipmentIDs"?: string;
     "food": number;
+    "hiddenMead"?: number;
     "startResourceID": number;
     "stone"?: number;
+    "units"?: string;
     "wood"?: number;
 }
 
@@ -3643,6 +3751,36 @@ export interface Townsfolk {
     "type": string;
     "walkable": number;
     "wodID": number;
+}
+
+export interface trades {
+    "costJadeArrowheads"?: number;
+    "costJadeBlades"?: number;
+    "costRawJadeite"?: number;
+    "costRawSilk"?: number;
+    "costSilkCoat"?: number;
+    "costSilkVeil"?: number;
+    "costVarnish"?: number;
+    "lootCapacityCost": number;
+    "mainRewardID": number;
+    "resourceConsumed": number;
+    "secondaryRewardID": number;
+    "tradeGroupID": number;
+    "tradeID": number;
+}
+
+export interface tradingCamps {
+    "allianceBattleGroundScoringID": number;
+    "cooldownSeconds": number;
+    "level": number;
+    "maxArmySize": number;
+    "name": string;
+    "resourceLimit": number;
+    "speedMultiplier": number;
+    "tradeGroupID": number;
+    "tradingCampID": number;
+    "tradingCampTypeID": number;
+    "travelCostMultiplier": number;
 }
 
 export interface Unit {

@@ -59232,6 +59232,4326 @@
     "shares": 100
   },
   {
+    "entryID": 8501,
+    "crossplayID": 8501,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24524,
+    "shares": 3700
+  },
+  {
+    "entryID": 8502,
+    "crossplayID": 8502,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24525,
+    "shares": 3700
+  },
+  {
+    "entryID": 8503,
+    "crossplayID": 8503,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24526,
+    "shares": 3700
+  },
+  {
+    "entryID": 8504,
+    "crossplayID": 8504,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24527,
+    "shares": 3700
+  },
+  {
+    "entryID": 8505,
+    "crossplayID": 8505,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24528,
+    "shares": 3700
+  },
+  {
+    "entryID": 8506,
+    "crossplayID": 8506,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24529,
+    "shares": 3700
+  },
+  {
+    "entryID": 8507,
+    "crossplayID": 8507,
+    "tombolaID": 220,
+    "rewardCategory": 3,
+    "rewardIDs": 24530,
+    "shares": 1000
+  },
+  {
+    "entryID": 8508,
+    "crossplayID": 8508,
+    "tombolaID": 220,
+    "rewardCategory": 3,
+    "rewardIDs": 24531,
+    "shares": 1000
+  },
+  {
+    "entryID": 8509,
+    "crossplayID": 8509,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24532,
+    "shares": 2000
+  },
+  {
+    "entryID": 8510,
+    "crossplayID": 8510,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24533,
+    "shares": 2000
+  },
+  {
+    "entryID": 8511,
+    "crossplayID": 8511,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24534,
+    "shares": 14400
+  },
+  {
+    "entryID": 8512,
+    "crossplayID": 8512,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24535,
+    "shares": 14400
+  },
+  {
+    "entryID": 8513,
+    "crossplayID": 8513,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24536,
+    "shares": 14400
+  },
+  {
+    "entryID": 8514,
+    "crossplayID": 8514,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24537,
+    "shares": 4300
+  },
+  {
+    "entryID": 8515,
+    "crossplayID": 8515,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24538,
+    "shares": 4300
+  },
+  {
+    "entryID": 8516,
+    "crossplayID": 8516,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24539,
+    "shares": 4300
+  },
+  {
+    "entryID": 8517,
+    "crossplayID": 8517,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24540,
+    "shares": 6000
+  },
+  {
+    "entryID": 8518,
+    "crossplayID": 8518,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24541,
+    "shares": 8000
+  },
+  {
+    "entryID": 8519,
+    "crossplayID": 8519,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24542,
+    "shares": 6000
+  },
+  {
+    "entryID": 8520,
+    "crossplayID": 8520,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24543,
+    "shares": 11000
+  },
+  {
+    "entryID": 8521,
+    "crossplayID": 8521,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24544,
+    "shares": 11000
+  },
+  {
+    "entryID": 8522,
+    "crossplayID": 8522,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24545,
+    "shares": 11000
+  },
+  {
+    "entryID": 8523,
+    "crossplayID": 8523,
+    "tombolaID": 220,
+    "rewardCategory": 1,
+    "rewardIDs": 24546,
+    "shares": 11000
+  },
+  {
+    "entryID": 8524,
+    "crossplayID": 8524,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24547,
+    "shares": 9100
+  },
+  {
+    "entryID": 8525,
+    "crossplayID": 8525,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24548,
+    "shares": 9100
+  },
+  {
+    "entryID": 8526,
+    "crossplayID": 8526,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24549,
+    "shares": 9100
+  },
+  {
+    "entryID": 8527,
+    "crossplayID": 8527,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24550,
+    "shares": 9100
+  },
+  {
+    "entryID": 8528,
+    "crossplayID": 8528,
+    "tombolaID": 220,
+    "rewardCategory": 2,
+    "rewardIDs": 24551,
+    "shares": 15600
+  },
+  {
+    "entryID": 8529,
+    "crossplayID": 8529,
+    "tombolaID": 221,
+    "rewardCategory": 2,
+    "rewardIDs": 24524,
+    "shares": 3000
+  },
+  {
+    "entryID": 8530,
+    "crossplayID": 8530,
+    "tombolaID": 221,
+    "rewardCategory": 2,
+    "rewardIDs": 24525,
+    "shares": 3000
+  },
+  {
+    "entryID": 8531,
+    "crossplayID": 8531,
+    "tombolaID": 221,
+    "rewardCategory": 2,
+    "rewardIDs": 24526,
+    "shares": 3000
+  },
+  {
+    "entryID": 8532,
+    "crossplayID": 8532,
+    "tombolaID": 221,
+    "rewardCategory": 2,
+    "rewardIDs": 24527,
+    "shares": 3000
+  },
+  {
+    "entryID": 8533,
+    "crossplayID": 8533,
+    "tombolaID": 221,
+    "rewardCategory": 2,
+    "rewardIDs": 24528,
+    "shares": 3000
+  },
+  {
+    "entryID": 8534,
+    "crossplayID": 8534,
+    "tombolaID": 221,
+    "rewardCategory": 2,
+    "rewardIDs": 24529,
+    "shares": 3000
+  },
+  {
+    "entryID": 8535,
+    "crossplayID": 8535,
+    "tombolaID": 221,
+    "rewardCategory": 3,
+    "rewardIDs": 24530,
+    "shares": 1000
+  },
+  {
+    "entryID": 8536,
+    "crossplayID": 8536,
+    "tombolaID": 221,
+    "rewardCategory": 3,
+    "rewardIDs": 24531,
+    "shares": 1000
+  },
+  {
+    "entryID": 8537,
+    "crossplayID": 8537,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24524,
+    "shares": 22700
+  },
+  {
+    "entryID": 8538,
+    "crossplayID": 8538,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24525,
+    "shares": 22700
+  },
+  {
+    "entryID": 8539,
+    "crossplayID": 8539,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24526,
+    "shares": 22700
+  },
+  {
+    "entryID": 8540,
+    "crossplayID": 8540,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24527,
+    "shares": 22700
+  },
+  {
+    "entryID": 8541,
+    "crossplayID": 8541,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24528,
+    "shares": 22700
+  },
+  {
+    "entryID": 8542,
+    "crossplayID": 8542,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24529,
+    "shares": 22700
+  },
+  {
+    "entryID": 8543,
+    "crossplayID": 8543,
+    "tombolaID": 222,
+    "rewardCategory": 3,
+    "rewardIDs": 24530,
+    "shares": 10000
+  },
+  {
+    "entryID": 8544,
+    "crossplayID": 8544,
+    "tombolaID": 222,
+    "rewardCategory": 3,
+    "rewardIDs": 24531,
+    "shares": 10000
+  },
+  {
+    "entryID": 8545,
+    "crossplayID": 8545,
+    "tombolaID": 222,
+    "rewardCategory": 4,
+    "rewardIDs": 24552,
+    "shares": 1000
+  },
+  {
+    "entryID": 8546,
+    "crossplayID": 8546,
+    "tombolaID": 222,
+    "rewardCategory": 4,
+    "rewardIDs": 24553,
+    "shares": 3000
+  },
+  {
+    "entryID": 8547,
+    "crossplayID": 8547,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24554,
+    "shares": 3000
+  },
+  {
+    "entryID": 8548,
+    "crossplayID": 8548,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24555,
+    "shares": 3000
+  },
+  {
+    "entryID": 8549,
+    "crossplayID": 8549,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24556,
+    "shares": 3000
+  },
+  {
+    "entryID": 8550,
+    "crossplayID": 8550,
+    "tombolaID": 222,
+    "rewardCategory": 3,
+    "rewardIDs": 24557,
+    "shares": 3000
+  },
+  {
+    "entryID": 8551,
+    "crossplayID": 8551,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24533,
+    "shares": 8000
+  },
+  {
+    "entryID": 8552,
+    "crossplayID": 8552,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24558,
+    "shares": 8000
+  },
+  {
+    "entryID": 8553,
+    "crossplayID": 8553,
+    "tombolaID": 222,
+    "rewardCategory": 3,
+    "rewardIDs": 24559,
+    "shares": 8000
+  },
+  {
+    "entryID": 8554,
+    "crossplayID": 8554,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24560,
+    "shares": 38600
+  },
+  {
+    "entryID": 8555,
+    "crossplayID": 8555,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24561,
+    "shares": 38600
+  },
+  {
+    "entryID": 8556,
+    "crossplayID": 8556,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24562,
+    "shares": 38600
+  },
+  {
+    "entryID": 8557,
+    "crossplayID": 8557,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24563,
+    "shares": 23200
+  },
+  {
+    "entryID": 8558,
+    "crossplayID": 8558,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24564,
+    "shares": 23200
+  },
+  {
+    "entryID": 8559,
+    "crossplayID": 8559,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24565,
+    "shares": 23200
+  },
+  {
+    "entryID": 8560,
+    "crossplayID": 8560,
+    "tombolaID": 222,
+    "rewardCategory": 3,
+    "rewardIDs": 24566,
+    "shares": 11600
+  },
+  {
+    "entryID": 8561,
+    "crossplayID": 8561,
+    "tombolaID": 222,
+    "rewardCategory": 3,
+    "rewardIDs": 24567,
+    "shares": 11600
+  },
+  {
+    "entryID": 8562,
+    "crossplayID": 8562,
+    "tombolaID": 222,
+    "rewardCategory": 3,
+    "rewardIDs": 24568,
+    "shares": 11600
+  },
+  {
+    "entryID": 8563,
+    "crossplayID": 8563,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24542,
+    "shares": 56000
+  },
+  {
+    "entryID": 8564,
+    "crossplayID": 8564,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24569,
+    "shares": 56000
+  },
+  {
+    "entryID": 8565,
+    "crossplayID": 8565,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24543,
+    "shares": 36000
+  },
+  {
+    "entryID": 8566,
+    "crossplayID": 8566,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24544,
+    "shares": 36000
+  },
+  {
+    "entryID": 8567,
+    "crossplayID": 8567,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24545,
+    "shares": 36000
+  },
+  {
+    "entryID": 8568,
+    "crossplayID": 8568,
+    "tombolaID": 222,
+    "rewardCategory": 1,
+    "rewardIDs": 24546,
+    "shares": 36000
+  },
+  {
+    "entryID": 8569,
+    "crossplayID": 8569,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24570,
+    "shares": 22400
+  },
+  {
+    "entryID": 8570,
+    "crossplayID": 8570,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24571,
+    "shares": 22400
+  },
+  {
+    "entryID": 8571,
+    "crossplayID": 8571,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24572,
+    "shares": 22400
+  },
+  {
+    "entryID": 8572,
+    "crossplayID": 8572,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24573,
+    "shares": 22400
+  },
+  {
+    "entryID": 8573,
+    "crossplayID": 8573,
+    "tombolaID": 222,
+    "rewardCategory": 2,
+    "rewardIDs": 24574,
+    "shares": 38400
+  },
+  {
+    "entryID": 8574,
+    "crossplayID": 8574,
+    "tombolaID": 223,
+    "rewardCategory": 3,
+    "rewardIDs": 24530,
+    "shares": 11300
+  },
+  {
+    "entryID": 8575,
+    "crossplayID": 8575,
+    "tombolaID": 223,
+    "rewardCategory": 3,
+    "rewardIDs": 24531,
+    "shares": 11300
+  },
+  {
+    "entryID": 8576,
+    "crossplayID": 8576,
+    "tombolaID": 223,
+    "rewardCategory": 4,
+    "rewardIDs": 24552,
+    "shares": 1000
+  },
+  {
+    "entryID": 8577,
+    "crossplayID": 8577,
+    "tombolaID": 223,
+    "rewardCategory": 4,
+    "rewardIDs": 24553,
+    "shares": 3000
+  },
+  {
+    "entryID": 8578,
+    "crossplayID": 8578,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24524,
+    "shares": 6300
+  },
+  {
+    "entryID": 8579,
+    "crossplayID": 8579,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24525,
+    "shares": 6300
+  },
+  {
+    "entryID": 8580,
+    "crossplayID": 8580,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24526,
+    "shares": 6300
+  },
+  {
+    "entryID": 8581,
+    "crossplayID": 8581,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24527,
+    "shares": 6300
+  },
+  {
+    "entryID": 8582,
+    "crossplayID": 8582,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24528,
+    "shares": 6300
+  },
+  {
+    "entryID": 8583,
+    "crossplayID": 8583,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24529,
+    "shares": 6300
+  },
+  {
+    "entryID": 8584,
+    "crossplayID": 8584,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24575,
+    "shares": 6300
+  },
+  {
+    "entryID": 8585,
+    "crossplayID": 8585,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24576,
+    "shares": 6300
+  },
+  {
+    "entryID": 8586,
+    "crossplayID": 8586,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24577,
+    "shares": 6300
+  },
+  {
+    "entryID": 8587,
+    "crossplayID": 8587,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24578,
+    "shares": 6300
+  },
+  {
+    "entryID": 8588,
+    "crossplayID": 8588,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24530,
+    "shares": 8300
+  },
+  {
+    "entryID": 8589,
+    "crossplayID": 8589,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24531,
+    "shares": 8300
+  },
+  {
+    "entryID": 8590,
+    "crossplayID": 8590,
+    "tombolaID": 224,
+    "rewardCategory": 4,
+    "rewardIDs": 24552,
+    "shares": 3300
+  },
+  {
+    "entryID": 8591,
+    "crossplayID": 8591,
+    "tombolaID": 224,
+    "rewardCategory": 4,
+    "rewardIDs": 24579,
+    "shares": 3300
+  },
+  {
+    "entryID": 8592,
+    "crossplayID": 8592,
+    "tombolaID": 224,
+    "rewardCategory": 4,
+    "rewardIDs": 24580,
+    "shares": 3300
+  },
+  {
+    "entryID": 8593,
+    "crossplayID": 8593,
+    "tombolaID": 224,
+    "rewardCategory": 4,
+    "rewardIDs": 24581,
+    "shares": 3300
+  },
+  {
+    "entryID": 8594,
+    "crossplayID": 8594,
+    "tombolaID": 224,
+    "rewardCategory": 4,
+    "rewardIDs": 24553,
+    "shares": 6700
+  },
+  {
+    "entryID": 8595,
+    "crossplayID": 8595,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24554,
+    "shares": 1700
+  },
+  {
+    "entryID": 8596,
+    "crossplayID": 8596,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24555,
+    "shares": 1700
+  },
+  {
+    "entryID": 8597,
+    "crossplayID": 8597,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24556,
+    "shares": 1700
+  },
+  {
+    "entryID": 8598,
+    "crossplayID": 8598,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24557,
+    "shares": 1700
+  },
+  {
+    "entryID": 8599,
+    "crossplayID": 8599,
+    "tombolaID": 224,
+    "rewardCategory": 4,
+    "rewardIDs": 24582,
+    "shares": 1000
+  },
+  {
+    "entryID": 8600,
+    "crossplayID": 8600,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24583,
+    "shares": 1700
+  },
+  {
+    "entryID": 8601,
+    "crossplayID": 8601,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24584,
+    "shares": 1700
+  },
+  {
+    "entryID": 8602,
+    "crossplayID": 8602,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24585,
+    "shares": 1700
+  },
+  {
+    "entryID": 8603,
+    "crossplayID": 8603,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24586,
+    "shares": 1700
+  },
+  {
+    "entryID": 8604,
+    "crossplayID": 8604,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24587,
+    "shares": 1700
+  },
+  {
+    "entryID": 8605,
+    "crossplayID": 8605,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24588,
+    "shares": 1700
+  },
+  {
+    "entryID": 8606,
+    "crossplayID": 8606,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24589,
+    "shares": 8700
+  },
+  {
+    "entryID": 8607,
+    "crossplayID": 8607,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24590,
+    "shares": 8700
+  },
+  {
+    "entryID": 8608,
+    "crossplayID": 8608,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24591,
+    "shares": 8700
+  },
+  {
+    "entryID": 8609,
+    "crossplayID": 8609,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24592,
+    "shares": 8700
+  },
+  {
+    "entryID": 8610,
+    "crossplayID": 8610,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24593,
+    "shares": 4300
+  },
+  {
+    "entryID": 8611,
+    "crossplayID": 8611,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24594,
+    "shares": 10000
+  },
+  {
+    "entryID": 8612,
+    "crossplayID": 8612,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24595,
+    "shares": 5000
+  },
+  {
+    "entryID": 8613,
+    "crossplayID": 8613,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24596,
+    "shares": 5000
+  },
+  {
+    "entryID": 8614,
+    "crossplayID": 8614,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24597,
+    "shares": 14300
+  },
+  {
+    "entryID": 8615,
+    "crossplayID": 8615,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24598,
+    "shares": 14300
+  },
+  {
+    "entryID": 8616,
+    "crossplayID": 8616,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24599,
+    "shares": 14300
+  },
+  {
+    "entryID": 8617,
+    "crossplayID": 8617,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24600,
+    "shares": 14300
+  },
+  {
+    "entryID": 8618,
+    "crossplayID": 8618,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24601,
+    "shares": 14300
+  },
+  {
+    "entryID": 8619,
+    "crossplayID": 8619,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24602,
+    "shares": 14300
+  },
+  {
+    "entryID": 8620,
+    "crossplayID": 8620,
+    "tombolaID": 224,
+    "rewardCategory": 3,
+    "rewardIDs": 24603,
+    "shares": 1100
+  },
+  {
+    "entryID": 8621,
+    "crossplayID": 8621,
+    "tombolaID": 224,
+    "rewardCategory": 1,
+    "rewardIDs": 24569,
+    "shares": 18300
+  },
+  {
+    "entryID": 8622,
+    "crossplayID": 8622,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24604,
+    "shares": 18300
+  },
+  {
+    "entryID": 8623,
+    "crossplayID": 8623,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24605,
+    "shares": 8400
+  },
+  {
+    "entryID": 8624,
+    "crossplayID": 8624,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24606,
+    "shares": 8400
+  },
+  {
+    "entryID": 8625,
+    "crossplayID": 8625,
+    "tombolaID": 224,
+    "rewardCategory": 2,
+    "rewardIDs": 24607,
+    "shares": 8400
+  },
+  {
+    "entryID": 8626,
+    "crossplayID": 8626,
+    "tombolaID": 224,
+    "rewardCategory": 1,
+    "rewardIDs": 24608,
+    "shares": 8400
+  },
+  {
+    "entryID": 8627,
+    "crossplayID": 8627,
+    "tombolaID": 225,
+    "rewardCategory": 4,
+    "rewardIDs": 24609,
+    "shares": 1000
+  },
+  {
+    "entryID": 8628,
+    "crossplayID": 8628,
+    "tombolaID": 225,
+    "rewardCategory": 4,
+    "rewardIDs": 24610,
+    "shares": 3000
+  },
+  {
+    "entryID": 8629,
+    "crossplayID": 8629,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24583,
+    "shares": 96000
+  },
+  {
+    "entryID": 8630,
+    "crossplayID": 8630,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24584,
+    "shares": 96000
+  },
+  {
+    "entryID": 8631,
+    "crossplayID": 8631,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24585,
+    "shares": 96000
+  },
+  {
+    "entryID": 8632,
+    "crossplayID": 8632,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24586,
+    "shares": 96000
+  },
+  {
+    "entryID": 8633,
+    "crossplayID": 8633,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24587,
+    "shares": 96000
+  },
+  {
+    "entryID": 8634,
+    "crossplayID": 8634,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24588,
+    "shares": 96000
+  },
+  {
+    "entryID": 8635,
+    "crossplayID": 8635,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24611,
+    "shares": 96000
+  },
+  {
+    "entryID": 8636,
+    "crossplayID": 8636,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24612,
+    "shares": 96000
+  },
+  {
+    "entryID": 8637,
+    "crossplayID": 8637,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24613,
+    "shares": 96000
+  },
+  {
+    "entryID": 8638,
+    "crossplayID": 8638,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24614,
+    "shares": 96000
+  },
+  {
+    "entryID": 8639,
+    "crossplayID": 8639,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24615,
+    "shares": 66700
+  },
+  {
+    "entryID": 8640,
+    "crossplayID": 8640,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24616,
+    "shares": 66700
+  },
+  {
+    "entryID": 8641,
+    "crossplayID": 8641,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24609,
+    "shares": 20000
+  },
+  {
+    "entryID": 8642,
+    "crossplayID": 8642,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24617,
+    "shares": 20000
+  },
+  {
+    "entryID": 8643,
+    "crossplayID": 8643,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24618,
+    "shares": 20000
+  },
+  {
+    "entryID": 8644,
+    "crossplayID": 8644,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24619,
+    "shares": 20000
+  },
+  {
+    "entryID": 8645,
+    "crossplayID": 8645,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24610,
+    "shares": 53300
+  },
+  {
+    "entryID": 8646,
+    "crossplayID": 8646,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24620,
+    "shares": 13300
+  },
+  {
+    "entryID": 8647,
+    "crossplayID": 8647,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24621,
+    "shares": 13300
+  },
+  {
+    "entryID": 8648,
+    "crossplayID": 8648,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24622,
+    "shares": 13300
+  },
+  {
+    "entryID": 8649,
+    "crossplayID": 8649,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24623,
+    "shares": 13300
+  },
+  {
+    "entryID": 8650,
+    "crossplayID": 8650,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24624,
+    "shares": 2700
+  },
+  {
+    "entryID": 8651,
+    "crossplayID": 8651,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24625,
+    "shares": 1800
+  },
+  {
+    "entryID": 8652,
+    "crossplayID": 8652,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24626,
+    "shares": 1800
+  },
+  {
+    "entryID": 8653,
+    "crossplayID": 8653,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24627,
+    "shares": 1800
+  },
+  {
+    "entryID": 8654,
+    "crossplayID": 8654,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24628,
+    "shares": 1800
+  },
+  {
+    "entryID": 8655,
+    "crossplayID": 8655,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24629,
+    "shares": 1800
+  },
+  {
+    "entryID": 8656,
+    "crossplayID": 8656,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24630,
+    "shares": 1800
+  },
+  {
+    "entryID": 8657,
+    "crossplayID": 8657,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24631,
+    "shares": 1000
+  },
+  {
+    "entryID": 8658,
+    "crossplayID": 8658,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24632,
+    "shares": 1000
+  },
+  {
+    "entryID": 8659,
+    "crossplayID": 8659,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24633,
+    "shares": 1000
+  },
+  {
+    "entryID": 8660,
+    "crossplayID": 8660,
+    "tombolaID": 226,
+    "rewardCategory": 4,
+    "rewardIDs": 24634,
+    "shares": 1000
+  },
+  {
+    "entryID": 8661,
+    "crossplayID": 8661,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24635,
+    "shares": 133300
+  },
+  {
+    "entryID": 8662,
+    "crossplayID": 8662,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24595,
+    "shares": 40000
+  },
+  {
+    "entryID": 8663,
+    "crossplayID": 8663,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24596,
+    "shares": 40000
+  },
+  {
+    "entryID": 8664,
+    "crossplayID": 8664,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24559,
+    "shares": 53300
+  },
+  {
+    "entryID": 8665,
+    "crossplayID": 8665,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24636,
+    "shares": 53300
+  },
+  {
+    "entryID": 8666,
+    "crossplayID": 8666,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24637,
+    "shares": 107100
+  },
+  {
+    "entryID": 8667,
+    "crossplayID": 8667,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24638,
+    "shares": 107100
+  },
+  {
+    "entryID": 8668,
+    "crossplayID": 8668,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24639,
+    "shares": 107100
+  },
+  {
+    "entryID": 8669,
+    "crossplayID": 8669,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24640,
+    "shares": 107100
+  },
+  {
+    "entryID": 8670,
+    "crossplayID": 8670,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24641,
+    "shares": 107100
+  },
+  {
+    "entryID": 8671,
+    "crossplayID": 8671,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24642,
+    "shares": 107100
+  },
+  {
+    "entryID": 8672,
+    "crossplayID": 8672,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24643,
+    "shares": 8000
+  },
+  {
+    "entryID": 8673,
+    "crossplayID": 8673,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24604,
+    "shares": 112600
+  },
+  {
+    "entryID": 8674,
+    "crossplayID": 8674,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24644,
+    "shares": 98500
+  },
+  {
+    "entryID": 8675,
+    "crossplayID": 8675,
+    "tombolaID": 226,
+    "rewardCategory": 3,
+    "rewardIDs": 24645,
+    "shares": 70400
+  },
+  {
+    "entryID": 8676,
+    "crossplayID": 8676,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24605,
+    "shares": 29300
+  },
+  {
+    "entryID": 8677,
+    "crossplayID": 8677,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24607,
+    "shares": 29300
+  },
+  {
+    "entryID": 8678,
+    "crossplayID": 8678,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24646,
+    "shares": 29300
+  },
+  {
+    "entryID": 8679,
+    "crossplayID": 8679,
+    "tombolaID": 226,
+    "rewardCategory": 2,
+    "rewardIDs": 24647,
+    "shares": 29300
+  },
+  {
+    "entryID": 8680,
+    "crossplayID": 8680,
+    "tombolaID": 227,
+    "rewardCategory": 3,
+    "rewardIDs": 24583,
+    "shares": 4300
+  },
+  {
+    "entryID": 8681,
+    "crossplayID": 8681,
+    "tombolaID": 227,
+    "rewardCategory": 3,
+    "rewardIDs": 24584,
+    "shares": 4300
+  },
+  {
+    "entryID": 8682,
+    "crossplayID": 8682,
+    "tombolaID": 227,
+    "rewardCategory": 3,
+    "rewardIDs": 24585,
+    "shares": 4300
+  },
+  {
+    "entryID": 8683,
+    "crossplayID": 8683,
+    "tombolaID": 227,
+    "rewardCategory": 3,
+    "rewardIDs": 24586,
+    "shares": 4300
+  },
+  {
+    "entryID": 8684,
+    "crossplayID": 8684,
+    "tombolaID": 227,
+    "rewardCategory": 3,
+    "rewardIDs": 24587,
+    "shares": 4300
+  },
+  {
+    "entryID": 8685,
+    "crossplayID": 8685,
+    "tombolaID": 227,
+    "rewardCategory": 3,
+    "rewardIDs": 24588,
+    "shares": 4300
+  },
+  {
+    "entryID": 8686,
+    "crossplayID": 8686,
+    "tombolaID": 227,
+    "rewardCategory": 3,
+    "rewardIDs": 24615,
+    "shares": 5000
+  },
+  {
+    "entryID": 8687,
+    "crossplayID": 8687,
+    "tombolaID": 227,
+    "rewardCategory": 3,
+    "rewardIDs": 24616,
+    "shares": 5000
+  },
+  {
+    "entryID": 8688,
+    "crossplayID": 8688,
+    "tombolaID": 227,
+    "rewardCategory": 4,
+    "rewardIDs": 24609,
+    "shares": 1000
+  },
+  {
+    "entryID": 8689,
+    "crossplayID": 8689,
+    "tombolaID": 227,
+    "rewardCategory": 4,
+    "rewardIDs": 24610,
+    "shares": 3000
+  },
+  {
+    "entryID": 8690,
+    "crossplayID": 8690,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24583,
+    "shares": 90000
+  },
+  {
+    "entryID": 8691,
+    "crossplayID": 8691,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24584,
+    "shares": 90000
+  },
+  {
+    "entryID": 8692,
+    "crossplayID": 8692,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24585,
+    "shares": 90000
+  },
+  {
+    "entryID": 8693,
+    "crossplayID": 8693,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24586,
+    "shares": 90000
+  },
+  {
+    "entryID": 8694,
+    "crossplayID": 8694,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24587,
+    "shares": 90000
+  },
+  {
+    "entryID": 8695,
+    "crossplayID": 8695,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24588,
+    "shares": 90000
+  },
+  {
+    "entryID": 8696,
+    "crossplayID": 8696,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24611,
+    "shares": 90000
+  },
+  {
+    "entryID": 8697,
+    "crossplayID": 8697,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24612,
+    "shares": 90000
+  },
+  {
+    "entryID": 8698,
+    "crossplayID": 8698,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24613,
+    "shares": 90000
+  },
+  {
+    "entryID": 8699,
+    "crossplayID": 8699,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24614,
+    "shares": 90000
+  },
+  {
+    "entryID": 8700,
+    "crossplayID": 8700,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24615,
+    "shares": 80000
+  },
+  {
+    "entryID": 8701,
+    "crossplayID": 8701,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24616,
+    "shares": 80000
+  },
+  {
+    "entryID": 8702,
+    "crossplayID": 8702,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24609,
+    "shares": 10000
+  },
+  {
+    "entryID": 8703,
+    "crossplayID": 8703,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24617,
+    "shares": 10000
+  },
+  {
+    "entryID": 8704,
+    "crossplayID": 8704,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24618,
+    "shares": 10000
+  },
+  {
+    "entryID": 8705,
+    "crossplayID": 8705,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24619,
+    "shares": 10000
+  },
+  {
+    "entryID": 8706,
+    "crossplayID": 8706,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24610,
+    "shares": 36000
+  },
+  {
+    "entryID": 8707,
+    "crossplayID": 8707,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24620,
+    "shares": 5000
+  },
+  {
+    "entryID": 8708,
+    "crossplayID": 8708,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24621,
+    "shares": 5000
+  },
+  {
+    "entryID": 8709,
+    "crossplayID": 8709,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24622,
+    "shares": 5000
+  },
+  {
+    "entryID": 8710,
+    "crossplayID": 8710,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24623,
+    "shares": 5000
+  },
+  {
+    "entryID": 8711,
+    "crossplayID": 8711,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24624,
+    "shares": 6000
+  },
+  {
+    "entryID": 8712,
+    "crossplayID": 8712,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24625,
+    "shares": 1500
+  },
+  {
+    "entryID": 8713,
+    "crossplayID": 8713,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24626,
+    "shares": 1500
+  },
+  {
+    "entryID": 8714,
+    "crossplayID": 8714,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24627,
+    "shares": 1500
+  },
+  {
+    "entryID": 8715,
+    "crossplayID": 8715,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24628,
+    "shares": 1500
+  },
+  {
+    "entryID": 8716,
+    "crossplayID": 8716,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24629,
+    "shares": 1500
+  },
+  {
+    "entryID": 8717,
+    "crossplayID": 8717,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24630,
+    "shares": 1500
+  },
+  {
+    "entryID": 8718,
+    "crossplayID": 8718,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24648,
+    "shares": 1500
+  },
+  {
+    "entryID": 8719,
+    "crossplayID": 8719,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24649,
+    "shares": 1500
+  },
+  {
+    "entryID": 8720,
+    "crossplayID": 8720,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24650,
+    "shares": 1500
+  },
+  {
+    "entryID": 8721,
+    "crossplayID": 8721,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24651,
+    "shares": 1500
+  },
+  {
+    "entryID": 8722,
+    "crossplayID": 8722,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24631,
+    "shares": 1500
+  },
+  {
+    "entryID": 8723,
+    "crossplayID": 8723,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24632,
+    "shares": 1500
+  },
+  {
+    "entryID": 8724,
+    "crossplayID": 8724,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24633,
+    "shares": 1500
+  },
+  {
+    "entryID": 8725,
+    "crossplayID": 8725,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24652,
+    "shares": 1500
+  },
+  {
+    "entryID": 8726,
+    "crossplayID": 8726,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24653,
+    "shares": 1500
+  },
+  {
+    "entryID": 8727,
+    "crossplayID": 8727,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24654,
+    "shares": 1500
+  },
+  {
+    "entryID": 8728,
+    "crossplayID": 8728,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24634,
+    "shares": 1500
+  },
+  {
+    "entryID": 8729,
+    "crossplayID": 8729,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24635,
+    "shares": 10000
+  },
+  {
+    "entryID": 8730,
+    "crossplayID": 8730,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24655,
+    "shares": 10000
+  },
+  {
+    "entryID": 8731,
+    "crossplayID": 8731,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24656,
+    "shares": 1000
+  },
+  {
+    "entryID": 8732,
+    "crossplayID": 8732,
+    "tombolaID": 228,
+    "rewardCategory": 4,
+    "rewardIDs": 24657,
+    "shares": 1000
+  },
+  {
+    "entryID": 8733,
+    "crossplayID": 8733,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24636,
+    "shares": 30000
+  },
+  {
+    "entryID": 8734,
+    "crossplayID": 8734,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24596,
+    "shares": 16000
+  },
+  {
+    "entryID": 8735,
+    "crossplayID": 8735,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24595,
+    "shares": 16000
+  },
+  {
+    "entryID": 8736,
+    "crossplayID": 8736,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24559,
+    "shares": 18000
+  },
+  {
+    "entryID": 8737,
+    "crossplayID": 8737,
+    "tombolaID": 228,
+    "rewardCategory": 2,
+    "rewardIDs": 24658,
+    "shares": 74400
+  },
+  {
+    "entryID": 8738,
+    "crossplayID": 8738,
+    "tombolaID": 228,
+    "rewardCategory": 2,
+    "rewardIDs": 24659,
+    "shares": 74400
+  },
+  {
+    "entryID": 8739,
+    "crossplayID": 8739,
+    "tombolaID": 228,
+    "rewardCategory": 2,
+    "rewardIDs": 24660,
+    "shares": 74400
+  },
+  {
+    "entryID": 8740,
+    "crossplayID": 8740,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24661,
+    "shares": 74400
+  },
+  {
+    "entryID": 8741,
+    "crossplayID": 8741,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24662,
+    "shares": 74400
+  },
+  {
+    "entryID": 8742,
+    "crossplayID": 8742,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24663,
+    "shares": 74400
+  },
+  {
+    "entryID": 8743,
+    "crossplayID": 8743,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24664,
+    "shares": 5600
+  },
+  {
+    "entryID": 8744,
+    "crossplayID": 8744,
+    "tombolaID": 228,
+    "rewardCategory": 2,
+    "rewardIDs": 24644,
+    "shares": 29500
+  },
+  {
+    "entryID": 8745,
+    "crossplayID": 8745,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24645,
+    "shares": 44300
+  },
+  {
+    "entryID": 8746,
+    "crossplayID": 8746,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24665,
+    "shares": 36900
+  },
+  {
+    "entryID": 8747,
+    "crossplayID": 8747,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24666,
+    "shares": 36900
+  },
+  {
+    "entryID": 8748,
+    "crossplayID": 8748,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24667,
+    "shares": 22200
+  },
+  {
+    "entryID": 8749,
+    "crossplayID": 8749,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24668,
+    "shares": 22200
+  },
+  {
+    "entryID": 8750,
+    "crossplayID": 8750,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24669,
+    "shares": 22200
+  },
+  {
+    "entryID": 8751,
+    "crossplayID": 8751,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24670,
+    "shares": 22200
+  },
+  {
+    "entryID": 8752,
+    "crossplayID": 8752,
+    "tombolaID": 228,
+    "rewardCategory": 3,
+    "rewardIDs": 24671,
+    "shares": 22200
+  },
+  {
+    "entryID": 8753,
+    "crossplayID": 8753,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24679,
+    "shares": 7300
+  },
+  {
+    "entryID": 8754,
+    "crossplayID": 8754,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24680,
+    "shares": 7300
+  },
+  {
+    "entryID": 8755,
+    "crossplayID": 8755,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24681,
+    "shares": 7300
+  },
+  {
+    "entryID": 8756,
+    "crossplayID": 8756,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24682,
+    "shares": 7300
+  },
+  {
+    "entryID": 8757,
+    "crossplayID": 8757,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24683,
+    "shares": 7300
+  },
+  {
+    "entryID": 8758,
+    "crossplayID": 8758,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24684,
+    "shares": 7300
+  },
+  {
+    "entryID": 8759,
+    "crossplayID": 8759,
+    "tombolaID": 229,
+    "rewardCategory": 3,
+    "rewardIDs": 24685,
+    "shares": 1000
+  },
+  {
+    "entryID": 8760,
+    "crossplayID": 8760,
+    "tombolaID": 229,
+    "rewardCategory": 3,
+    "rewardIDs": 24686,
+    "shares": 1000
+  },
+  {
+    "entryID": 8761,
+    "crossplayID": 8761,
+    "tombolaID": 229,
+    "rewardCategory": 3,
+    "rewardIDs": 24687,
+    "shares": 1000
+  },
+  {
+    "entryID": 8762,
+    "crossplayID": 8762,
+    "tombolaID": 229,
+    "rewardCategory": 3,
+    "rewardIDs": 24688,
+    "shares": 1000
+  },
+  {
+    "entryID": 8763,
+    "crossplayID": 8763,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24689,
+    "shares": 4000
+  },
+  {
+    "entryID": 8764,
+    "crossplayID": 8764,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24690,
+    "shares": 4000
+  },
+  {
+    "entryID": 8765,
+    "crossplayID": 8765,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24691,
+    "shares": 28700
+  },
+  {
+    "entryID": 8766,
+    "crossplayID": 8766,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24692,
+    "shares": 28700
+  },
+  {
+    "entryID": 8767,
+    "crossplayID": 8767,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24693,
+    "shares": 28700
+  },
+  {
+    "entryID": 8768,
+    "crossplayID": 8768,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24694,
+    "shares": 8600
+  },
+  {
+    "entryID": 8769,
+    "crossplayID": 8769,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24695,
+    "shares": 8600
+  },
+  {
+    "entryID": 8770,
+    "crossplayID": 8770,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24696,
+    "shares": 8600
+  },
+  {
+    "entryID": 8771,
+    "crossplayID": 8771,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24697,
+    "shares": 12000
+  },
+  {
+    "entryID": 8772,
+    "crossplayID": 8772,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24698,
+    "shares": 16000
+  },
+  {
+    "entryID": 8773,
+    "crossplayID": 8773,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24699,
+    "shares": 12000
+  },
+  {
+    "entryID": 8774,
+    "crossplayID": 8774,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24700,
+    "shares": 22000
+  },
+  {
+    "entryID": 8775,
+    "crossplayID": 8775,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24701,
+    "shares": 22000
+  },
+  {
+    "entryID": 8776,
+    "crossplayID": 8776,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24702,
+    "shares": 22000
+  },
+  {
+    "entryID": 8777,
+    "crossplayID": 8777,
+    "tombolaID": 229,
+    "rewardCategory": 1,
+    "rewardIDs": 24703,
+    "shares": 22000
+  },
+  {
+    "entryID": 8778,
+    "crossplayID": 8778,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24704,
+    "shares": 18200
+  },
+  {
+    "entryID": 8779,
+    "crossplayID": 8779,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24705,
+    "shares": 18200
+  },
+  {
+    "entryID": 8780,
+    "crossplayID": 8780,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24706,
+    "shares": 18200
+  },
+  {
+    "entryID": 8781,
+    "crossplayID": 8781,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24707,
+    "shares": 18200
+  },
+  {
+    "entryID": 8782,
+    "crossplayID": 8782,
+    "tombolaID": 229,
+    "rewardCategory": 2,
+    "rewardIDs": 24708,
+    "shares": 31200
+  },
+  {
+    "entryID": 8783,
+    "crossplayID": 8783,
+    "tombolaID": 230,
+    "rewardCategory": 2,
+    "rewardIDs": 24679,
+    "shares": 3000
+  },
+  {
+    "entryID": 8784,
+    "crossplayID": 8784,
+    "tombolaID": 230,
+    "rewardCategory": 2,
+    "rewardIDs": 24680,
+    "shares": 3000
+  },
+  {
+    "entryID": 8785,
+    "crossplayID": 8785,
+    "tombolaID": 230,
+    "rewardCategory": 2,
+    "rewardIDs": 24681,
+    "shares": 3000
+  },
+  {
+    "entryID": 8786,
+    "crossplayID": 8786,
+    "tombolaID": 230,
+    "rewardCategory": 2,
+    "rewardIDs": 24682,
+    "shares": 3000
+  },
+  {
+    "entryID": 8787,
+    "crossplayID": 8787,
+    "tombolaID": 230,
+    "rewardCategory": 2,
+    "rewardIDs": 24683,
+    "shares": 3000
+  },
+  {
+    "entryID": 8788,
+    "crossplayID": 8788,
+    "tombolaID": 230,
+    "rewardCategory": 2,
+    "rewardIDs": 24684,
+    "shares": 3000
+  },
+  {
+    "entryID": 8789,
+    "crossplayID": 8789,
+    "tombolaID": 230,
+    "rewardCategory": 3,
+    "rewardIDs": 24687,
+    "shares": 1000
+  },
+  {
+    "entryID": 8790,
+    "crossplayID": 8790,
+    "tombolaID": 230,
+    "rewardCategory": 3,
+    "rewardIDs": 24688,
+    "shares": 1000
+  },
+  {
+    "entryID": 8791,
+    "crossplayID": 8791,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24679,
+    "shares": 22700
+  },
+  {
+    "entryID": 8792,
+    "crossplayID": 8792,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24680,
+    "shares": 22700
+  },
+  {
+    "entryID": 8793,
+    "crossplayID": 8793,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24681,
+    "shares": 22700
+  },
+  {
+    "entryID": 8794,
+    "crossplayID": 8794,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24682,
+    "shares": 22700
+  },
+  {
+    "entryID": 8795,
+    "crossplayID": 8795,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24683,
+    "shares": 22700
+  },
+  {
+    "entryID": 8796,
+    "crossplayID": 8796,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24684,
+    "shares": 22700
+  },
+  {
+    "entryID": 8797,
+    "crossplayID": 8797,
+    "tombolaID": 231,
+    "rewardCategory": 3,
+    "rewardIDs": 24685,
+    "shares": 5000
+  },
+  {
+    "entryID": 8798,
+    "crossplayID": 8798,
+    "tombolaID": 231,
+    "rewardCategory": 3,
+    "rewardIDs": 24686,
+    "shares": 5000
+  },
+  {
+    "entryID": 8799,
+    "crossplayID": 8799,
+    "tombolaID": 231,
+    "rewardCategory": 3,
+    "rewardIDs": 24687,
+    "shares": 5000
+  },
+  {
+    "entryID": 8800,
+    "crossplayID": 8800,
+    "tombolaID": 231,
+    "rewardCategory": 3,
+    "rewardIDs": 24688,
+    "shares": 5000
+  },
+  {
+    "entryID": 8801,
+    "crossplayID": 8801,
+    "tombolaID": 231,
+    "rewardCategory": 4,
+    "rewardIDs": 24709,
+    "shares": 1000
+  },
+  {
+    "entryID": 8802,
+    "crossplayID": 8802,
+    "tombolaID": 231,
+    "rewardCategory": 4,
+    "rewardIDs": 24710,
+    "shares": 1200
+  },
+  {
+    "entryID": 8803,
+    "crossplayID": 8803,
+    "tombolaID": 231,
+    "rewardCategory": 4,
+    "rewardIDs": 24711,
+    "shares": 1200
+  },
+  {
+    "entryID": 8804,
+    "crossplayID": 8804,
+    "tombolaID": 231,
+    "rewardCategory": 4,
+    "rewardIDs": 24712,
+    "shares": 1200
+  },
+  {
+    "entryID": 8805,
+    "crossplayID": 8805,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24690,
+    "shares": 8000
+  },
+  {
+    "entryID": 8806,
+    "crossplayID": 8806,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24713,
+    "shares": 8000
+  },
+  {
+    "entryID": 8807,
+    "crossplayID": 8807,
+    "tombolaID": 231,
+    "rewardCategory": 3,
+    "rewardIDs": 24714,
+    "shares": 8000
+  },
+  {
+    "entryID": 8808,
+    "crossplayID": 8808,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24715,
+    "shares": 8000
+  },
+  {
+    "entryID": 8809,
+    "crossplayID": 8809,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24716,
+    "shares": 8000
+  },
+  {
+    "entryID": 8810,
+    "crossplayID": 8810,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24717,
+    "shares": 8000
+  },
+  {
+    "entryID": 8811,
+    "crossplayID": 8811,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24718,
+    "shares": 8000
+  },
+  {
+    "entryID": 8812,
+    "crossplayID": 8812,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24719,
+    "shares": 40700
+  },
+  {
+    "entryID": 8813,
+    "crossplayID": 8813,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24720,
+    "shares": 40700
+  },
+  {
+    "entryID": 8814,
+    "crossplayID": 8814,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24721,
+    "shares": 40700
+  },
+  {
+    "entryID": 8815,
+    "crossplayID": 8815,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24722,
+    "shares": 24400
+  },
+  {
+    "entryID": 8816,
+    "crossplayID": 8816,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24723,
+    "shares": 24400
+  },
+  {
+    "entryID": 8817,
+    "crossplayID": 8817,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24724,
+    "shares": 24400
+  },
+  {
+    "entryID": 8818,
+    "crossplayID": 8818,
+    "tombolaID": 231,
+    "rewardCategory": 3,
+    "rewardIDs": 24725,
+    "shares": 12200
+  },
+  {
+    "entryID": 8819,
+    "crossplayID": 8819,
+    "tombolaID": 231,
+    "rewardCategory": 3,
+    "rewardIDs": 24726,
+    "shares": 12200
+  },
+  {
+    "entryID": 8820,
+    "crossplayID": 8820,
+    "tombolaID": 231,
+    "rewardCategory": 3,
+    "rewardIDs": 24727,
+    "shares": 12200
+  },
+  {
+    "entryID": 8821,
+    "crossplayID": 8821,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24699,
+    "shares": 55900
+  },
+  {
+    "entryID": 8822,
+    "crossplayID": 8822,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24728,
+    "shares": 55900
+  },
+  {
+    "entryID": 8823,
+    "crossplayID": 8823,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24700,
+    "shares": 35900
+  },
+  {
+    "entryID": 8824,
+    "crossplayID": 8824,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24701,
+    "shares": 35900
+  },
+  {
+    "entryID": 8825,
+    "crossplayID": 8825,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24702,
+    "shares": 35900
+  },
+  {
+    "entryID": 8826,
+    "crossplayID": 8826,
+    "tombolaID": 231,
+    "rewardCategory": 1,
+    "rewardIDs": 24703,
+    "shares": 35900
+  },
+  {
+    "entryID": 8827,
+    "crossplayID": 8827,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24729,
+    "shares": 16800
+  },
+  {
+    "entryID": 8828,
+    "crossplayID": 8828,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24730,
+    "shares": 16800
+  },
+  {
+    "entryID": 8829,
+    "crossplayID": 8829,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24731,
+    "shares": 16800
+  },
+  {
+    "entryID": 8830,
+    "crossplayID": 8830,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24732,
+    "shares": 16800
+  },
+  {
+    "entryID": 8831,
+    "crossplayID": 8831,
+    "tombolaID": 231,
+    "rewardCategory": 2,
+    "rewardIDs": 24733,
+    "shares": 28800
+  },
+  {
+    "entryID": 8832,
+    "crossplayID": 8832,
+    "tombolaID": 232,
+    "rewardCategory": 3,
+    "rewardIDs": 24687,
+    "shares": 5700
+  },
+  {
+    "entryID": 8833,
+    "crossplayID": 8833,
+    "tombolaID": 232,
+    "rewardCategory": 3,
+    "rewardIDs": 24688,
+    "shares": 5700
+  },
+  {
+    "entryID": 8834,
+    "crossplayID": 8834,
+    "tombolaID": 232,
+    "rewardCategory": 4,
+    "rewardIDs": 24711,
+    "shares": 1000
+  },
+  {
+    "entryID": 8835,
+    "crossplayID": 8835,
+    "tombolaID": 232,
+    "rewardCategory": 4,
+    "rewardIDs": 24712,
+    "shares": 1000
+  },
+  {
+    "entryID": 8836,
+    "crossplayID": 8836,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24679,
+    "shares": 3200
+  },
+  {
+    "entryID": 8837,
+    "crossplayID": 8837,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24680,
+    "shares": 3200
+  },
+  {
+    "entryID": 8838,
+    "crossplayID": 8838,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24681,
+    "shares": 3200
+  },
+  {
+    "entryID": 8839,
+    "crossplayID": 8839,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24682,
+    "shares": 3200
+  },
+  {
+    "entryID": 8840,
+    "crossplayID": 8840,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24683,
+    "shares": 3200
+  },
+  {
+    "entryID": 8841,
+    "crossplayID": 8841,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24684,
+    "shares": 3200
+  },
+  {
+    "entryID": 8842,
+    "crossplayID": 8842,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24734,
+    "shares": 3200
+  },
+  {
+    "entryID": 8843,
+    "crossplayID": 8843,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24735,
+    "shares": 3200
+  },
+  {
+    "entryID": 8844,
+    "crossplayID": 8844,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24736,
+    "shares": 3200
+  },
+  {
+    "entryID": 8845,
+    "crossplayID": 8845,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24737,
+    "shares": 3200
+  },
+  {
+    "entryID": 8846,
+    "crossplayID": 8846,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24738,
+    "shares": 3200
+  },
+  {
+    "entryID": 8847,
+    "crossplayID": 8847,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24739,
+    "shares": 3200
+  },
+  {
+    "entryID": 8848,
+    "crossplayID": 8848,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24740,
+    "shares": 3200
+  },
+  {
+    "entryID": 8849,
+    "crossplayID": 8849,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24741,
+    "shares": 3200
+  },
+  {
+    "entryID": 8850,
+    "crossplayID": 8850,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24685,
+    "shares": 3000
+  },
+  {
+    "entryID": 8851,
+    "crossplayID": 8851,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24686,
+    "shares": 3000
+  },
+  {
+    "entryID": 8852,
+    "crossplayID": 8852,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24687,
+    "shares": 3000
+  },
+  {
+    "entryID": 8853,
+    "crossplayID": 8853,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24688,
+    "shares": 3000
+  },
+  {
+    "entryID": 8854,
+    "crossplayID": 8854,
+    "tombolaID": 233,
+    "rewardCategory": 4,
+    "rewardIDs": 24709,
+    "shares": 2400
+  },
+  {
+    "entryID": 8855,
+    "crossplayID": 8855,
+    "tombolaID": 233,
+    "rewardCategory": 4,
+    "rewardIDs": 24710,
+    "shares": 4200
+  },
+  {
+    "entryID": 8856,
+    "crossplayID": 8856,
+    "tombolaID": 233,
+    "rewardCategory": 4,
+    "rewardIDs": 24711,
+    "shares": 4200
+  },
+  {
+    "entryID": 8857,
+    "crossplayID": 8857,
+    "tombolaID": 233,
+    "rewardCategory": 4,
+    "rewardIDs": 24712,
+    "shares": 4200
+  },
+  {
+    "entryID": 8858,
+    "crossplayID": 8858,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24742,
+    "shares": 1200
+  },
+  {
+    "entryID": 8859,
+    "crossplayID": 8859,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24743,
+    "shares": 1200
+  },
+  {
+    "entryID": 8860,
+    "crossplayID": 8860,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24744,
+    "shares": 1200
+  },
+  {
+    "entryID": 8861,
+    "crossplayID": 8861,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24745,
+    "shares": 1200
+  },
+  {
+    "entryID": 8862,
+    "crossplayID": 8862,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24746,
+    "shares": 1200
+  },
+  {
+    "entryID": 8863,
+    "crossplayID": 8863,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24747,
+    "shares": 1200
+  },
+  {
+    "entryID": 8864,
+    "crossplayID": 8864,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24748,
+    "shares": 7100
+  },
+  {
+    "entryID": 8865,
+    "crossplayID": 8865,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24749,
+    "shares": 3600
+  },
+  {
+    "entryID": 8866,
+    "crossplayID": 8866,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24750,
+    "shares": 3600
+  },
+  {
+    "entryID": 8867,
+    "crossplayID": 8867,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24751,
+    "shares": 4800
+  },
+  {
+    "entryID": 8868,
+    "crossplayID": 8868,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24752,
+    "shares": 4800
+  },
+  {
+    "entryID": 8869,
+    "crossplayID": 8869,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24753,
+    "shares": 4800
+  },
+  {
+    "entryID": 8870,
+    "crossplayID": 8870,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24754,
+    "shares": 4800
+  },
+  {
+    "entryID": 8871,
+    "crossplayID": 8871,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24755,
+    "shares": 13300
+  },
+  {
+    "entryID": 8872,
+    "crossplayID": 8872,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24756,
+    "shares": 13300
+  },
+  {
+    "entryID": 8873,
+    "crossplayID": 8873,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24757,
+    "shares": 13300
+  },
+  {
+    "entryID": 8874,
+    "crossplayID": 8874,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24758,
+    "shares": 13300
+  },
+  {
+    "entryID": 8875,
+    "crossplayID": 8875,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24759,
+    "shares": 13300
+  },
+  {
+    "entryID": 8876,
+    "crossplayID": 8876,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24760,
+    "shares": 13300
+  },
+  {
+    "entryID": 8877,
+    "crossplayID": 8877,
+    "tombolaID": 233,
+    "rewardCategory": 3,
+    "rewardIDs": 24761,
+    "shares": 1000
+  },
+  {
+    "entryID": 8878,
+    "crossplayID": 8878,
+    "tombolaID": 233,
+    "rewardCategory": 1,
+    "rewardIDs": 24728,
+    "shares": 12800
+  },
+  {
+    "entryID": 8879,
+    "crossplayID": 8879,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24762,
+    "shares": 12800
+  },
+  {
+    "entryID": 8880,
+    "crossplayID": 8880,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24763,
+    "shares": 4800
+  },
+  {
+    "entryID": 8881,
+    "crossplayID": 8881,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24764,
+    "shares": 4800
+  },
+  {
+    "entryID": 8882,
+    "crossplayID": 8882,
+    "tombolaID": 233,
+    "rewardCategory": 2,
+    "rewardIDs": 24765,
+    "shares": 4800
+  },
+  {
+    "entryID": 8883,
+    "crossplayID": 8883,
+    "tombolaID": 233,
+    "rewardCategory": 1,
+    "rewardIDs": 24766,
+    "shares": 4800
+  },
+  {
+    "entryID": 8884,
+    "crossplayID": 8884,
+    "tombolaID": 234,
+    "rewardCategory": 4,
+    "rewardIDs": 24767,
+    "shares": 1000
+  },
+  {
+    "entryID": 8885,
+    "crossplayID": 8885,
+    "tombolaID": 234,
+    "rewardCategory": 4,
+    "rewardIDs": 24768,
+    "shares": 1000
+  },
+  {
+    "entryID": 8886,
+    "crossplayID": 8886,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24742,
+    "shares": 68600
+  },
+  {
+    "entryID": 8887,
+    "crossplayID": 8887,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24743,
+    "shares": 68600
+  },
+  {
+    "entryID": 8888,
+    "crossplayID": 8888,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24744,
+    "shares": 68600
+  },
+  {
+    "entryID": 8889,
+    "crossplayID": 8889,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24745,
+    "shares": 68600
+  },
+  {
+    "entryID": 8890,
+    "crossplayID": 8890,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24746,
+    "shares": 68600
+  },
+  {
+    "entryID": 8891,
+    "crossplayID": 8891,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24747,
+    "shares": 68600
+  },
+  {
+    "entryID": 8892,
+    "crossplayID": 8892,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24769,
+    "shares": 68600
+  },
+  {
+    "entryID": 8893,
+    "crossplayID": 8893,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24770,
+    "shares": 68600
+  },
+  {
+    "entryID": 8894,
+    "crossplayID": 8894,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24771,
+    "shares": 68600
+  },
+  {
+    "entryID": 8895,
+    "crossplayID": 8895,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24772,
+    "shares": 68600
+  },
+  {
+    "entryID": 8896,
+    "crossplayID": 8896,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24773,
+    "shares": 68600
+  },
+  {
+    "entryID": 8897,
+    "crossplayID": 8897,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24774,
+    "shares": 68600
+  },
+  {
+    "entryID": 8898,
+    "crossplayID": 8898,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24775,
+    "shares": 68600
+  },
+  {
+    "entryID": 8899,
+    "crossplayID": 8899,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24776,
+    "shares": 68600
+  },
+  {
+    "entryID": 8900,
+    "crossplayID": 8900,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24777,
+    "shares": 33300
+  },
+  {
+    "entryID": 8901,
+    "crossplayID": 8901,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24778,
+    "shares": 33300
+  },
+  {
+    "entryID": 8902,
+    "crossplayID": 8902,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24779,
+    "shares": 33300
+  },
+  {
+    "entryID": 8903,
+    "crossplayID": 8903,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24780,
+    "shares": 33300
+  },
+  {
+    "entryID": 8904,
+    "crossplayID": 8904,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24781,
+    "shares": 20000
+  },
+  {
+    "entryID": 8905,
+    "crossplayID": 8905,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24782,
+    "shares": 37300
+  },
+  {
+    "entryID": 8906,
+    "crossplayID": 8906,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24767,
+    "shares": 37300
+  },
+  {
+    "entryID": 8907,
+    "crossplayID": 8907,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24768,
+    "shares": 37300
+  },
+  {
+    "entryID": 8908,
+    "crossplayID": 8908,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24783,
+    "shares": 1800
+  },
+  {
+    "entryID": 8909,
+    "crossplayID": 8909,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24784,
+    "shares": 1800
+  },
+  {
+    "entryID": 8910,
+    "crossplayID": 8910,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24785,
+    "shares": 1800
+  },
+  {
+    "entryID": 8911,
+    "crossplayID": 8911,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24786,
+    "shares": 1800
+  },
+  {
+    "entryID": 8912,
+    "crossplayID": 8912,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24787,
+    "shares": 1800
+  },
+  {
+    "entryID": 8913,
+    "crossplayID": 8913,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24788,
+    "shares": 1800
+  },
+  {
+    "entryID": 8914,
+    "crossplayID": 8914,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24789,
+    "shares": 1000
+  },
+  {
+    "entryID": 8915,
+    "crossplayID": 8915,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24790,
+    "shares": 1000
+  },
+  {
+    "entryID": 8916,
+    "crossplayID": 8916,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24791,
+    "shares": 1000
+  },
+  {
+    "entryID": 8917,
+    "crossplayID": 8917,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24792,
+    "shares": 1000
+  },
+  {
+    "entryID": 8918,
+    "crossplayID": 8918,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24793,
+    "shares": 1000
+  },
+  {
+    "entryID": 8919,
+    "crossplayID": 8919,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24794,
+    "shares": 1000
+  },
+  {
+    "entryID": 8920,
+    "crossplayID": 8920,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24795,
+    "shares": 1000
+  },
+  {
+    "entryID": 8921,
+    "crossplayID": 8921,
+    "tombolaID": 235,
+    "rewardCategory": 4,
+    "rewardIDs": 24796,
+    "shares": 1000
+  },
+  {
+    "entryID": 8922,
+    "crossplayID": 8922,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24797,
+    "shares": 133300
+  },
+  {
+    "entryID": 8923,
+    "crossplayID": 8923,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24749,
+    "shares": 40000
+  },
+  {
+    "entryID": 8924,
+    "crossplayID": 8924,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24750,
+    "shares": 40000
+  },
+  {
+    "entryID": 8925,
+    "crossplayID": 8925,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24714,
+    "shares": 53300
+  },
+  {
+    "entryID": 8926,
+    "crossplayID": 8926,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24798,
+    "shares": 53300
+  },
+  {
+    "entryID": 8927,
+    "crossplayID": 8927,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24799,
+    "shares": 116300
+  },
+  {
+    "entryID": 8928,
+    "crossplayID": 8928,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24800,
+    "shares": 116300
+  },
+  {
+    "entryID": 8929,
+    "crossplayID": 8929,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24801,
+    "shares": 116300
+  },
+  {
+    "entryID": 8930,
+    "crossplayID": 8930,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24802,
+    "shares": 116300
+  },
+  {
+    "entryID": 8931,
+    "crossplayID": 8931,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24803,
+    "shares": 116300
+  },
+  {
+    "entryID": 8932,
+    "crossplayID": 8932,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24804,
+    "shares": 116300
+  },
+  {
+    "entryID": 8933,
+    "crossplayID": 8933,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24805,
+    "shares": 8700
+  },
+  {
+    "entryID": 8934,
+    "crossplayID": 8934,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24762,
+    "shares": 111800
+  },
+  {
+    "entryID": 8935,
+    "crossplayID": 8935,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24806,
+    "shares": 97800
+  },
+  {
+    "entryID": 8936,
+    "crossplayID": 8936,
+    "tombolaID": 235,
+    "rewardCategory": 3,
+    "rewardIDs": 24807,
+    "shares": 69900
+  },
+  {
+    "entryID": 8937,
+    "crossplayID": 8937,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24763,
+    "shares": 29100
+  },
+  {
+    "entryID": 8938,
+    "crossplayID": 8938,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24765,
+    "shares": 29100
+  },
+  {
+    "entryID": 8939,
+    "crossplayID": 8939,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24808,
+    "shares": 29100
+  },
+  {
+    "entryID": 8940,
+    "crossplayID": 8940,
+    "tombolaID": 235,
+    "rewardCategory": 2,
+    "rewardIDs": 24809,
+    "shares": 29100
+  },
+  {
+    "entryID": 8941,
+    "crossplayID": 8941,
+    "tombolaID": 236,
+    "rewardCategory": 3,
+    "rewardIDs": 24742,
+    "shares": 2200
+  },
+  {
+    "entryID": 8942,
+    "crossplayID": 8942,
+    "tombolaID": 236,
+    "rewardCategory": 3,
+    "rewardIDs": 24743,
+    "shares": 2200
+  },
+  {
+    "entryID": 8943,
+    "crossplayID": 8943,
+    "tombolaID": 236,
+    "rewardCategory": 3,
+    "rewardIDs": 24744,
+    "shares": 2200
+  },
+  {
+    "entryID": 8944,
+    "crossplayID": 8944,
+    "tombolaID": 236,
+    "rewardCategory": 3,
+    "rewardIDs": 24745,
+    "shares": 2200
+  },
+  {
+    "entryID": 8945,
+    "crossplayID": 8945,
+    "tombolaID": 236,
+    "rewardCategory": 3,
+    "rewardIDs": 24746,
+    "shares": 2200
+  },
+  {
+    "entryID": 8946,
+    "crossplayID": 8946,
+    "tombolaID": 236,
+    "rewardCategory": 3,
+    "rewardIDs": 24747,
+    "shares": 2200
+  },
+  {
+    "entryID": 8947,
+    "crossplayID": 8947,
+    "tombolaID": 236,
+    "rewardCategory": 3,
+    "rewardIDs": 24779,
+    "shares": 2500
+  },
+  {
+    "entryID": 8948,
+    "crossplayID": 8948,
+    "tombolaID": 236,
+    "rewardCategory": 3,
+    "rewardIDs": 24780,
+    "shares": 2500
+  },
+  {
+    "entryID": 8949,
+    "crossplayID": 8949,
+    "tombolaID": 236,
+    "rewardCategory": 4,
+    "rewardIDs": 24767,
+    "shares": 1000
+  },
+  {
+    "entryID": 8950,
+    "crossplayID": 8950,
+    "tombolaID": 236,
+    "rewardCategory": 4,
+    "rewardIDs": 24768,
+    "shares": 1000
+  },
+  {
+    "entryID": 8951,
+    "crossplayID": 8951,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24742,
+    "shares": 64300
+  },
+  {
+    "entryID": 8952,
+    "crossplayID": 8952,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24743,
+    "shares": 64300
+  },
+  {
+    "entryID": 8953,
+    "crossplayID": 8953,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24744,
+    "shares": 64300
+  },
+  {
+    "entryID": 8954,
+    "crossplayID": 8954,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24745,
+    "shares": 64300
+  },
+  {
+    "entryID": 8955,
+    "crossplayID": 8955,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24746,
+    "shares": 64300
+  },
+  {
+    "entryID": 8956,
+    "crossplayID": 8956,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24747,
+    "shares": 64300
+  },
+  {
+    "entryID": 8957,
+    "crossplayID": 8957,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24769,
+    "shares": 64300
+  },
+  {
+    "entryID": 8958,
+    "crossplayID": 8958,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24770,
+    "shares": 64300
+  },
+  {
+    "entryID": 8959,
+    "crossplayID": 8959,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24771,
+    "shares": 64300
+  },
+  {
+    "entryID": 8960,
+    "crossplayID": 8960,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24772,
+    "shares": 64300
+  },
+  {
+    "entryID": 8961,
+    "crossplayID": 8961,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24773,
+    "shares": 64300
+  },
+  {
+    "entryID": 8962,
+    "crossplayID": 8962,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24774,
+    "shares": 64300
+  },
+  {
+    "entryID": 8963,
+    "crossplayID": 8963,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24775,
+    "shares": 64300
+  },
+  {
+    "entryID": 8964,
+    "crossplayID": 8964,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24776,
+    "shares": 64300
+  },
+  {
+    "entryID": 8965,
+    "crossplayID": 8965,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24777,
+    "shares": 40000
+  },
+  {
+    "entryID": 8966,
+    "crossplayID": 8966,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24778,
+    "shares": 40000
+  },
+  {
+    "entryID": 8967,
+    "crossplayID": 8967,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24779,
+    "shares": 40000
+  },
+  {
+    "entryID": 8968,
+    "crossplayID": 8968,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24780,
+    "shares": 40000
+  },
+  {
+    "entryID": 8969,
+    "crossplayID": 8969,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24781,
+    "shares": 10000
+  },
+  {
+    "entryID": 8970,
+    "crossplayID": 8970,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24782,
+    "shares": 24000
+  },
+  {
+    "entryID": 8971,
+    "crossplayID": 8971,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24767,
+    "shares": 24000
+  },
+  {
+    "entryID": 8972,
+    "crossplayID": 8972,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24768,
+    "shares": 24000
+  },
+  {
+    "entryID": 8973,
+    "crossplayID": 8973,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24783,
+    "shares": 1500
+  },
+  {
+    "entryID": 8974,
+    "crossplayID": 8974,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24784,
+    "shares": 1500
+  },
+  {
+    "entryID": 8975,
+    "crossplayID": 8975,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24785,
+    "shares": 1500
+  },
+  {
+    "entryID": 8976,
+    "crossplayID": 8976,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24786,
+    "shares": 1500
+  },
+  {
+    "entryID": 8977,
+    "crossplayID": 8977,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24787,
+    "shares": 1500
+  },
+  {
+    "entryID": 8978,
+    "crossplayID": 8978,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24788,
+    "shares": 1500
+  },
+  {
+    "entryID": 8979,
+    "crossplayID": 8979,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24810,
+    "shares": 1500
+  },
+  {
+    "entryID": 8980,
+    "crossplayID": 8980,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24811,
+    "shares": 1500
+  },
+  {
+    "entryID": 8981,
+    "crossplayID": 8981,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24812,
+    "shares": 1500
+  },
+  {
+    "entryID": 8982,
+    "crossplayID": 8982,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24813,
+    "shares": 1500
+  },
+  {
+    "entryID": 8983,
+    "crossplayID": 8983,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24814,
+    "shares": 1500
+  },
+  {
+    "entryID": 8984,
+    "crossplayID": 8984,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24815,
+    "shares": 1500
+  },
+  {
+    "entryID": 8985,
+    "crossplayID": 8985,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24816,
+    "shares": 1500
+  },
+  {
+    "entryID": 8986,
+    "crossplayID": 8986,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24817,
+    "shares": 1500
+  },
+  {
+    "entryID": 8987,
+    "crossplayID": 8987,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24789,
+    "shares": 1500
+  },
+  {
+    "entryID": 8988,
+    "crossplayID": 8988,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24790,
+    "shares": 1500
+  },
+  {
+    "entryID": 8989,
+    "crossplayID": 8989,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24791,
+    "shares": 1500
+  },
+  {
+    "entryID": 8990,
+    "crossplayID": 8990,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24792,
+    "shares": 1500
+  },
+  {
+    "entryID": 8991,
+    "crossplayID": 8991,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24793,
+    "shares": 1500
+  },
+  {
+    "entryID": 8992,
+    "crossplayID": 8992,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24794,
+    "shares": 1500
+  },
+  {
+    "entryID": 8993,
+    "crossplayID": 8993,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24795,
+    "shares": 1500
+  },
+  {
+    "entryID": 8994,
+    "crossplayID": 8994,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24796,
+    "shares": 1500
+  },
+  {
+    "entryID": 8995,
+    "crossplayID": 8995,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24797,
+    "shares": 10000
+  },
+  {
+    "entryID": 8996,
+    "crossplayID": 8996,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24818,
+    "shares": 10000
+  },
+  {
+    "entryID": 8997,
+    "crossplayID": 8997,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24819,
+    "shares": 1000
+  },
+  {
+    "entryID": 8998,
+    "crossplayID": 8998,
+    "tombolaID": 237,
+    "rewardCategory": 4,
+    "rewardIDs": 24820,
+    "shares": 1000
+  },
+  {
+    "entryID": 8999,
+    "crossplayID": 8999,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24798,
+    "shares": 30000
+  },
+  {
+    "entryID": 9000,
+    "crossplayID": 9000,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24750,
+    "shares": 16000
+  },
+  {
+    "entryID": 9001,
+    "crossplayID": 9001,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24749,
+    "shares": 16000
+  },
+  {
+    "entryID": 9002,
+    "crossplayID": 9002,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24714,
+    "shares": 18000
+  },
+  {
+    "entryID": 9003,
+    "crossplayID": 9003,
+    "tombolaID": 237,
+    "rewardCategory": 2,
+    "rewardIDs": 24821,
+    "shares": 75400
+  },
+  {
+    "entryID": 9004,
+    "crossplayID": 9004,
+    "tombolaID": 237,
+    "rewardCategory": 2,
+    "rewardIDs": 24822,
+    "shares": 75400
+  },
+  {
+    "entryID": 9005,
+    "crossplayID": 9005,
+    "tombolaID": 237,
+    "rewardCategory": 2,
+    "rewardIDs": 24823,
+    "shares": 75400
+  },
+  {
+    "entryID": 9006,
+    "crossplayID": 9006,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24824,
+    "shares": 75400
+  },
+  {
+    "entryID": 9007,
+    "crossplayID": 9007,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24825,
+    "shares": 75400
+  },
+  {
+    "entryID": 9008,
+    "crossplayID": 9008,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24826,
+    "shares": 75400
+  },
+  {
+    "entryID": 9009,
+    "crossplayID": 9009,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24827,
+    "shares": 5700
+  },
+  {
+    "entryID": 9010,
+    "crossplayID": 9010,
+    "tombolaID": 237,
+    "rewardCategory": 2,
+    "rewardIDs": 24806,
+    "shares": 35300
+  },
+  {
+    "entryID": 9011,
+    "crossplayID": 9011,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24807,
+    "shares": 53000
+  },
+  {
+    "entryID": 9012,
+    "crossplayID": 9012,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24828,
+    "shares": 44200
+  },
+  {
+    "entryID": 9013,
+    "crossplayID": 9013,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24829,
+    "shares": 44200
+  },
+  {
+    "entryID": 9014,
+    "crossplayID": 9014,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24830,
+    "shares": 17700
+  },
+  {
+    "entryID": 9015,
+    "crossplayID": 9015,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24831,
+    "shares": 17700
+  },
+  {
+    "entryID": 9016,
+    "crossplayID": 9016,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24832,
+    "shares": 17700
+  },
+  {
+    "entryID": 9017,
+    "crossplayID": 9017,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24833,
+    "shares": 17700
+  },
+  {
+    "entryID": 9018,
+    "crossplayID": 9018,
+    "tombolaID": 237,
+    "rewardCategory": 3,
+    "rewardIDs": 24834,
+    "shares": 17700
+  },
+  {
+    "entryID": 9500,
+    "crossplayID": 9500,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11964,
+    "shares": 25
+  },
+  {
+    "entryID": 9501,
+    "crossplayID": 9501,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11965,
+    "shares": 35
+  },
+  {
+    "entryID": 9502,
+    "crossplayID": 9502,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11966,
+    "shares": 15
+  },
+  {
+    "entryID": 9503,
+    "crossplayID": 9503,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11967,
+    "shares": 3
+  },
+  {
+    "entryID": 9504,
+    "crossplayID": 9504,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11968,
+    "shares": 3
+  },
+  {
+    "entryID": 9505,
+    "crossplayID": 9505,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11969,
+    "shares": 3
+  },
+  {
+    "entryID": 9506,
+    "crossplayID": 9506,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11970,
+    "shares": 3
+  },
+  {
+    "entryID": 9507,
+    "crossplayID": 9507,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11971,
+    "shares": 1
+  },
+  {
+    "entryID": 9508,
+    "crossplayID": 9508,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11972,
+    "shares": 1
+  },
+  {
+    "entryID": 9509,
+    "crossplayID": 9509,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11973,
+    "shares": 1
+  },
+  {
+    "entryID": 9510,
+    "crossplayID": 9510,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11974,
+    "shares": 1
+  },
+  {
+    "entryID": 9511,
+    "crossplayID": 9511,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11975,
+    "shares": 1
+  },
+  {
+    "entryID": 9512,
+    "crossplayID": 9512,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11976,
+    "shares": 1
+  },
+  {
+    "entryID": 9513,
+    "crossplayID": 9513,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11977,
+    "shares": 1
+  },
+  {
+    "entryID": 9514,
+    "crossplayID": 9514,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11978,
+    "shares": 1
+  },
+  {
+    "entryID": 9515,
+    "crossplayID": 9515,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11979,
+    "shares": 1
+  },
+  {
+    "entryID": 9516,
+    "crossplayID": 9516,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11980,
+    "shares": 1
+  },
+  {
+    "entryID": 9517,
+    "crossplayID": 9517,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11981,
+    "shares": 1
+  },
+  {
+    "entryID": 9518,
+    "crossplayID": 9518,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11982,
+    "shares": 1
+  },
+  {
+    "entryID": 9519,
+    "crossplayID": 9519,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11983,
+    "shares": 1
+  },
+  {
+    "entryID": 9520,
+    "crossplayID": 9520,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11984,
+    "shares": 1
+  },
+  {
+    "entryID": 9521,
+    "crossplayID": 9521,
+    "tombolaID": 238,
+    "rewardCategory": 3,
+    "rewardIDs": 11985,
+    "shares": 1
+  },
+  {
     "entryID": 1001,
     "crossplayID": 1001,
     "tombolaID": 10001,

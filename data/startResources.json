@@ -56,5 +56,15 @@
     "food": 80000,
     "wood": 50000,
     "stone": 50000
+  },
+  {
+    "startResourceID": 10,
+    "food": 50000,
+    "wood": 80000,
+    "stone": 80000,
+    "currency1": 100000,
+    "equipmentIDs": "1673+5",
+    "units": "215+25000#508+25000#489+25000#493+25000",
+    "hiddenMead": 200000
   }
 ]

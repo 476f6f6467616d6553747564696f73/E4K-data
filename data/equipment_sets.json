@@ -5241,5 +5241,653 @@
     "setID": 1105,
     "neededItems": 9,
     "effects": "454&amp;3"
+  },
+  {
+    "ID": 715,
+    "comment1": "BtH Conqueror Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1106,
+    "neededItems": 2,
+    "effects": "520&amp;2"
+  },
+  {
+    "ID": 708,
+    "comment1": "BtH Conqueror Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1106,
+    "neededItems": 3,
+    "effects": "520&amp;5"
+  },
+  {
+    "ID": 709,
+    "comment1": "BtH Conqueror Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1106,
+    "neededItems": 4,
+    "effects": "527&amp;10"
+  },
+  {
+    "ID": 710,
+    "comment1": "BtH Conqueror Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1106,
+    "neededItems": 5,
+    "effects": "526&amp;10"
+  },
+  {
+    "ID": 711,
+    "comment1": "BtH Conqueror Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1106,
+    "neededItems": 6,
+    "effects": "528&amp;10"
+  },
+  {
+    "ID": 712,
+    "comment1": "BtH Conqueror Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1106,
+    "neededItems": 7,
+    "effects": "529&amp;100"
+  },
+  {
+    "ID": 713,
+    "comment1": "BtH Conqueror Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1106,
+    "neededItems": 8,
+    "effects": "530&amp;1"
+  },
+  {
+    "ID": 714,
+    "comment1": "BtH Conqueror Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1106,
+    "neededItems": 9,
+    "effects": "506&amp;93+5"
+  },
+  {
+    "ID": 716,
+    "comment1": "BtH Conqueror Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1107,
+    "neededItems": 2,
+    "effects": "520&amp;5"
+  },
+  {
+    "ID": 717,
+    "comment1": "BtH Conqueror Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1107,
+    "neededItems": 3,
+    "effects": "520&amp;7"
+  },
+  {
+    "ID": 718,
+    "comment1": "BtH Conqueror Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1107,
+    "neededItems": 4,
+    "effects": "527&amp;20"
+  },
+  {
+    "ID": 719,
+    "comment1": "BtH Conqueror Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1107,
+    "neededItems": 5,
+    "effects": "526&amp;20"
+  },
+  {
+    "ID": 720,
+    "comment1": "BtH Conqueror Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1107,
+    "neededItems": 6,
+    "effects": "528&amp;15"
+  },
+  {
+    "ID": 721,
+    "comment1": "BtH Conqueror Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1107,
+    "neededItems": 7,
+    "effects": "529&amp;200"
+  },
+  {
+    "ID": 722,
+    "comment1": "BtH Conqueror Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1107,
+    "neededItems": 8,
+    "effects": "530&amp;2"
+  },
+  {
+    "ID": 723,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1107,
+    "neededItems": 9,
+    "effects": "506&amp;93+7"
+  },
+  {
+    "ID": 724,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1108,
+    "neededItems": 2,
+    "effects": "520&amp;7"
+  },
+  {
+    "ID": 725,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1108,
+    "neededItems": 3,
+    "effects": "520&amp;10"
+  },
+  {
+    "ID": 726,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1108,
+    "neededItems": 4,
+    "effects": "527&amp;30"
+  },
+  {
+    "ID": 727,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1108,
+    "neededItems": 5,
+    "effects": "526&amp;30"
+  },
+  {
+    "ID": 728,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1108,
+    "neededItems": 6,
+    "effects": "528&amp;20"
+  },
+  {
+    "ID": 729,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1108,
+    "neededItems": 7,
+    "effects": "529&amp;300"
+  },
+  {
+    "ID": 730,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1108,
+    "neededItems": 8,
+    "effects": "530&amp;3"
+  },
+  {
+    "ID": 731,
+    "comment1": "BtH Conqueror Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1108,
+    "neededItems": 9,
+    "effects": "506&amp;93+10"
+  },
+  {
+    "ID": 732,
+    "comment1": "BtH Warden Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1109,
+    "neededItems": 2,
+    "effects": "540&amp;1+5#2+5"
+  },
+  {
+    "ID": 733,
+    "comment1": "BtH Warden Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1109,
+    "neededItems": 3,
+    "effects": "544&amp;5"
+  },
+  {
+    "ID": 734,
+    "comment1": "BtH Warden Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1109,
+    "neededItems": 4,
+    "effects": "541&amp;10"
+  },
+  {
+    "ID": 735,
+    "comment1": "BtH Warden Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1109,
+    "neededItems": 5,
+    "effects": "542&amp;10"
+  },
+  {
+    "ID": 736,
+    "comment1": "BtH Warden Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1109,
+    "neededItems": 6,
+    "effects": "546&amp;5"
+  },
+  {
+    "ID": 737,
+    "comment1": "BtH Warden Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1109,
+    "neededItems": 7,
+    "effects": "537&amp;10"
+  },
+  {
+    "ID": 738,
+    "comment1": "BtH Warden Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1109,
+    "neededItems": 8,
+    "effects": "538&amp;93+5"
+  },
+  {
+    "ID": 739,
+    "comment1": "BtH Warden Bronze",
+    "comment2": "BtH PvP set",
+    "setID": 1109,
+    "neededItems": 9,
+    "effects": "547&amp;10"
+  },
+  {
+    "ID": 740,
+    "comment1": "BtH Warden Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1110,
+    "neededItems": 2,
+    "effects": "540&amp;1+7#2+7"
+  },
+  {
+    "ID": 741,
+    "comment1": "BtH Warden Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1110,
+    "neededItems": 3,
+    "effects": "544&amp;7"
+  },
+  {
+    "ID": 742,
+    "comment1": "BtH Warden Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1110,
+    "neededItems": 4,
+    "effects": "541&amp;20"
+  },
+  {
+    "ID": 743,
+    "comment1": "BtH Warden Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1110,
+    "neededItems": 5,
+    "effects": "542&amp;20"
+  },
+  {
+    "ID": 744,
+    "comment1": "BtH Warden Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1110,
+    "neededItems": 6,
+    "effects": "546&amp;8"
+  },
+  {
+    "ID": 745,
+    "comment1": "BtH Warden Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1110,
+    "neededItems": 7,
+    "effects": "537&amp;12"
+  },
+  {
+    "ID": 746,
+    "comment1": "BtH Warden Silver",
+    "comment2": "BtH PvP set",
+    "setID": 1110,
+    "neededItems": 8,
+    "effects": "538&amp;93+7"
+  },
+  {
+    "ID": 747,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1110,
+    "neededItems": 9,
+    "effects": "547&amp;15"
+  },
+  {
+    "ID": 748,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1111,
+    "neededItems": 2,
+    "effects": "540&amp;1+10#2+10"
+  },
+  {
+    "ID": 749,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1111,
+    "neededItems": 3,
+    "effects": "544&amp;10"
+  },
+  {
+    "ID": 750,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1111,
+    "neededItems": 4,
+    "effects": "541&amp;30"
+  },
+  {
+    "ID": 751,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1111,
+    "neededItems": 5,
+    "effects": "542&amp;30"
+  },
+  {
+    "ID": 752,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1111,
+    "neededItems": 6,
+    "effects": "546&amp;10"
+  },
+  {
+    "ID": 753,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1111,
+    "neededItems": 7,
+    "effects": "537&amp;15"
+  },
+  {
+    "ID": 754,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1111,
+    "neededItems": 8,
+    "effects": "538&amp;93+10"
+  },
+  {
+    "ID": 755,
+    "comment1": "BtH Warden Gold",
+    "comment2": "BtH PvP set",
+    "setID": 1111,
+    "neededItems": 9,
+    "effects": "547&amp;20"
+  },
+  {
+    "ID": 756,
+    "comment1": "BtH Fortress Breaker Bronze",
+    "comment2": "BtH PvE set",
+    "setID": 1112,
+    "neededItems": 2,
+    "effects": "511&amp;97+5,512&amp;98+5,510&amp;95+5"
+  },
+  {
+    "ID": 757,
+    "comment1": "BtH Fortress Breaker Bronze",
+    "comment2": "BtH PvE set",
+    "setID": 1112,
+    "neededItems": 3,
+    "effects": "549&amp;10"
+  },
+  {
+    "ID": 758,
+    "comment1": "BtH Fortress Breaker Bronze",
+    "comment2": "BtH PvE set",
+    "setID": 1112,
+    "neededItems": 4,
+    "effects": "556&amp;5"
+  },
+  {
+    "ID": 759,
+    "comment1": "BtH Fortress Breaker Bronze",
+    "comment2": "BtH PvE set",
+    "setID": 1112,
+    "neededItems": 5,
+    "effects": "560&amp;5"
+  },
+  {
+    "ID": 760,
+    "comment1": "BtH Fortress Breaker Bronze",
+    "comment2": "BtH PvE set",
+    "setID": 1112,
+    "neededItems": 6,
+    "effects": "511&amp;97+10,512&amp;98+10,510&amp;95+10"
+  },
+  {
+    "ID": 761,
+    "comment1": "BtH Fortress Breaker Bronze",
+    "comment2": "BtH PvE set",
+    "setID": 1112,
+    "neededItems": 7,
+    "effects": "553&amp;10"
+  },
+  {
+    "ID": 762,
+    "comment1": "BtH Fortress Breaker Bronze",
+    "comment2": "BtH PvE set",
+    "setID": 1112,
+    "neededItems": 8,
+    "effects": "557&amp;30"
+  },
+  {
+    "ID": 763,
+    "comment1": "BtH Fortress Breaker Bronze",
+    "comment2": "BtH PvE set",
+    "setID": 1112,
+    "neededItems": 9,
+    "effects": "556&amp;30"
+  },
+  {
+    "ID": 764,
+    "comment1": "BtH Fortress Breaker Silver",
+    "comment2": "BtH PvE set",
+    "setID": 1113,
+    "neededItems": 2,
+    "effects": "511&amp;97+10,512&amp;98+10,510&amp;95+10"
+  },
+  {
+    "ID": 765,
+    "comment1": "BtH Fortress Breaker Silver",
+    "comment2": "BtH PvE set",
+    "setID": 1113,
+    "neededItems": 3,
+    "effects": "549&amp;10"
+  },
+  {
+    "ID": 766,
+    "comment1": "BtH Fortress Breaker Silver",
+    "comment2": "BtH PvE set",
+    "setID": 1113,
+    "neededItems": 4,
+    "effects": "556&amp;5"
+  },
+  {
+    "ID": 767,
+    "comment1": "BtH Fortress Breaker Silver",
+    "comment2": "BtH PvE set",
+    "setID": 1113,
+    "neededItems": 5,
+    "effects": "560&amp;5"
+  },
+  {
+    "ID": 768,
+    "comment1": "BtH Fortress Breaker Silver",
+    "comment2": "BtH PvE set",
+    "setID": 1113,
+    "neededItems": 6,
+    "effects": "511&amp;97+15,512&amp;98+15,510&amp;95+15"
+  },
+  {
+    "ID": 769,
+    "comment1": "BtH Fortress Breaker Silver",
+    "comment2": "BtH PvE set",
+    "setID": 1113,
+    "neededItems": 7,
+    "effects": "553&amp;20"
+  },
+  {
+    "ID": 770,
+    "comment1": "BtH Fortress Breaker Silver",
+    "comment2": "BtH PvE set",
+    "setID": 1113,
+    "neededItems": 8,
+    "effects": "557&amp;50"
+  },
+  {
+    "ID": 771,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1113,
+    "neededItems": 9,
+    "effects": "556&amp;50"
+  },
+  {
+    "ID": 772,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1114,
+    "neededItems": 2,
+    "effects": "511&amp;97+15,512&amp;98+15,510&amp;95+15"
+  },
+  {
+    "ID": 773,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1114,
+    "neededItems": 3,
+    "effects": "549&amp;10"
+  },
+  {
+    "ID": 774,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1114,
+    "neededItems": 4,
+    "effects": "556&amp;5"
+  },
+  {
+    "ID": 775,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1114,
+    "neededItems": 5,
+    "effects": "560&amp;5"
+  },
+  {
+    "ID": 776,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1114,
+    "neededItems": 6,
+    "effects": "511&amp;97+20,512&amp;98+20,510&amp;95+20"
+  },
+  {
+    "ID": 777,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1114,
+    "neededItems": 7,
+    "effects": "553&amp;40"
+  },
+  {
+    "ID": 778,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1114,
+    "neededItems": 8,
+    "effects": "557&amp;75"
+  },
+  {
+    "ID": 779,
+    "comment1": "BtH Fortress Breaker Gold",
+    "comment2": "BtH PvE set",
+    "setID": 1114,
+    "neededItems": 9,
+    "effects": "556&amp;75"
+  },
+  {
+    "ID": 780,
+    "comment1": "BtH Caravaneer Bronze",
+    "comment2": "BtH Trading set",
+    "setID": 1115,
+    "neededItems": 2,
+    "effects": "503&amp;20"
+  },
+  {
+    "ID": 781,
+    "comment1": "BtH Caravaneer Bronze",
+    "comment2": "BtH Trading set",
+    "setID": 1115,
+    "neededItems": 4,
+    "effects": "502&amp;5"
+  },
+  {
+    "ID": 782,
+    "comment1": "BtH Caravaneer Bronze",
+    "comment2": "BtH Trading set",
+    "setID": 1115,
+    "neededItems": 5,
+    "effects": "573&amp;94+5"
+  },
+  {
+    "ID": 783,
+    "comment1": "BtH Caravaneer Silver",
+    "comment2": "BtH Trading set",
+    "setID": 1116,
+    "neededItems": 2,
+    "effects": "503&amp;25"
+  },
+  {
+    "ID": 784,
+    "comment1": "BtH Caravaneer Silver",
+    "comment2": "BtH Trading set",
+    "setID": 1116,
+    "neededItems": 4,
+    "effects": "502&amp;10"
+  },
+  {
+    "ID": 785,
+    "comment1": "BtH Caravaneer Silver",
+    "comment2": "BtH Trading set",
+    "setID": 1116,
+    "neededItems": 5,
+    "effects": "573&amp;94+10"
+  },
+  {
+    "ID": 786,
+    "comment1": "BtH Caravaneer Gold",
+    "comment2": "BtH Trading set",
+    "setID": 1117,
+    "neededItems": 2,
+    "effects": "503&amp;30"
+  },
+  {
+    "ID": 787,
+    "comment1": "BtH Caravaneer Gold",
+    "comment2": "BtH Trading set",
+    "setID": 1117,
+    "neededItems": 4,
+    "effects": "502&amp;15"
+  },
+  {
+    "ID": 788,
+    "comment1": "BtH Caravaneer Gold",
+    "comment2": "BtH Trading set",
+    "setID": 1117,
+    "neededItems": 5,
+    "effects": "573&amp;94+15"
   }
 ]

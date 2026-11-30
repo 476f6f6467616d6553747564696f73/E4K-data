@@ -1,0 +1,428 @@
+[
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 1,
+    "x": 3,
+    "y": 0,
+    "resourceCampID": 303
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 2,
+    "x": 13,
+    "y": 0,
+    "resourceCampID": 202
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 3,
+    "x": 26,
+    "y": 1,
+    "resourceCampID": 302
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 4,
+    "x": 9,
+    "y": 2,
+    "resourceCampID": 402
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 5,
+    "x": 30,
+    "y": 3,
+    "resourceCampID": 402
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 6,
+    "x": 6,
+    "y": 5,
+    "resourceCampID": 302
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 7,
+    "x": 14,
+    "y": 5,
+    "resourceCampID": 201
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 8,
+    "x": 18,
+    "y": 5,
+    "resourceCampID": 301
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 9,
+    "x": 22,
+    "y": 5,
+    "resourceCampID": 401
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 10,
+    "x": 26,
+    "y": 6,
+    "resourceCampID": 201
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 11,
+    "x": 33,
+    "y": 6,
+    "resourceCampID": 202
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 12,
+    "x": 10,
+    "y": 7,
+    "tradingCampID": 101
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 13,
+    "x": 3,
+    "y": 8,
+    "resourceCampID": 202
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 14,
+    "x": 20,
+    "y": 9,
+    "resourceCampID": 300
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 15,
+    "x": 29,
+    "y": 9,
+    "resourceCampID": 301
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 16,
+    "x": 36,
+    "y": 9,
+    "resourceCampID": 302
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 17,
+    "x": 7,
+    "y": 10,
+    "resourceCampID": 401
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 18,
+    "x": 17,
+    "y": 11,
+    "resourceCampID": 300
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 19,
+    "x": 1,
+    "y": 12,
+    "resourceCampID": 402
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 20,
+    "x": 12,
+    "y": 12,
+    "resourceCampID": 400
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 21,
+    "x": 25,
+    "y": 12,
+    "resourceCampID": 200
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 22,
+    "x": 32,
+    "y": 12,
+    "resourceCampID": 401
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 23,
+    "x": 21,
+    "y": 13,
+    "resourceCampID": 200
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 24,
+    "x": 29,
+    "y": 13,
+    "tradingCampID": 100
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 25,
+    "x": 38,
+    "y": 13,
+    "resourceCampID": 402
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 26,
+    "x": 5,
+    "y": 14,
+    "resourceCampID": 301
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 27,
+    "x": 16,
+    "y": 14,
+    "resourceCampID": 300
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 28,
+    "x": 12,
+    "y": 16,
+    "resourceCampID": 400
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 29,
+    "x": 19,
+    "y": 16,
+    "resourceCampID": 200
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 30,
+    "x": 23,
+    "y": 16,
+    "tradingCampID": 100
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 31,
+    "x": 33,
+    "y": 16,
+    "resourceCampID": 201
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 32,
+    "x": 8,
+    "y": 17,
+    "tradingCampID": 100
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 33,
+    "x": 27,
+    "y": 17,
+    "tradingCampID": 100
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 34,
+    "x": 5,
+    "y": 18,
+    "resourceCampID": 201
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 35,
+    "x": 15,
+    "y": 19,
+    "resourceCampID": 400
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 36,
+    "x": 29,
+    "y": 19,
+    "tradingCampID": 100
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 37,
+    "x": 10,
+    "y": 20,
+    "tradingCampID": 100
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 38,
+    "x": 33,
+    "y": 20,
+    "resourceCampID": 301
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 39,
+    "x": 25,
+    "y": 21,
+    "resourceCampID": 400
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 40,
+    "x": 5,
+    "y": 22,
+    "tradingCampID": 101
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 41,
+    "x": 13,
+    "y": 22,
+    "tradingCampID": 100
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 42,
+    "x": 21,
+    "y": 22,
+    "resourceCampID": 300
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 43,
+    "x": 18,
+    "y": 24,
+    "resourceCampID": 200
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 44,
+    "x": 26,
+    "y": 24,
+    "resourceCampID": 400
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 45,
+    "x": 33,
+    "y": 24,
+    "resourceCampID": 401
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 46,
+    "x": 0,
+    "y": 25,
+    "resourceCampID": 302
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 47,
+    "x": 6,
+    "y": 26,
+    "resourceCampID": 401
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 48,
+    "x": 11,
+    "y": 26,
+    "resourceCampID": 200
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 49,
+    "x": 15,
+    "y": 26,
+    "resourceCampID": 200
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 50,
+    "x": 22,
+    "y": 26,
+    "resourceCampID": 300
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 51,
+    "x": 37,
+    "y": 26,
+    "resourceCampID": 202
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 52,
+    "x": 25,
+    "y": 28,
+    "resourceCampID": 400
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 53,
+    "x": 31,
+    "y": 28,
+    "tradingCampID": 101
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 54,
+    "x": 2,
+    "y": 29,
+    "resourceCampID": 202
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 55,
+    "x": 9,
+    "y": 29,
+    "resourceCampID": 301
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 56,
+    "x": 19,
+    "y": 29,
+    "resourceCampID": 300
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 57,
+    "x": 16,
+    "y": 30,
+    "tradingCampID": 100
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 58,
+    "x": 35,
+    "y": 30,
+    "resourceCampID": 302
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 59,
+    "x": 28,
+    "y": 31,
+    "resourceCampID": 201
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 60,
+    "x": 5,
+    "y": 32,
+    "tradingCampID": 102
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 61,
+    "x": 12,
+    "y": 32,
+    "resourceCampID": 201
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 62,
+    "x": 16,
+    "y": 33,
+    "tradingCampID": 101
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 63,
+    "x": 20,
+    "y": 33,
+    "resourceCampID": 401
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 64,
+    "x": 24,
+    "y": 33,
+    "resourceCampID": 301
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 65,
+    "x": 32,
+    "y": 33,
+    "resourceCampID": 402
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 66,
+    "x": 8,
+    "y": 35,
+    "resourceCampID": 402
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 67,
+    "x": 37,
+    "y": 35,
+    "resourceCampID": 403
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 68,
+    "x": 1,
+    "y": 36,
+    "resourceCampID": 203
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 69,
+    "x": 29,
+    "y": 36,
+    "tradingCampID": 102
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 70,
+    "x": 12,
+    "y": 37,
+    "resourceCampID": 302
+  },
+  {
+    "allianceBattlegroundAreaTypeSpawnID": 71,
+    "x": 25,
+    "y": 38,
+    "resourceCampID": 202
+  }
+]

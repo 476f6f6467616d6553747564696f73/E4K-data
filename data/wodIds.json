@@ -526,6 +526,24 @@
     "type": "-"
   },
   {
+    "wodID": 905232,
+    "group": "Mapobject",
+    "name": "JadeCitadel",
+    "type": "-"
+  },
+  {
+    "wodID": 905233,
+    "group": "Mapobject",
+    "name": "JadeOasis",
+    "type": "-"
+  },
+  {
+    "wodID": 905234,
+    "group": "Mapobject",
+    "name": "JadePalaceFortress",
+    "type": "-"
+  },
+  {
     "wodID": 906000,
     "group": "Mapobject",
     "name": "AreaConnection",

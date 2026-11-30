@@ -3298,5 +3298,420 @@
     "wearerID": 2,
     "areaTypeID": "21,34",
     "name": "ARELootGloryAdditionalWaves"
+  },
+  {
+    "equipmentEffectID": 470,
+    "crossplayID": 470,
+    "effectID": 502,
+    "wearerID": 1,
+    "name": "hideoutCapacity"
+  },
+  {
+    "equipmentEffectID": 502,
+    "crossplayID": 502,
+    "effectID": 800,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 503,
+    "crossplayID": 503,
+    "effectID": 801,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 504,
+    "crossplayID": 504,
+    "effectID": 802,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 505,
+    "crossplayID": 505,
+    "effectID": 803,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 506,
+    "crossplayID": 506,
+    "effectID": 804,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 507,
+    "crossplayID": 507,
+    "effectID": 805,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 508,
+    "crossplayID": 508,
+    "effectID": 806,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 509,
+    "crossplayID": 509,
+    "effectID": 807,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 510,
+    "crossplayID": 510,
+    "effectID": 808,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 511,
+    "crossplayID": 511,
+    "effectID": 809,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 512,
+    "crossplayID": 512,
+    "effectID": 810,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 513,
+    "crossplayID": 513,
+    "effectID": 811,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 514,
+    "crossplayID": 514,
+    "effectID": 812,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 515,
+    "crossplayID": 515,
+    "effectID": 813,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 516,
+    "crossplayID": 516,
+    "effectID": 814,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 517,
+    "crossplayID": 517,
+    "effectID": 815,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 518,
+    "crossplayID": 518,
+    "effectID": 816,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 520,
+    "crossplayID": 520,
+    "effectID": 818,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 521,
+    "crossplayID": 521,
+    "effectID": 819,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 522,
+    "crossplayID": 522,
+    "effectID": 820,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 523,
+    "crossplayID": 523,
+    "effectID": 821,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 524,
+    "crossplayID": 524,
+    "effectID": 822,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 525,
+    "crossplayID": 525,
+    "effectID": 823,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 526,
+    "crossplayID": 526,
+    "effectID": 824,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 527,
+    "crossplayID": 527,
+    "effectID": 825,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 528,
+    "crossplayID": 528,
+    "effectID": 826,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 529,
+    "crossplayID": 529,
+    "effectID": 827,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 530,
+    "crossplayID": 530,
+    "effectID": 828,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 532,
+    "crossplayID": 532,
+    "effectID": 830,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 533,
+    "crossplayID": 533,
+    "effectID": 831,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 534,
+    "crossplayID": 534,
+    "effectID": 832,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 535,
+    "crossplayID": 535,
+    "effectID": 833,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 536,
+    "crossplayID": 536,
+    "effectID": 834,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 537,
+    "crossplayID": 537,
+    "effectID": 835,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 538,
+    "crossplayID": 538,
+    "effectID": 836,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 539,
+    "crossplayID": 539,
+    "effectID": 837,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 540,
+    "crossplayID": 540,
+    "effectID": 838,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 541,
+    "crossplayID": 541,
+    "effectID": 839,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 542,
+    "crossplayID": 542,
+    "effectID": 840,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 543,
+    "crossplayID": 543,
+    "effectID": 841,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 544,
+    "crossplayID": 544,
+    "effectID": 842,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 545,
+    "crossplayID": 545,
+    "effectID": 843,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 546,
+    "crossplayID": 546,
+    "effectID": 844,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 547,
+    "crossplayID": 547,
+    "effectID": 845,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 548,
+    "crossplayID": 548,
+    "effectID": 846,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 549,
+    "crossplayID": 549,
+    "effectID": 847,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 550,
+    "crossplayID": 550,
+    "effectID": 848,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 551,
+    "crossplayID": 551,
+    "effectID": 849,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 552,
+    "crossplayID": 552,
+    "effectID": 850,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 553,
+    "crossplayID": 553,
+    "effectID": 851,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 554,
+    "crossplayID": 554,
+    "effectID": 852,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 555,
+    "crossplayID": 555,
+    "effectID": 853,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 556,
+    "crossplayID": 556,
+    "effectID": 854,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 557,
+    "crossplayID": 557,
+    "effectID": 855,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 558,
+    "crossplayID": 558,
+    "effectID": 856,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 559,
+    "crossplayID": 559,
+    "effectID": 857,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 560,
+    "crossplayID": 560,
+    "effectID": 858,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 561,
+    "crossplayID": 561,
+    "effectID": 859,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 562,
+    "crossplayID": 562,
+    "effectID": 860,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 563,
+    "crossplayID": 563,
+    "effectID": 861,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 564,
+    "crossplayID": 564,
+    "effectID": 862,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 565,
+    "crossplayID": 565,
+    "effectID": 863,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 566,
+    "crossplayID": 566,
+    "effectID": 864,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 567,
+    "crossplayID": 567,
+    "effectID": 865,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 573,
+    "crossplayID": 573,
+    "effectID": 871,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 574,
+    "crossplayID": 574,
+    "effectID": 872,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 575,
+    "crossplayID": 575,
+    "effectID": 873,
+    "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 576,
+    "crossplayID": 576,
+    "effectID": 874,
+    "wearerID": 2
   }
 ]

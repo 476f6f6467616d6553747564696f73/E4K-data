@@ -3887,5 +3887,23 @@
     "neededPointsForRewards": "5,10,15,30",
     "rewardIDs": "20692,20693,20694,20695,20691,20690,20689",
     "topXValue": "10,3"
+  },
+  {
+    "leaguetypeEventsID": 676,
+    "leaguetypeID": 1,
+    "eventID": 139,
+    "rewardSetID": 1,
+    "neededPointsForRewards": "5,10,20,35",
+    "rewardIDs": "24520,24521,24522,24523,24519,24518,24517",
+    "topXValue": "10,3"
+  },
+  {
+    "leaguetypeEventsID": 677,
+    "leaguetypeID": 1,
+    "eventID": 139,
+    "rewardSetID": 2,
+    "neededPointsForRewards": "5,10,20,35",
+    "rewardIDs": "24675,24676,24677,24678,24674,24673,24672",
+    "topXValue": "10,3"
   }
 ]

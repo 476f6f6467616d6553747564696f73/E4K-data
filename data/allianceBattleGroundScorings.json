@@ -10,5 +10,9 @@
   {
     "scoringID": 2,
     "scoring": "AllianceTower"
+  },
+  {
+    "scoringID": 3,
+    "scoring": "AllianceJade"
   }
 ]

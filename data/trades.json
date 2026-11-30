@@ -1,0 +1,338 @@
+[
+  {
+    "tradeID": 10,
+    "costJadeBlades": 20,
+    "mainRewardID": 12101,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 1,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 11,
+    "costJadeBlades": 20,
+    "mainRewardID": 12102,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 2,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 12,
+    "costJadeBlades": 20,
+    "mainRewardID": 12103,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 3,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 13,
+    "costJadeBlades": 20,
+    "mainRewardID": 12104,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 4,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 14,
+    "costJadeBlades": 20,
+    "mainRewardID": 12105,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 5,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 15,
+    "costJadeBlades": 20,
+    "mainRewardID": 12106,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 6,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 20,
+    "costSilkCoat": 20,
+    "mainRewardID": 12201,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 1,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 21,
+    "costSilkCoat": 20,
+    "mainRewardID": 12202,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 2,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 22,
+    "costSilkCoat": 20,
+    "mainRewardID": 12203,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 3,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 23,
+    "costSilkCoat": 20,
+    "mainRewardID": 12204,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 4,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 24,
+    "costSilkCoat": 20,
+    "mainRewardID": 12205,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 5,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 25,
+    "costSilkCoat": 20,
+    "mainRewardID": 12206,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 6,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 30,
+    "costJadeArrowheads": 20,
+    "mainRewardID": 12301,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 1,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 31,
+    "costJadeArrowheads": 20,
+    "mainRewardID": 12302,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 2,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 32,
+    "costJadeArrowheads": 20,
+    "mainRewardID": 12303,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 3,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 33,
+    "costJadeArrowheads": 20,
+    "mainRewardID": 12304,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 4,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 34,
+    "costJadeArrowheads": 20,
+    "mainRewardID": 12305,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 5,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 35,
+    "costJadeArrowheads": 20,
+    "mainRewardID": 12306,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 6,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 40,
+    "costSilkVeil": 20,
+    "mainRewardID": 12401,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 1,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 41,
+    "costSilkVeil": 20,
+    "mainRewardID": 12402,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 2,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 42,
+    "costSilkVeil": 20,
+    "mainRewardID": 12403,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 3,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 43,
+    "costSilkVeil": 20,
+    "mainRewardID": 12404,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 4,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 44,
+    "costSilkVeil": 20,
+    "mainRewardID": 12405,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 5,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 45,
+    "costSilkVeil": 20,
+    "mainRewardID": 12406,
+    "secondaryRewardID": 12095,
+    "resourceConsumed": 20,
+    "tradeGroupID": 6,
+    "lootCapacityCost": 200
+  },
+  {
+    "tradeID": 50,
+    "costRawJadeite": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12107,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 1,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 51,
+    "costRawJadeite": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12108,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 2,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 52,
+    "costRawJadeite": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12109,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 3,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 53,
+    "costRawJadeite": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12110,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 4,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 54,
+    "costRawJadeite": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12111,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 5,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 55,
+    "costRawJadeite": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12112,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 6,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 60,
+    "costRawSilk": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12207,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 1,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 61,
+    "costRawSilk": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12208,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 2,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 62,
+    "costRawSilk": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12209,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 3,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 63,
+    "costRawSilk": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12210,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 4,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 64,
+    "costRawSilk": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12211,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 5,
+    "lootCapacityCost": 800
+  },
+  {
+    "tradeID": 65,
+    "costRawSilk": 480,
+    "costVarnish": 320,
+    "mainRewardID": 12212,
+    "secondaryRewardID": 12094,
+    "resourceConsumed": 40,
+    "tradeGroupID": 6,
+    "lootCapacityCost": 800
+  }
+]

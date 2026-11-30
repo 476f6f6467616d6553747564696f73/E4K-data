@@ -1115,5 +1115,474 @@
     "name": "raidBossWallRegenerationDelayAllFungalSwarm",
     "effectTypeID": 212,
     "areaTypeID": 43
+  },
+  {
+    "effectID": 800,
+    "crossplayID": 800,
+    "name": "BtHTradeUnitsBoost",
+    "effectTypeID": 219,
+    "areaTypeID": 44
+  },
+  {
+    "effectID": 801,
+    "crossplayID": 801,
+    "name": "BtHTradingMovementSpeedBonus",
+    "effectTypeID": 15,
+    "areaTypeID": 44
+  },
+  {
+    "effectID": 802,
+    "crossplayID": 802,
+    "name": "BtHLootCapacityBoost",
+    "effectTypeID": 114,
+    "areaTypeID": 44
+  },
+  {
+    "effectID": 803,
+    "crossplayID": 803,
+    "name": "BtHStatuetteFortressLootBoost",
+    "effectTypeID": 168,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 804,
+    "crossplayID": 804,
+    "name": "BtHStatuetteCastleLootBoost",
+    "effectTypeID": 168,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 805,
+    "crossplayID": 805,
+    "name": "BtHStatuetteFortressLootProtection",
+    "effectTypeID": 221,
+    "areaTypeID": 1
+  },
+  {
+    "effectID": 806,
+    "crossplayID": 806,
+    "name": "BtHDefenseBoostYard",
+    "effectTypeID": 32,
+    "areaTypeID": 1
+  },
+  {
+    "effectID": 807,
+    "crossplayID": 807,
+    "name": "BtHAmountBoostWall",
+    "effectTypeID": 12,
+    "areaTypeID": 1
+  },
+  {
+    "effectID": 808,
+    "crossplayID": 808,
+    "name": "BtHRawJadeiteFortressLootBoost",
+    "effectTypeID": 168,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 809,
+    "crossplayID": 809,
+    "name": "BtHRawVarnishFortressLootBoost",
+    "effectTypeID": 168,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 810,
+    "crossplayID": 810,
+    "name": "BtHRawSilkFortressLootBoost",
+    "effectTypeID": 168,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 811,
+    "crossplayID": 811,
+    "name": "BtHRecuitmentSpeedBoostAll",
+    "effectTypeID": 86,
+    "areaTypeID": 1
+  },
+  {
+    "effectID": 812,
+    "crossplayID": 812,
+    "name": "BtHToolProductionSpeedBoostAll",
+    "effectTypeID": 117,
+    "areaTypeID": 1
+  },
+  {
+    "effectID": 813,
+    "crossplayID": 813,
+    "name": "BtHPvPWallReduction",
+    "effectTypeID": 19,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 814,
+    "crossplayID": 814,
+    "name": "BtHPvPGateReduction",
+    "effectTypeID": 20,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 815,
+    "crossplayID": 815,
+    "name": "BtHPvPMoatReduction",
+    "effectTypeID": 21,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 816,
+    "crossplayID": 816,
+    "name": "BtHPvPAttackBonus",
+    "effectTypeID": 36,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 818,
+    "crossplayID": 818,
+    "name": "BtHPvPAttackBoostYard",
+    "effectTypeID": 33,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 819,
+    "crossplayID": 819,
+    "name": "BtHSpeedBonus",
+    "effectTypeID": 15,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 820,
+    "crossplayID": 820,
+    "name": "BtHStealthBonus",
+    "effectTypeID": 17,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 821,
+    "crossplayID": 821,
+    "name": "BtHAttackBonusUnit",
+    "effectTypeID": 148,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 822,
+    "crossplayID": 822,
+    "name": "BtHAttackUnitAmountFlankBoost",
+    "effectTypeID": 28,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 823,
+    "crossplayID": 823,
+    "name": "BtHAttackUnitAmountFrontBoost",
+    "effectTypeID": 34,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 824,
+    "crossplayID": 824,
+    "name": "BtHPvPMeleeAttackBoost",
+    "effectTypeID": 23,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 825,
+    "crossplayID": 825,
+    "name": "BtHPvPRangeAttackBoost",
+    "effectTypeID": 24,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 826,
+    "crossplayID": 826,
+    "name": "BtHLootCapacity",
+    "effectTypeID": 37,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 827,
+    "crossplayID": 827,
+    "name": "BtHAttackUnitAmountCourtyardBoost",
+    "effectTypeID": 180,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 828,
+    "crossplayID": 828,
+    "name": "BtHPvPAdditionalWaves",
+    "effectTypeID": 156,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 830,
+    "crossplayID": 830,
+    "name": "BtHPvPWallBonus",
+    "effectTypeID": 6,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 831,
+    "crossplayID": 831,
+    "name": "BtHPvPGateBonus",
+    "effectTypeID": 7,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 832,
+    "crossplayID": 832,
+    "name": "BtHPvPMoatBonus",
+    "effectTypeID": 8,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 833,
+    "crossplayID": 833,
+    "name": "BtHDefenceFrontBoost",
+    "effectTypeID": 49,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 834,
+    "crossplayID": 834,
+    "name": "BtHDefenceFlankBoost",
+    "effectTypeID": 50,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 835,
+    "crossplayID": 835,
+    "name": "BtHDefenceUnitAmountWall",
+    "effectTypeID": 12,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 836,
+    "crossplayID": 836,
+    "name": "BtHCurrencyLootMalus",
+    "effectTypeID": 221,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 837,
+    "crossplayID": 837,
+    "name": "BtHPerceptionBonus",
+    "effectTypeID": 3,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 838,
+    "crossplayID": 838,
+    "name": "BtHRefineOutput",
+    "effectTypeID": 188,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 839,
+    "crossplayID": 839,
+    "name": "BtHPvPMeleeBonus",
+    "effectTypeID": 9,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 840,
+    "crossplayID": 840,
+    "name": "BtHPvPRangedBonus",
+    "effectTypeID": 10,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 841,
+    "crossplayID": 841,
+    "name": "BtHDefenceBonus",
+    "effectTypeID": 31,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 842,
+    "crossplayID": 842,
+    "name": "BtHRecruitmentTimeBoost",
+    "effectTypeID": 126,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 843,
+    "crossplayID": 843,
+    "name": "BtHDefenceUnitAmountWallBonus",
+    "effectTypeID": 12,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 844,
+    "crossplayID": 844,
+    "name": "BtHSurvivalBoost",
+    "effectTypeID": 58,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 845,
+    "crossplayID": 845,
+    "name": "BtHHideoutCapacity",
+    "effectTypeID": 35,
+    "areaTypeID": "1,46"
+  },
+  {
+    "effectID": 846,
+    "crossplayID": 846,
+    "name": "BtHPvEReturnSpeedBonus",
+    "effectTypeID": 15,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 847,
+    "crossplayID": 847,
+    "name": "BtHPvESpeedBonus",
+    "effectTypeID": 38,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 848,
+    "crossplayID": 848,
+    "name": "BtHPvEAttackBonus",
+    "effectTypeID": 36,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 849,
+    "crossplayID": 849,
+    "name": "BtHPvEAttackFrontBonus",
+    "effectTypeID": 53,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 850,
+    "crossplayID": 850,
+    "name": "BtHPvEAttackFlankBonus",
+    "effectTypeID": 54,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 851,
+    "crossplayID": 851,
+    "name": "BtHPvEAttackCourtyardBonus",
+    "effectTypeID": 33,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 852,
+    "crossplayID": 852,
+    "name": "BtHPvEUnitAmountFlankBoost",
+    "effectTypeID": 28,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 853,
+    "crossplayID": 853,
+    "name": "BtHPvEUnitAmountFrontBoost",
+    "effectTypeID": 34,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 854,
+    "crossplayID": 854,
+    "name": "BtHPvEWallReduction",
+    "effectTypeID": 19,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 855,
+    "crossplayID": 855,
+    "name": "BtHPvEGateReduction",
+    "effectTypeID": 20,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 856,
+    "crossplayID": 856,
+    "name": "BtHPvEMoatReduction",
+    "effectTypeID": 21,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 857,
+    "crossplayID": 857,
+    "name": "BtHPvELootBonus",
+    "effectTypeID": 16,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 858,
+    "crossplayID": 858,
+    "name": "BtHPvEMeleeAttackBoost",
+    "effectTypeID": 23,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 859,
+    "crossplayID": 859,
+    "name": "BtHPvERangeAttackBoost",
+    "effectTypeID": 24,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 860,
+    "crossplayID": 860,
+    "name": "BtHPvEAdditionalWaves",
+    "effectTypeID": 156,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 861,
+    "crossplayID": 861,
+    "name": "BtHBuffWallBonus",
+    "effectTypeID": 6,
+    "areaTypeID": 46
+  },
+  {
+    "effectID": 862,
+    "crossplayID": 862,
+    "name": "BtHBuffGateBonus",
+    "effectTypeID": 7,
+    "areaTypeID": 46
+  },
+  {
+    "effectID": 863,
+    "crossplayID": 863,
+    "name": "BtHBuffMoatBonus",
+    "effectTypeID": 8,
+    "areaTypeID": 46
+  },
+  {
+    "effectID": 864,
+    "crossplayID": 864,
+    "name": "BtHBuffUnitsWallBonus",
+    "effectTypeID": 12,
+    "areaTypeID": 46
+  },
+  {
+    "effectID": 865,
+    "crossplayID": 865,
+    "name": "BtHBuffDefenceCourtyardBoost",
+    "effectTypeID": 32,
+    "areaTypeID": 46
+  },
+  {
+    "effectID": 871,
+    "crossplayID": 871,
+    "name": "BtHTradeRestoredStatuettesBoost",
+    "effectTypeID": 168,
+    "areaTypeID": 45
+  },
+  {
+    "effectID": 872,
+    "crossplayID": 872,
+    "name": "BtHBuffHideoutCapacity",
+    "effectTypeID": 35,
+    "areaTypeID": 1
+  },
+  {
+    "effectID": 873,
+    "crossplayID": 873,
+    "name": "BtHToolProductionSpeedBoostAll",
+    "effectTypeID": 117,
+    "areaTypeID": 45
   }
 ]
