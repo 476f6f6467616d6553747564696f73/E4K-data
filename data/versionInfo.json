@@ -1,7 +1,7 @@
 {
-  "version": "789.RC.07",
-  "date": "24/11/2026 11:09:59",
+  "version": "790.RC.03",
+  "date": "26/11/2026 12:23:34",
   "included": {
-    "features": "Live,Naga,-,NovemberSales_Fixes"
+    "features": "Live,Naga,-,JadeEmpire,JadeGacha,JadeCIContainer,JadeEffects,NovemberSales_Fixes,NovemberSales_Fixes_Effects"
   }
 }

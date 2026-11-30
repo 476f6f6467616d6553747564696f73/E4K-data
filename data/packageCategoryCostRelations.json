@@ -148,5 +148,11 @@
     "crossplayID": 25,
     "categoryID": 125,
     "currencyID": 64
+  },
+  {
+    "id": 26,
+    "crossplayID": 26,
+    "categoryID": 126,
+    "currencyID": 123
   }
 ]

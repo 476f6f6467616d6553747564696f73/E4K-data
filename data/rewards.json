@@ -8645,6 +8645,90 @@
     "addDragonScaleArrows": 15000
   },
   {
+    "rewardID": 41000,
+    "comment1": "Ruby",
+    "comment2": "Jade Arrowheads",
+    "addJadeArrowheads": 30000
+  },
+  {
+    "rewardID": 41001,
+    "comment1": "Long",
+    "comment2": "Jade Arrowheads",
+    "addJadeArrowheads": 25000
+  },
+  {
+    "rewardID": 41100,
+    "comment1": "Ruby",
+    "comment2": "Jade Blades",
+    "addJadeBlades": 30000
+  },
+  {
+    "rewardID": 41101,
+    "comment1": "Long",
+    "comment2": "Jade Blades",
+    "addJadeBlades": 25000
+  },
+  {
+    "rewardID": 41200,
+    "comment1": "Ruby",
+    "comment2": "Silk Veil",
+    "addSilkVeil": 30000
+  },
+  {
+    "rewardID": 41201,
+    "comment1": "Long",
+    "comment2": "Silk Veil",
+    "addSilkVeil": 25000
+  },
+  {
+    "rewardID": 41300,
+    "comment1": "Ruby",
+    "comment2": "Silk Coat",
+    "addSilkCoat": 30000
+  },
+  {
+    "rewardID": 41301,
+    "comment1": "Long",
+    "comment2": "Silk Coat",
+    "addSilkCoat": 25000
+  },
+  {
+    "rewardID": 41400,
+    "comment1": "Short",
+    "comment2": "Jadeite to Caravan Ingnot",
+    "addCaravanIngot": 10000
+  },
+  {
+    "rewardID": 41401,
+    "comment1": "Long",
+    "comment2": "Jadeite to Caravan Ingnot",
+    "addCaravanIngot": 8000
+  },
+  {
+    "rewardID": 41500,
+    "comment1": "Short",
+    "comment2": "Varnish to Caravan Ingnot",
+    "addCaravanIngot": 10000
+  },
+  {
+    "rewardID": 41501,
+    "comment1": "Long",
+    "comment2": "Varnish to Caravan Ingnot",
+    "addCaravanIngot": 8000
+  },
+  {
+    "rewardID": 41600,
+    "comment1": "Short",
+    "comment2": "Silk to Caravan Ingnot",
+    "addCaravanIngot": 10000
+  },
+  {
+    "rewardID": 41601,
+    "comment1": "Long",
+    "comment2": "Silk to Caravan Ingnot",
+    "addCaravanIngot": 8000
+  },
+  {
     "rewardID": 60000,
     "comment1": "War of the Realms",
     "comment2": "Bracket LL950 Reward 1",
@@ -43754,6 +43838,2254 @@
     "comment1": "Black Friday Gacha 26 - PvP Castellan",
     "comment2": "Offering to Hasan",
     "addHasanToken": 50
+  },
+  {
+    "rewardID": 24517,
+    "crossplayID": 24517,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker, Exalted Red Imperial Jade Pagoda",
+    "equipmentIDs": 1683,
+    "decoWodID": 4575
+  },
+  {
+    "rewardID": 24518,
+    "crossplayID": 24518,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker War Helm",
+    "equipmentIDs": 1679
+  },
+  {
+    "rewardID": 24519,
+    "crossplayID": 24519,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker",
+    "equipmentIDs": 1678
+  },
+  {
+    "rewardID": 24520,
+    "crossplayID": 24520,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "BtH gacha currency",
+    "addJadeGachaToken": 100
+  },
+  {
+    "rewardID": 24521,
+    "crossplayID": 24521,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 5000",
+    "addGenXP5000": 3
+  },
+  {
+    "rewardID": 24522,
+    "crossplayID": 24522,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Green Imperial Jade Pagoda",
+    "decoWodID": 4576,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24523,
+    "crossplayID": 24523,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker",
+    "equipmentIDs": 1673
+  },
+  {
+    "rewardID": 24524,
+    "crossplayID": 24524,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker War Helm",
+    "equipmentIDs": 1669
+  },
+  {
+    "rewardID": 24525,
+    "crossplayID": 24525,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker Armor",
+    "equipmentIDs": 1670
+  },
+  {
+    "rewardID": 24526,
+    "crossplayID": 24526,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker Mace",
+    "equipmentIDs": 1671
+  },
+  {
+    "rewardID": 24527,
+    "crossplayID": 24527,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Caravaneer Helmet",
+    "equipmentIDs": 1693
+  },
+  {
+    "rewardID": 24528,
+    "crossplayID": 24528,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Caravaneer Armor",
+    "equipmentIDs": 1694
+  },
+  {
+    "rewardID": 24529,
+    "crossplayID": 24529,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Caravaneer Saber",
+    "equipmentIDs": 1695
+  },
+  {
+    "rewardID": 24530,
+    "crossplayID": 24530,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker Horn",
+    "equipmentIDs": 1672
+  },
+  {
+    "rewardID": 24531,
+    "crossplayID": 24531,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Caravaneer Ledger",
+    "equipmentIDs": 1696
+  },
+  {
+    "rewardID": 24532,
+    "crossplayID": 24532,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Purple Jade Shrine",
+    "decoWodID": 4583,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24533,
+    "crossplayID": 24533,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Green Jade Shrine",
+    "decoWodID": 4581,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24534,
+    "crossplayID": 24534,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Alyssa shards x400",
+    "addShardAlyssa": 400
+  },
+  {
+    "rewardID": 24535,
+    "crossplayID": 24535,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Hasan shards x400",
+    "addShardHasan": 400
+  },
+  {
+    "rewardID": 24536,
+    "crossplayID": 24536,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Leo shards x400",
+    "addShardLeo": 400
+  },
+  {
+    "rewardID": 24537,
+    "crossplayID": 24537,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Ashira shards x400",
+    "addShardAshira": 400
+  },
+  {
+    "rewardID": 24538,
+    "crossplayID": 24538,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Horatio shards x400",
+    "addShardHoratio": 400
+  },
+  {
+    "rewardID": 24539,
+    "crossplayID": 24539,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Tizi shards x400",
+    "addShardTizi": 400
+  },
+  {
+    "rewardID": 24540,
+    "crossplayID": 24540,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 250",
+    "addGenXP250": 5
+  },
+  {
+    "rewardID": 24541,
+    "crossplayID": 24541,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 500",
+    "addGenXP500": 5
+  },
+  {
+    "rewardID": 24542,
+    "crossplayID": 24542,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 1000",
+    "addGenXP1000": 5
+  },
+  {
+    "rewardID": 24543,
+    "crossplayID": 24543,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Ladder I",
+    "units": "1298+100"
+  },
+  {
+    "rewardID": 24544,
+    "crossplayID": 24544,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Ram I",
+    "units": "1301+100"
+  },
+  {
+    "rewardID": 24545,
+    "crossplayID": 24545,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Shield I",
+    "units": "1304+100"
+  },
+  {
+    "rewardID": 24546,
+    "crossplayID": 24546,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade War Banner I",
+    "units": "1307+100"
+  },
+  {
+    "rewardID": 24547,
+    "crossplayID": 24547,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Lotus engraved body armor",
+    "equipmentIDs": 421
+  },
+  {
+    "rewardID": 24548,
+    "crossplayID": 24548,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Stingray spear",
+    "equipmentIDs": 35
+  },
+  {
+    "rewardID": 24549,
+    "crossplayID": 24549,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Permafrost helm",
+    "equipmentIDs": 476
+  },
+  {
+    "rewardID": 24550,
+    "crossplayID": 24550,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Crackerjack-in-a-box",
+    "equipmentIDs": 496
+  },
+  {
+    "rewardID": 24551,
+    "crossplayID": 24551,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Dryad warrior",
+    "equipmentIDs": 577
+  },
+  {
+    "rewardID": 24552,
+    "crossplayID": 24552,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker",
+    "equipmentIDs": 1673
+  },
+  {
+    "rewardID": 24553,
+    "crossplayID": 24553,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Oasis Trader",
+    "equipmentIDs": 1697
+  },
+  {
+    "rewardID": 24554,
+    "crossplayID": 24554,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Conqueror Helmet",
+    "equipmentIDs": 1616
+  },
+  {
+    "rewardID": 24555,
+    "crossplayID": 24555,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Conqueror Armor",
+    "equipmentIDs": 1617
+  },
+  {
+    "rewardID": 24556,
+    "crossplayID": 24556,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Conqueror Glaive",
+    "equipmentIDs": 1618
+  },
+  {
+    "rewardID": 24557,
+    "crossplayID": 24557,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Conqueror Banner",
+    "equipmentIDs": 1619
+  },
+  {
+    "rewardID": 24558,
+    "crossplayID": 24558,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Red Jade Shrine",
+    "decoWodID": 4582,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24559,
+    "crossplayID": 24559,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Purple Jade Caravanserai",
+    "decoWodID": 4580,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24560,
+    "crossplayID": 24560,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Alyssa shards x500",
+    "addShardAlyssa": 500
+  },
+  {
+    "rewardID": 24561,
+    "crossplayID": 24561,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Hasan shards x500",
+    "addShardHasan": 500
+  },
+  {
+    "rewardID": 24562,
+    "crossplayID": 24562,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Leo shards x500",
+    "addShardLeo": 500
+  },
+  {
+    "rewardID": 24563,
+    "crossplayID": 24563,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Ashira shards x500",
+    "addShardAshira": 500
+  },
+  {
+    "rewardID": 24564,
+    "crossplayID": 24564,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Horatio shards x500",
+    "addShardHoratio": 500
+  },
+  {
+    "rewardID": 24565,
+    "crossplayID": 24565,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Tizi shards x500",
+    "addShardTizi": 500
+  },
+  {
+    "rewardID": 24566,
+    "crossplayID": 24566,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Kaelrith shards x500",
+    "addShardKaelrith": 500
+  },
+  {
+    "rewardID": 24567,
+    "crossplayID": 24567,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Sasaki shards x500",
+    "addShardSasaki": 500
+  },
+  {
+    "rewardID": 24568,
+    "crossplayID": 24568,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Toril shards x500",
+    "addShardToril": 500
+  },
+  {
+    "rewardID": 24569,
+    "crossplayID": 24569,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 2500",
+    "addGenXP2500": 5
+  },
+  {
+    "rewardID": 24570,
+    "crossplayID": 24570,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Lamellar armor",
+    "equipmentIDs": 14
+  },
+  {
+    "rewardID": 24571,
+    "crossplayID": 24571,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Promise of pain",
+    "equipmentIDs": 263
+  },
+  {
+    "rewardID": 24572,
+    "crossplayID": 24572,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Dorgos Mask",
+    "equipmentIDs": 81
+  },
+  {
+    "rewardID": 24573,
+    "crossplayID": 24573,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Eye of the Invader",
+    "equipmentIDs": 100
+  },
+  {
+    "rewardID": 24574,
+    "crossplayID": 24574,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Phoenix Knight",
+    "equipmentIDs": 681
+  },
+  {
+    "rewardID": 24575,
+    "crossplayID": 24575,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker Jade I",
+    "gemIDs": 563
+  },
+  {
+    "rewardID": 24576,
+    "crossplayID": 24576,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker Jade II",
+    "gemIDs": 564
+  },
+  {
+    "rewardID": 24577,
+    "crossplayID": 24577,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker Seal I",
+    "gemIDs": 565
+  },
+  {
+    "rewardID": 24578,
+    "crossplayID": 24578,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Fortress Breaker Seal II",
+    "gemIDs": 566
+  },
+  {
+    "rewardID": 24579,
+    "crossplayID": 24579,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Varnish Fortress Breaker",
+    "equipmentIDs": 1684
+  },
+  {
+    "rewardID": 24580,
+    "crossplayID": 24580,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Jadeite Fortress Breaker",
+    "equipmentIDs": 1687
+  },
+  {
+    "rewardID": 24581,
+    "crossplayID": 24581,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Silk Fortress Breaker",
+    "equipmentIDs": 1690
+  },
+  {
+    "rewardID": 24582,
+    "crossplayID": 24582,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Bronze Warden",
+    "equipmentIDs": 1658
+  },
+  {
+    "rewardID": 24583,
+    "crossplayID": 24583,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker War Helm",
+    "equipmentIDs": 1674
+  },
+  {
+    "rewardID": 24584,
+    "crossplayID": 24584,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker Armor",
+    "equipmentIDs": 1675
+  },
+  {
+    "rewardID": 24585,
+    "crossplayID": 24585,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker Mace",
+    "equipmentIDs": 1676
+  },
+  {
+    "rewardID": 24586,
+    "crossplayID": 24586,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Caravaneer Helmet",
+    "equipmentIDs": 1698
+  },
+  {
+    "rewardID": 24587,
+    "crossplayID": 24587,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Caravaneer Armor",
+    "equipmentIDs": 1699
+  },
+  {
+    "rewardID": 24588,
+    "crossplayID": 24588,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Caravaneer Saber",
+    "equipmentIDs": 1700
+  },
+  {
+    "rewardID": 24589,
+    "crossplayID": 24589,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Armor of the desert legion",
+    "equipmentIDs": 617
+  },
+  {
+    "rewardID": 24590,
+    "crossplayID": 24590,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "The scorpion tail",
+    "equipmentIDs": 442
+  },
+  {
+    "rewardID": 24591,
+    "crossplayID": 24591,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Helmet of the desert legion",
+    "equipmentIDs": 443
+  },
+  {
+    "rewardID": 24592,
+    "crossplayID": 24592,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Ivory crown",
+    "equipmentIDs": 439
+  },
+  {
+    "rewardID": 24593,
+    "crossplayID": 24593,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Apprentice summoner",
+    "equipmentIDs": 545
+  },
+  {
+    "rewardID": 24594,
+    "crossplayID": 24594,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Materials TCI (2 days)",
+    "constructionItemIDs": 1389
+  },
+  {
+    "rewardID": 24595,
+    "crossplayID": 24595,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Red Jade Caravanserai",
+    "decoWodID": 4579,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24596,
+    "crossplayID": 24596,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Green Jade Caravanserai",
+    "decoWodID": 4578,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24597,
+    "crossplayID": 24597,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Ashira shards x600",
+    "addShardAshira": 600
+  },
+  {
+    "rewardID": 24598,
+    "crossplayID": 24598,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Horatio shards x600",
+    "addShardHoratio": 600
+  },
+  {
+    "rewardID": 24599,
+    "crossplayID": 24599,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Tizi shards x600",
+    "addShardTizi": 600
+  },
+  {
+    "rewardID": 24600,
+    "crossplayID": 24600,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Kaelrith shards x600",
+    "addShardKaelrith": 600
+  },
+  {
+    "rewardID": 24601,
+    "crossplayID": 24601,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Sasaki shards x600",
+    "addShardSasaki": 600
+  },
+  {
+    "rewardID": 24602,
+    "crossplayID": 24602,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Toril shards x600",
+    "addShardToril": 600
+  },
+  {
+    "rewardID": 24603,
+    "crossplayID": 24603,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Aeryn shards x600",
+    "addShardAeryn": 600
+  },
+  {
+    "rewardID": 24604,
+    "crossplayID": 24604,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 5000",
+    "addGenXP5000": 5
+  },
+  {
+    "rewardID": 24605,
+    "crossplayID": 24605,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Ladder II",
+    "units": "1299+100"
+  },
+  {
+    "rewardID": 24606,
+    "crossplayID": 24606,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Ram II",
+    "units": "1302+100"
+  },
+  {
+    "rewardID": 24607,
+    "crossplayID": 24607,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Shield II",
+    "units": "1305+100"
+  },
+  {
+    "rewardID": 24608,
+    "crossplayID": 24608,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Idol I",
+    "units": "1310+100"
+  },
+  {
+    "rewardID": 24609,
+    "crossplayID": 24609,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker",
+    "equipmentIDs": 1678
+  },
+  {
+    "rewardID": 24610,
+    "crossplayID": 24610,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Oasis Trader",
+    "equipmentIDs": 1702
+  },
+  {
+    "rewardID": 24611,
+    "crossplayID": 24611,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker Jade I",
+    "gemIDs": 567
+  },
+  {
+    "rewardID": 24612,
+    "crossplayID": 24612,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker Jade II",
+    "gemIDs": 568
+  },
+  {
+    "rewardID": 24613,
+    "crossplayID": 24613,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker Seal I",
+    "gemIDs": 569
+  },
+  {
+    "rewardID": 24614,
+    "crossplayID": 24614,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker Seal II",
+    "gemIDs": 570
+  },
+  {
+    "rewardID": 24615,
+    "crossplayID": 24615,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Fortress Breaker Horn",
+    "equipmentIDs": 1677
+  },
+  {
+    "rewardID": 24616,
+    "crossplayID": 24616,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Caravaneer Ledger",
+    "equipmentIDs": 1701
+  },
+  {
+    "rewardID": 24617,
+    "crossplayID": 24617,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Varnish Fortress Breaker",
+    "equipmentIDs": 1685
+  },
+  {
+    "rewardID": 24618,
+    "crossplayID": 24618,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Jadeite Fortress Breaker",
+    "equipmentIDs": 1688
+  },
+  {
+    "rewardID": 24619,
+    "crossplayID": 24619,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Silk Fortress Breaker",
+    "equipmentIDs": 1691
+  },
+  {
+    "rewardID": 24620,
+    "crossplayID": 24620,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Conqueror Helmet",
+    "equipmentIDs": 1621
+  },
+  {
+    "rewardID": 24621,
+    "crossplayID": 24621,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Conqueror Armor",
+    "equipmentIDs": 1622
+  },
+  {
+    "rewardID": 24622,
+    "crossplayID": 24622,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Conqueror Glaive",
+    "equipmentIDs": 1623
+  },
+  {
+    "rewardID": 24623,
+    "crossplayID": 24623,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Conqueror Banner",
+    "equipmentIDs": 1624
+  },
+  {
+    "rewardID": 24624,
+    "crossplayID": 24624,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Silver Warden",
+    "equipmentIDs": 1663
+  },
+  {
+    "rewardID": 24625,
+    "crossplayID": 24625,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker War Helm",
+    "equipmentIDs": 1679
+  },
+  {
+    "rewardID": 24626,
+    "crossplayID": 24626,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker Armor",
+    "equipmentIDs": 1680
+  },
+  {
+    "rewardID": 24627,
+    "crossplayID": 24627,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker Mace",
+    "equipmentIDs": 1681
+  },
+  {
+    "rewardID": 24628,
+    "crossplayID": 24628,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Caravaneer Helmet",
+    "equipmentIDs": 1703
+  },
+  {
+    "rewardID": 24629,
+    "crossplayID": 24629,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Caravaneer Armor",
+    "equipmentIDs": 1704
+  },
+  {
+    "rewardID": 24630,
+    "crossplayID": 24630,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Caravaneer Saber",
+    "equipmentIDs": 1705
+  },
+  {
+    "rewardID": 24631,
+    "crossplayID": 24631,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker Horn",
+    "equipmentIDs": 1682
+  },
+  {
+    "rewardID": 24632,
+    "crossplayID": 24632,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Caravaneer Ledger",
+    "equipmentIDs": 1706
+  },
+  {
+    "rewardID": 24633,
+    "crossplayID": 24633,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker",
+    "equipmentIDs": 1683
+  },
+  {
+    "rewardID": 24634,
+    "crossplayID": 24634,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Oasis Trader",
+    "equipmentIDs": 1707
+  },
+  {
+    "rewardID": 24635,
+    "crossplayID": 24635,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Materials TCI (4 days)",
+    "constructionItemIDs": 1390
+  },
+  {
+    "rewardID": 24636,
+    "crossplayID": 24636,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Purple Imperial Jade Pagoda",
+    "decoWodID": 4577,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24637,
+    "crossplayID": 24637,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Ashira shards x800",
+    "addShardAshira": 800
+  },
+  {
+    "rewardID": 24638,
+    "crossplayID": 24638,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Horatio shards x800",
+    "addShardHoratio": 800
+  },
+  {
+    "rewardID": 24639,
+    "crossplayID": 24639,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Tizi shards x800",
+    "addShardTizi": 800
+  },
+  {
+    "rewardID": 24640,
+    "crossplayID": 24640,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Kaelrith shards x800",
+    "addShardKaelrith": 800
+  },
+  {
+    "rewardID": 24641,
+    "crossplayID": 24641,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Sasaki shards x800",
+    "addShardSasaki": 800
+  },
+  {
+    "rewardID": 24642,
+    "crossplayID": 24642,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Toril shards x800",
+    "addShardToril": 800
+  },
+  {
+    "rewardID": 24643,
+    "crossplayID": 24643,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Aeryn shards x800",
+    "addShardAeryn": 800
+  },
+  {
+    "rewardID": 24644,
+    "crossplayID": 24644,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 7500",
+    "addGenXP7500": 5
+  },
+  {
+    "rewardID": 24645,
+    "crossplayID": 24645,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 10000",
+    "addGenXP10000": 5
+  },
+  {
+    "rewardID": 24646,
+    "crossplayID": 24646,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade War Banner II",
+    "units": "1308+100"
+  },
+  {
+    "rewardID": 24647,
+    "crossplayID": 24647,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Idol II",
+    "units": "1311+100"
+  },
+  {
+    "rewardID": 24648,
+    "crossplayID": 24648,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker Jade I",
+    "gemIDs": 571
+  },
+  {
+    "rewardID": 24649,
+    "crossplayID": 24649,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker Jade II",
+    "gemIDs": 572
+  },
+  {
+    "rewardID": 24650,
+    "crossplayID": 24650,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker Seal I",
+    "gemIDs": 573
+  },
+  {
+    "rewardID": 24651,
+    "crossplayID": 24651,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Fortress Breaker Seal II",
+    "gemIDs": 574
+  },
+  {
+    "rewardID": 24652,
+    "crossplayID": 24652,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Varnish Fortress Breaker",
+    "equipmentIDs": 1686
+  },
+  {
+    "rewardID": 24653,
+    "crossplayID": 24653,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Jadeite Fortress Breaker",
+    "equipmentIDs": 1689
+  },
+  {
+    "rewardID": 24654,
+    "crossplayID": 24654,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Gold Silk Fortress Breaker",
+    "equipmentIDs": 1692
+  },
+  {
+    "rewardID": 24655,
+    "crossplayID": 24655,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Materials TCI (7 days)",
+    "constructionItemIDs": 1391
+  },
+  {
+    "rewardID": 24656,
+    "crossplayID": 24656,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Red Imperial Jade Pagoda",
+    "decoWodID": 4575,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24657,
+    "crossplayID": 24657,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Exalted Green Imperial Jade Pagoda",
+    "decoWodID": 4576,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24658,
+    "crossplayID": 24658,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Ashira shards x1000",
+    "addShardAshira": 1000
+  },
+  {
+    "rewardID": 24659,
+    "crossplayID": 24659,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Horatio shards x1000",
+    "addShardHoratio": 1000
+  },
+  {
+    "rewardID": 24660,
+    "crossplayID": 24660,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Tizi shards x1000",
+    "addShardTizi": 1000
+  },
+  {
+    "rewardID": 24661,
+    "crossplayID": 24661,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Kaelrith shards x1000",
+    "addShardKaelrith": 1000
+  },
+  {
+    "rewardID": 24662,
+    "crossplayID": 24662,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Sasaki shards x1000",
+    "addShardSasaki": 1000
+  },
+  {
+    "rewardID": 24663,
+    "crossplayID": 24663,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Toril shards x1000",
+    "addShardToril": 1000
+  },
+  {
+    "rewardID": 24664,
+    "crossplayID": 24664,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Aeryn shards x1000",
+    "addShardAeryn": 1000
+  },
+  {
+    "rewardID": 24665,
+    "crossplayID": 24665,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 12500",
+    "addGenXP12500": 5
+  },
+  {
+    "rewardID": 24666,
+    "crossplayID": 24666,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "General XP 15000",
+    "addGenXP15000": 10
+  },
+  {
+    "rewardID": 24667,
+    "crossplayID": 24667,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Ladder III",
+    "units": "1300+100"
+  },
+  {
+    "rewardID": 24668,
+    "crossplayID": 24668,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Ram III",
+    "units": "1303+100"
+  },
+  {
+    "rewardID": 24669,
+    "crossplayID": 24669,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Shield III",
+    "units": "1306+100"
+  },
+  {
+    "rewardID": 24670,
+    "crossplayID": 24670,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade War Banner III",
+    "units": "1309+100"
+  },
+  {
+    "rewardID": 24671,
+    "crossplayID": 24671,
+    "comment1": "BtH Jade Gacha 26 (Phase 1)",
+    "comment2": "Jade Idol III",
+    "units": "1312+100"
+  },
+  {
+    "rewardID": 24672,
+    "crossplayID": 24672,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Siege Marshal, Exalted Red Imperial Jade Pagoda",
+    "equipmentIDs": 1630,
+    "decoWodID": 4575
+  },
+  {
+    "rewardID": 24673,
+    "crossplayID": 24673,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Glaive",
+    "equipmentIDs": 1628
+  },
+  {
+    "rewardID": 24674,
+    "crossplayID": 24674,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Siege Marshal",
+    "equipmentIDs": 1625
+  },
+  {
+    "rewardID": 24675,
+    "crossplayID": 24675,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH gacha currency",
+    "addJadeGachaToken": 100
+  },
+  {
+    "rewardID": 24676,
+    "crossplayID": 24676,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 5000",
+    "addGenXP5000": 3
+  },
+  {
+    "rewardID": 24677,
+    "crossplayID": 24677,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Red Jade Caravanserai",
+    "decoWodID": 4579,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24678,
+    "crossplayID": 24678,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Siege Marshal",
+    "equipmentIDs": 1620
+  },
+  {
+    "rewardID": 24679,
+    "crossplayID": 24679,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Conqueror Helmet",
+    "equipmentIDs": 1616
+  },
+  {
+    "rewardID": 24680,
+    "crossplayID": 24680,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Conqueror Armor",
+    "equipmentIDs": 1617
+  },
+  {
+    "rewardID": 24681,
+    "crossplayID": 24681,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Conqueror Glaive",
+    "equipmentIDs": 1618
+  },
+  {
+    "rewardID": 24682,
+    "crossplayID": 24682,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden Helmet",
+    "equipmentIDs": 1654
+  },
+  {
+    "rewardID": 24683,
+    "crossplayID": 24683,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden Armor",
+    "equipmentIDs": 1655
+  },
+  {
+    "rewardID": 24684,
+    "crossplayID": 24684,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden Halberd",
+    "equipmentIDs": 1656
+  },
+  {
+    "rewardID": 24685,
+    "crossplayID": 24685,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Fortress Breaker Horn",
+    "equipmentIDs": 1672
+  },
+  {
+    "rewardID": 24686,
+    "crossplayID": 24686,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Caravaneer Ledger",
+    "equipmentIDs": 1696
+  },
+  {
+    "rewardID": 24687,
+    "crossplayID": 24687,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Conqueror Banner",
+    "equipmentIDs": 1619
+  },
+  {
+    "rewardID": 24688,
+    "crossplayID": 24688,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden Ledger",
+    "equipmentIDs": 1657
+  },
+  {
+    "rewardID": 24689,
+    "crossplayID": 24689,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Purple Jade Shrine",
+    "decoWodID": 4583,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24690,
+    "crossplayID": 24690,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Green Jade Shrine",
+    "decoWodID": 4581,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24691,
+    "crossplayID": 24691,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Alyssa shards x400",
+    "addShardAlyssa": 400
+  },
+  {
+    "rewardID": 24692,
+    "crossplayID": 24692,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Hasan shards x400",
+    "addShardHasan": 400
+  },
+  {
+    "rewardID": 24693,
+    "crossplayID": 24693,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Leo shards x400",
+    "addShardLeo": 400
+  },
+  {
+    "rewardID": 24694,
+    "crossplayID": 24694,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Ashira shards x400",
+    "addShardAshira": 400
+  },
+  {
+    "rewardID": 24695,
+    "crossplayID": 24695,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Horatio shards x400",
+    "addShardHoratio": 400
+  },
+  {
+    "rewardID": 24696,
+    "crossplayID": 24696,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Tizi shards x400",
+    "addShardTizi": 400
+  },
+  {
+    "rewardID": 24697,
+    "crossplayID": 24697,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 250",
+    "addGenXP250": 5
+  },
+  {
+    "rewardID": 24698,
+    "crossplayID": 24698,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 500",
+    "addGenXP500": 5
+  },
+  {
+    "rewardID": 24699,
+    "crossplayID": 24699,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 1000",
+    "addGenXP1000": 5
+  },
+  {
+    "rewardID": 24700,
+    "crossplayID": 24700,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Ladder I",
+    "units": "1298+100"
+  },
+  {
+    "rewardID": 24701,
+    "crossplayID": 24701,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Ram I",
+    "units": "1301+100"
+  },
+  {
+    "rewardID": 24702,
+    "crossplayID": 24702,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Shield I",
+    "units": "1304+100"
+  },
+  {
+    "rewardID": 24703,
+    "crossplayID": 24703,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade War Banner I",
+    "units": "1307+100"
+  },
+  {
+    "rewardID": 24704,
+    "crossplayID": 24704,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Lotus engraved body armor",
+    "equipmentIDs": 421
+  },
+  {
+    "rewardID": 24705,
+    "crossplayID": 24705,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Stingray spear",
+    "equipmentIDs": 35
+  },
+  {
+    "rewardID": 24706,
+    "crossplayID": 24706,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Permafrost helm",
+    "equipmentIDs": 476
+  },
+  {
+    "rewardID": 24707,
+    "crossplayID": 24707,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Crackerjack-in-a-box",
+    "equipmentIDs": 496
+  },
+  {
+    "rewardID": 24708,
+    "crossplayID": 24708,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Dryad warrior",
+    "equipmentIDs": 577
+  },
+  {
+    "rewardID": 24709,
+    "crossplayID": 24709,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Fortress Breaker",
+    "equipmentIDs": 1673
+  },
+  {
+    "rewardID": 24710,
+    "crossplayID": 24710,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Oasis Trader",
+    "equipmentIDs": 1697
+  },
+  {
+    "rewardID": 24711,
+    "crossplayID": 24711,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Siege Marshal",
+    "equipmentIDs": 1620
+  },
+  {
+    "rewardID": 24712,
+    "crossplayID": 24712,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden",
+    "equipmentIDs": 1658
+  },
+  {
+    "rewardID": 24713,
+    "crossplayID": 24713,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Red Jade Shrine",
+    "decoWodID": 4582,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24714,
+    "crossplayID": 24714,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Purple Jade Caravanserai",
+    "decoWodID": 4580,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24715,
+    "crossplayID": 24715,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH melee attacker L10 x1500",
+    "units": "1209+1500"
+  },
+  {
+    "rewardID": 24716,
+    "crossplayID": 24716,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH ranged attacker L10 x1500",
+    "units": "1229+1500"
+  },
+  {
+    "rewardID": 24717,
+    "crossplayID": 24717,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH melee defender L10 x1500",
+    "units": "1219+1500"
+  },
+  {
+    "rewardID": 24718,
+    "crossplayID": 24718,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH ranged defender L10 x1500",
+    "units": "1239+1500"
+  },
+  {
+    "rewardID": 24719,
+    "crossplayID": 24719,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Alyssa shards x500",
+    "addShardAlyssa": 500
+  },
+  {
+    "rewardID": 24720,
+    "crossplayID": 24720,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Hasan shards x500",
+    "addShardHasan": 500
+  },
+  {
+    "rewardID": 24721,
+    "crossplayID": 24721,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Leo shards x500",
+    "addShardLeo": 500
+  },
+  {
+    "rewardID": 24722,
+    "crossplayID": 24722,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Ashira shards x500",
+    "addShardAshira": 500
+  },
+  {
+    "rewardID": 24723,
+    "crossplayID": 24723,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Horatio shards x500",
+    "addShardHoratio": 500
+  },
+  {
+    "rewardID": 24724,
+    "crossplayID": 24724,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Tizi shards x500",
+    "addShardTizi": 500
+  },
+  {
+    "rewardID": 24725,
+    "crossplayID": 24725,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Kaelrith shards x500",
+    "addShardKaelrith": 500
+  },
+  {
+    "rewardID": 24726,
+    "crossplayID": 24726,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Sasaki shards x500",
+    "addShardSasaki": 500
+  },
+  {
+    "rewardID": 24727,
+    "crossplayID": 24727,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Toril shards x500",
+    "addShardToril": 500
+  },
+  {
+    "rewardID": 24728,
+    "crossplayID": 24728,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 2500",
+    "addGenXP2500": 5
+  },
+  {
+    "rewardID": 24729,
+    "crossplayID": 24729,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Lamellar armor",
+    "equipmentIDs": 14
+  },
+  {
+    "rewardID": 24730,
+    "crossplayID": 24730,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Promise of pain",
+    "equipmentIDs": 263
+  },
+  {
+    "rewardID": 24731,
+    "crossplayID": 24731,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Dorgos Mask",
+    "equipmentIDs": 81
+  },
+  {
+    "rewardID": 24732,
+    "crossplayID": 24732,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Eye of the Invader",
+    "equipmentIDs": 100
+  },
+  {
+    "rewardID": 24733,
+    "crossplayID": 24733,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Phoenix Knight",
+    "equipmentIDs": 681
+  },
+  {
+    "rewardID": 24734,
+    "crossplayID": 24734,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Conqueror Jade I",
+    "gemIDs": 539
+  },
+  {
+    "rewardID": 24735,
+    "crossplayID": 24735,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Conqueror Jade II",
+    "gemIDs": 540
+  },
+  {
+    "rewardID": 24736,
+    "crossplayID": 24736,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Conqueror Seal I",
+    "gemIDs": 541
+  },
+  {
+    "rewardID": 24737,
+    "crossplayID": 24737,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Conqueror Seal II",
+    "gemIDs": 542
+  },
+  {
+    "rewardID": 24738,
+    "crossplayID": 24738,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden Jade I",
+    "gemIDs": 551
+  },
+  {
+    "rewardID": 24739,
+    "crossplayID": 24739,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden Jade II",
+    "gemIDs": 552
+  },
+  {
+    "rewardID": 24740,
+    "crossplayID": 24740,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden Abacus I",
+    "gemIDs": 553
+  },
+  {
+    "rewardID": 24741,
+    "crossplayID": 24741,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Bronze Warden Abacus II",
+    "gemIDs": 554
+  },
+  {
+    "rewardID": 24742,
+    "crossplayID": 24742,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Conqueror Helmet",
+    "equipmentIDs": 1621
+  },
+  {
+    "rewardID": 24743,
+    "crossplayID": 24743,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Conqueror Armor",
+    "equipmentIDs": 1622
+  },
+  {
+    "rewardID": 24744,
+    "crossplayID": 24744,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Conqueror Glaive",
+    "equipmentIDs": 1623
+  },
+  {
+    "rewardID": 24745,
+    "crossplayID": 24745,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden Helmet",
+    "equipmentIDs": 1659
+  },
+  {
+    "rewardID": 24746,
+    "crossplayID": 24746,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden Armor",
+    "equipmentIDs": 1660
+  },
+  {
+    "rewardID": 24747,
+    "crossplayID": 24747,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden Halberd",
+    "equipmentIDs": 1661
+  },
+  {
+    "rewardID": 24748,
+    "crossplayID": 24748,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Materials TCI (2 days)",
+    "constructionItemIDs": 1389
+  },
+  {
+    "rewardID": 24749,
+    "crossplayID": 24749,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Red Jade Caravanserai",
+    "decoWodID": 4579,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24750,
+    "crossplayID": 24750,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Green Jade Caravanserai",
+    "decoWodID": 4578,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24751,
+    "crossplayID": 24751,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH melee attacker L10 x3000",
+    "units": "1209+3000"
+  },
+  {
+    "rewardID": 24752,
+    "crossplayID": 24752,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH ranged attacker L10 x3000",
+    "units": "1229+3000"
+  },
+  {
+    "rewardID": 24753,
+    "crossplayID": 24753,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH melee defender L10 x3000",
+    "units": "1219+3000"
+  },
+  {
+    "rewardID": 24754,
+    "crossplayID": 24754,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "BtH ranged defender L10 x3000",
+    "units": "1239+3000"
+  },
+  {
+    "rewardID": 24755,
+    "crossplayID": 24755,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Ashira shards x600",
+    "addShardAshira": 600
+  },
+  {
+    "rewardID": 24756,
+    "crossplayID": 24756,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Horatio shards x600",
+    "addShardHoratio": 600
+  },
+  {
+    "rewardID": 24757,
+    "crossplayID": 24757,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Tizi shards x600",
+    "addShardTizi": 600
+  },
+  {
+    "rewardID": 24758,
+    "crossplayID": 24758,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Kaelrith shards x600",
+    "addShardKaelrith": 600
+  },
+  {
+    "rewardID": 24759,
+    "crossplayID": 24759,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Sasaki shards x600",
+    "addShardSasaki": 600
+  },
+  {
+    "rewardID": 24760,
+    "crossplayID": 24760,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Toril shards x600",
+    "addShardToril": 600
+  },
+  {
+    "rewardID": 24761,
+    "crossplayID": 24761,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Aeryn shards x600",
+    "addShardAeryn": 600
+  },
+  {
+    "rewardID": 24762,
+    "crossplayID": 24762,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 5000",
+    "addGenXP5000": 5
+  },
+  {
+    "rewardID": 24763,
+    "crossplayID": 24763,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Ladder II",
+    "units": "1299+100"
+  },
+  {
+    "rewardID": 24764,
+    "crossplayID": 24764,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Ram II",
+    "units": "1302+100"
+  },
+  {
+    "rewardID": 24765,
+    "crossplayID": 24765,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Shield II",
+    "units": "1305+100"
+  },
+  {
+    "rewardID": 24766,
+    "crossplayID": 24766,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Idol I",
+    "units": "1310+100"
+  },
+  {
+    "rewardID": 24767,
+    "crossplayID": 24767,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Siege Marshal",
+    "equipmentIDs": 1625
+  },
+  {
+    "rewardID": 24768,
+    "crossplayID": 24768,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden",
+    "equipmentIDs": 1663
+  },
+  {
+    "rewardID": 24769,
+    "crossplayID": 24769,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Conqueror Jade I",
+    "gemIDs": 543
+  },
+  {
+    "rewardID": 24770,
+    "crossplayID": 24770,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Conqueror Jade II",
+    "gemIDs": 544
+  },
+  {
+    "rewardID": 24771,
+    "crossplayID": 24771,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Conqueror Seal I",
+    "gemIDs": 545
+  },
+  {
+    "rewardID": 24772,
+    "crossplayID": 24772,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Conqueror Seal II",
+    "gemIDs": 546
+  },
+  {
+    "rewardID": 24773,
+    "crossplayID": 24773,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden Jade I",
+    "gemIDs": 555
+  },
+  {
+    "rewardID": 24774,
+    "crossplayID": 24774,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden Jade II",
+    "gemIDs": 556
+  },
+  {
+    "rewardID": 24775,
+    "crossplayID": 24775,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden Abacus I",
+    "gemIDs": 557
+  },
+  {
+    "rewardID": 24776,
+    "crossplayID": 24776,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden Abacus II",
+    "gemIDs": 558
+  },
+  {
+    "rewardID": 24777,
+    "crossplayID": 24777,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Fortress Breaker Horn",
+    "equipmentIDs": 1677
+  },
+  {
+    "rewardID": 24778,
+    "crossplayID": 24778,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Caravaneer Ledger",
+    "equipmentIDs": 1701
+  },
+  {
+    "rewardID": 24779,
+    "crossplayID": 24779,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Conqueror Banner",
+    "equipmentIDs": 1624
+  },
+  {
+    "rewardID": 24780,
+    "crossplayID": 24780,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Warden Ledger",
+    "equipmentIDs": 1662
+  },
+  {
+    "rewardID": 24781,
+    "crossplayID": 24781,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Fortress Breaker",
+    "equipmentIDs": 1678
+  },
+  {
+    "rewardID": 24782,
+    "crossplayID": 24782,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Silver Oasis Trader",
+    "equipmentIDs": 1702
+  },
+  {
+    "rewardID": 24783,
+    "crossplayID": 24783,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Helmet",
+    "equipmentIDs": 1626
+  },
+  {
+    "rewardID": 24784,
+    "crossplayID": 24784,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Armor",
+    "equipmentIDs": 1627
+  },
+  {
+    "rewardID": 24785,
+    "crossplayID": 24785,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Glaive",
+    "equipmentIDs": 1628
+  },
+  {
+    "rewardID": 24786,
+    "crossplayID": 24786,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden Helmet",
+    "equipmentIDs": 1664
+  },
+  {
+    "rewardID": 24787,
+    "crossplayID": 24787,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden Armor",
+    "equipmentIDs": 1665
+  },
+  {
+    "rewardID": 24788,
+    "crossplayID": 24788,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden Halberd",
+    "equipmentIDs": 1666
+  },
+  {
+    "rewardID": 24789,
+    "crossplayID": 24789,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Fortress Breaker Horn",
+    "equipmentIDs": 1682
+  },
+  {
+    "rewardID": 24790,
+    "crossplayID": 24790,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Caravaneer Ledger",
+    "equipmentIDs": 1706
+  },
+  {
+    "rewardID": 24791,
+    "crossplayID": 24791,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Banner",
+    "equipmentIDs": 1629
+  },
+  {
+    "rewardID": 24792,
+    "crossplayID": 24792,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden Ledger",
+    "equipmentIDs": 1667
+  },
+  {
+    "rewardID": 24793,
+    "crossplayID": 24793,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Fortress Breaker",
+    "equipmentIDs": 1683
+  },
+  {
+    "rewardID": 24794,
+    "crossplayID": 24794,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Oasis Trader",
+    "equipmentIDs": 1707
+  },
+  {
+    "rewardID": 24795,
+    "crossplayID": 24795,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Siege Marshal",
+    "equipmentIDs": 1630
+  },
+  {
+    "rewardID": 24796,
+    "crossplayID": 24796,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden",
+    "equipmentIDs": 1668
+  },
+  {
+    "rewardID": 24797,
+    "crossplayID": 24797,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Materials TCI (4 days)",
+    "constructionItemIDs": 1390
+  },
+  {
+    "rewardID": 24798,
+    "crossplayID": 24798,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Purple Imperial Jade Pagoda",
+    "decoWodID": 4577,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24799,
+    "crossplayID": 24799,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Ashira shards x800",
+    "addShardAshira": 800
+  },
+  {
+    "rewardID": 24800,
+    "crossplayID": 24800,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Horatio shards x800",
+    "addShardHoratio": 800
+  },
+  {
+    "rewardID": 24801,
+    "crossplayID": 24801,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Tizi shards x800",
+    "addShardTizi": 800
+  },
+  {
+    "rewardID": 24802,
+    "crossplayID": 24802,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Kaelrith shards x800",
+    "addShardKaelrith": 800
+  },
+  {
+    "rewardID": 24803,
+    "crossplayID": 24803,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Sasaki shards x800",
+    "addShardSasaki": 800
+  },
+  {
+    "rewardID": 24804,
+    "crossplayID": 24804,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Toril shards x800",
+    "addShardToril": 800
+  },
+  {
+    "rewardID": 24805,
+    "crossplayID": 24805,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Aeryn shards x800",
+    "addShardAeryn": 800
+  },
+  {
+    "rewardID": 24806,
+    "crossplayID": 24806,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 7500",
+    "addGenXP7500": 5
+  },
+  {
+    "rewardID": 24807,
+    "crossplayID": 24807,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 10000",
+    "addGenXP10000": 5
+  },
+  {
+    "rewardID": 24808,
+    "crossplayID": 24808,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade War Banner II",
+    "units": "1308+100"
+  },
+  {
+    "rewardID": 24809,
+    "crossplayID": 24809,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Idol II",
+    "units": "1311+100"
+  },
+  {
+    "rewardID": 24810,
+    "crossplayID": 24810,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Jade I",
+    "gemIDs": 547
+  },
+  {
+    "rewardID": 24811,
+    "crossplayID": 24811,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Jade II",
+    "gemIDs": 548
+  },
+  {
+    "rewardID": 24812,
+    "crossplayID": 24812,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Seal I",
+    "gemIDs": 549
+  },
+  {
+    "rewardID": 24813,
+    "crossplayID": 24813,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Conqueror Seal II",
+    "gemIDs": 550
+  },
+  {
+    "rewardID": 24814,
+    "crossplayID": 24814,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden Jade I",
+    "gemIDs": 559
+  },
+  {
+    "rewardID": 24815,
+    "crossplayID": 24815,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden Jade II",
+    "gemIDs": 560
+  },
+  {
+    "rewardID": 24816,
+    "crossplayID": 24816,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden Abacus I",
+    "gemIDs": 561
+  },
+  {
+    "rewardID": 24817,
+    "crossplayID": 24817,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Gold Warden Abacus II",
+    "gemIDs": 562
+  },
+  {
+    "rewardID": 24818,
+    "crossplayID": 24818,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Materials TCI (7 days)",
+    "constructionItemIDs": 1391
+  },
+  {
+    "rewardID": 24819,
+    "crossplayID": 24819,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Red Imperial Jade Pagoda",
+    "decoWodID": 4575,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24820,
+    "crossplayID": 24820,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Exalted Green Imperial Jade Pagoda",
+    "decoWodID": 4576,
+    "toDecoGlobalStorage": 1
+  },
+  {
+    "rewardID": 24821,
+    "crossplayID": 24821,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Ashira shards x1000",
+    "addShardAshira": 1000
+  },
+  {
+    "rewardID": 24822,
+    "crossplayID": 24822,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Horatio shards x1000",
+    "addShardHoratio": 1000
+  },
+  {
+    "rewardID": 24823,
+    "crossplayID": 24823,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Tizi shards x1000",
+    "addShardTizi": 1000
+  },
+  {
+    "rewardID": 24824,
+    "crossplayID": 24824,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Kaelrith shards x1000",
+    "addShardKaelrith": 1000
+  },
+  {
+    "rewardID": 24825,
+    "crossplayID": 24825,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Sasaki shards x1000",
+    "addShardSasaki": 1000
+  },
+  {
+    "rewardID": 24826,
+    "crossplayID": 24826,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Toril shards x1000",
+    "addShardToril": 1000
+  },
+  {
+    "rewardID": 24827,
+    "crossplayID": 24827,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Aeryn shards x1000",
+    "addShardAeryn": 1000
+  },
+  {
+    "rewardID": 24828,
+    "crossplayID": 24828,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 12500",
+    "addGenXP12500": 5
+  },
+  {
+    "rewardID": 24829,
+    "crossplayID": 24829,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "General XP 15000",
+    "addGenXP15000": 10
+  },
+  {
+    "rewardID": 24830,
+    "crossplayID": 24830,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Ladder III",
+    "units": "1300+100"
+  },
+  {
+    "rewardID": 24831,
+    "crossplayID": 24831,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Ram III",
+    "units": "1303+100"
+  },
+  {
+    "rewardID": 24832,
+    "crossplayID": 24832,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Shield III",
+    "units": "1306+100"
+  },
+  {
+    "rewardID": 24833,
+    "crossplayID": 24833,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade War Banner III",
+    "units": "1309+100"
+  },
+  {
+    "rewardID": 24834,
+    "crossplayID": 24834,
+    "comment1": "BtH Jade Gacha 26 (Phase 2)",
+    "comment2": "Jade Idol III",
+    "units": "1312+100"
   },
   {
     "rewardID": 1290,
@@ -147446,6 +149778,1095 @@
     "addEpicCobblestone": 2600,
     "addLegendaryFabric": 130,
     "constructionItemIDs": "31245#31250"
+  },
+  {
+    "rewardID": 12101,
+    "comment1": "Jade Trade LvL 1",
+    "comment2": "Melee Attackers",
+    "units": "1200+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12102,
+    "comment1": "Jade Trade LvL 2",
+    "comment2": "Melee Attackers",
+    "units": "1201+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12103,
+    "comment1": "Jade Trade LvL 3",
+    "comment2": "Melee Attackers",
+    "units": "1202+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12104,
+    "comment1": "Jade Trade LvL 4",
+    "comment2": "Melee Attackers",
+    "units": "1203+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12105,
+    "comment1": "Jade Trade LvL 5",
+    "comment2": "Melee Attackers",
+    "units": "1204+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12106,
+    "comment1": "Jade Trade LvL 6",
+    "comment2": "Melee Attackers",
+    "units": "1205+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12201,
+    "comment1": "Jade Trade LvL 1",
+    "comment2": "Melee Defenders",
+    "units": "1210+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12202,
+    "comment1": "Jade Trade LvL 2",
+    "comment2": "Melee Defenders",
+    "units": "1211+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12203,
+    "comment1": "Jade Trade LvL 3",
+    "comment2": "Melee Defenders",
+    "units": "1212+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12204,
+    "comment1": "Jade Trade LvL 4",
+    "comment2": "Melee Defenders",
+    "units": "1213+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12205,
+    "comment1": "Jade Trade LvL 5",
+    "comment2": "Melee Defenders",
+    "units": "1214+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12206,
+    "comment1": "Jade Trade LvL 6",
+    "comment2": "Melee Defenders",
+    "units": "1215+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12301,
+    "comment1": "Jade Trade LvL 1",
+    "comment2": "Ranged Attackers",
+    "units": "1220+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12302,
+    "comment1": "Jade Trade LvL 2",
+    "comment2": "Ranged Attackers",
+    "units": "1221+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12303,
+    "comment1": "Jade Trade LvL 3",
+    "comment2": "Ranged Attackers",
+    "units": "1222+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12304,
+    "comment1": "Jade Trade LvL 4",
+    "comment2": "Ranged Attackers",
+    "units": "1223+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12305,
+    "comment1": "Jade Trade LvL 5",
+    "comment2": "Ranged Attackers",
+    "units": "1224+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12306,
+    "comment1": "Jade Trade LvL 6",
+    "comment2": "Ranged Attackers",
+    "units": "1225+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12401,
+    "comment1": "Jade Trade LvL 1",
+    "comment2": "Ranged Defenders",
+    "units": "1230+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12402,
+    "comment1": "Jade Trade LvL 2",
+    "comment2": "Ranged Defenders",
+    "units": "1231+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12403,
+    "comment1": "Jade Trade LvL 3",
+    "comment2": "Ranged Defenders",
+    "units": "1232+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12404,
+    "comment1": "Jade Trade LvL 4",
+    "comment2": "Ranged Defenders",
+    "units": "1233+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12405,
+    "comment1": "Jade Trade LvL 5",
+    "comment2": "Ranged Defenders",
+    "units": "1234+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12406,
+    "comment1": "Jade Trade LvL 6",
+    "comment2": "Ranged Defenders",
+    "units": "1235+20",
+    "hiddenMead": 200
+  },
+  {
+    "rewardID": 12107,
+    "comment1": "Jade Trade LvL 1",
+    "comment2": "Mixed Attackers",
+    "units": "1200+20#1220+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12108,
+    "comment1": "Jade Trade LvL 2",
+    "comment2": "Mixed Attackers",
+    "units": "1201+20#1221+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12109,
+    "comment1": "Jade Trade LvL 3",
+    "comment2": "Mixed Attackers",
+    "units": "1202+20#1222+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12110,
+    "comment1": "Jade Trade LvL 4",
+    "comment2": "Mixed Attackers",
+    "units": "1203+20#1223+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12111,
+    "comment1": "Jade Trade LvL 5",
+    "comment2": "Mixed Attackers",
+    "units": "1204+20#1224+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12112,
+    "comment1": "Jade Trade LvL 6",
+    "comment2": "Mixed Attackers",
+    "units": "1205+20#1225+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12207,
+    "comment1": "Jade Trade LvL 1",
+    "comment2": "Mixed Defenders",
+    "units": "1210+20#1230+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12208,
+    "comment1": "Jade Trade LvL 2",
+    "comment2": "Mixed Defenders",
+    "units": "1211+20#1231+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12209,
+    "comment1": "Jade Trade LvL 3",
+    "comment2": "Mixed Defenders",
+    "units": "1212+20#1232+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12210,
+    "comment1": "Jade Trade LvL 4",
+    "comment2": "Mixed Defenders",
+    "units": "1213+20#1233+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12211,
+    "comment1": "Jade Trade LvL 5",
+    "comment2": "Mixed Defenders",
+    "units": "1214+20#1234+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12212,
+    "comment1": "Jade Trade LvL 6",
+    "comment2": "Mixed Defenders",
+    "units": "1215+20#1235+20",
+    "hiddenMead": 400
+  },
+  {
+    "rewardID": 12093,
+    "comment1": "Jade Byproduct",
+    "comment2": "Restored Statuettes",
+    "addRestoredJadeStatuette": 1
+  },
+  {
+    "rewardID": 12094,
+    "comment1": "Oasis Trade",
+    "comment2": "Restored Statuettes placeholder",
+    "addRestoredJadeStatuette": 1
+  },
+  {
+    "rewardID": 12095,
+    "comment1": "Oasis Trade",
+    "comment2": "Restored Statuettes x2",
+    "addRestoredJadeStatuette": 2
+  },
+  {
+    "rewardID": 11926,
+    "comment1": "901-1000",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 19000,
+    "addCommonStraw": 15000,
+    "addRareNails": 9000,
+    "addRareGlue": 650,
+    "addEpicCobblestone": 250,
+    "addLegendaryFabric": 20,
+    "constructionItemIDs": 1380
+  },
+  {
+    "rewardID": 11927,
+    "comment1": "801-900",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 20000,
+    "addCommonStraw": 15000,
+    "addRareNails": 9000,
+    "addRareGlue": 700,
+    "addEpicCobblestone": 325,
+    "addLegendaryFabric": 20,
+    "constructionItemIDs": 1380
+  },
+  {
+    "rewardID": 11928,
+    "comment1": "701-800",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 21000,
+    "addCommonStraw": 15000,
+    "addRareNails": 9000,
+    "addRareGlue": 700,
+    "addEpicCobblestone": 400,
+    "addLegendaryFabric": 20,
+    "constructionItemIDs": 1380
+  },
+  {
+    "rewardID": 11929,
+    "comment1": "601-700",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 22000,
+    "addCommonStraw": 16000,
+    "addRareNails": 10000,
+    "addRareGlue": 800,
+    "addEpicCobblestone": 475,
+    "addLegendaryFabric": 20,
+    "constructionItemIDs": 1380
+  },
+  {
+    "rewardID": 11930,
+    "comment1": "501-600",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 23000,
+    "addCommonStraw": 18000,
+    "addRareNails": 10000,
+    "addRareGlue": 900,
+    "addEpicCobblestone": 550,
+    "addLegendaryFabric": 20,
+    "constructionItemIDs": 1380
+  },
+  {
+    "rewardID": 11931,
+    "comment1": "401-500",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 26000,
+    "addCommonStraw": 20000,
+    "addRareNails": 12500,
+    "addRareGlue": 1000,
+    "addEpicCobblestone": 625,
+    "addLegendaryFabric": 25,
+    "constructionItemIDs": 1379
+  },
+  {
+    "rewardID": 11932,
+    "comment1": "301-400",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 29000,
+    "addCommonStraw": 30000,
+    "addRareNails": 22500,
+    "addRareGlue": 1100,
+    "addEpicCobblestone": 625,
+    "addLegendaryFabric": 30,
+    "constructionItemIDs": 1379
+  },
+  {
+    "rewardID": 11933,
+    "comment1": "201-300",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 32000,
+    "addCommonStraw": 40000,
+    "addRareNails": 32500,
+    "addRareGlue": 1200,
+    "addEpicCobblestone": 475,
+    "addLegendaryFabric": 35,
+    "constructionItemIDs": 1379
+  },
+  {
+    "rewardID": 11934,
+    "comment1": "101-200",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 35000,
+    "addCommonStraw": 50000,
+    "addRareNails": 42500,
+    "addRareGlue": 1300,
+    "addEpicCobblestone": 550,
+    "addLegendaryFabric": 40,
+    "constructionItemIDs": 1379
+  },
+  {
+    "rewardID": 11935,
+    "comment1": "51-100",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 38000,
+    "addCommonStraw": 60000,
+    "addRareNails": 55000,
+    "addRareGlue": 1400,
+    "addEpicCobblestone": 625,
+    "addLegendaryFabric": 45,
+    "constructionItemIDs": 1378
+  },
+  {
+    "rewardID": 11936,
+    "comment1": "31-50",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 55000,
+    "addCommonStraw": 70000,
+    "addRareNails": 59500,
+    "addRareGlue": 1900,
+    "addEpicCobblestone": 850,
+    "addLegendaryFabric": 50,
+    "constructionItemIDs": 1378
+  },
+  {
+    "rewardID": 11937,
+    "comment1": "21-30",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 72000,
+    "addCommonStraw": 80000,
+    "addRareNails": 64000,
+    "addRareGlue": 2400,
+    "addEpicCobblestone": 1100,
+    "addLegendaryFabric": 55,
+    "constructionItemIDs": 1377
+  },
+  {
+    "rewardID": 11938,
+    "comment1": "11-20",
+    "comment2": "Jade Alliance - Materials + TCI",
+    "grantType": 2,
+    "addCommonTimber": 90000,
+    "addCommonStraw": 90000,
+    "addRareNails": 68500,
+    "addRareGlue": 3000,
+    "addEpicCobblestone": 1350,
+    "addLegendaryFabric": 65,
+    "constructionItemIDs": 1377
+  },
+  {
+    "rewardID": 11939,
+    "comment1": "6-10",
+    "comment2": "Jade Alliance - Materials + TCI + CoA",
+    "allianceCoatLayout": "22+1814400",
+    "grantType": 2,
+    "addCommonTimber": 108000,
+    "addCommonStraw": 100000,
+    "addRareNails": 73000,
+    "addRareGlue": 3600,
+    "addEpicCobblestone": 1600,
+    "addLegendaryFabric": 75,
+    "constructionItemIDs": 1377
+  },
+  {
+    "rewardID": 11940,
+    "comment1": "4-5",
+    "comment2": "Jade Alliance - Materials + TCI + CoA",
+    "allianceCoatLayout": "22+1814400",
+    "grantType": 2,
+    "addCommonTimber": 126000,
+    "addCommonStraw": 110000,
+    "addRareNails": 77500,
+    "addRareGlue": 4200,
+    "addEpicCobblestone": 1850,
+    "addLegendaryFabric": 85,
+    "constructionItemIDs": 1377
+  },
+  {
+    "rewardID": 11941,
+    "comment1": 3,
+    "comment2": "Jade Alliance - Materials + TCI + CoA",
+    "allianceCoatLayout": "21+1814400",
+    "grantType": 2,
+    "addCommonTimber": 144000,
+    "addCommonStraw": 120000,
+    "addRareNails": 82000,
+    "addRareGlue": 4800,
+    "addEpicCobblestone": 2100,
+    "addLegendaryFabric": 100,
+    "constructionItemIDs": 1376
+  },
+  {
+    "rewardID": 11942,
+    "comment1": 2,
+    "comment2": "Jade Alliance - Materials + TCI + CoA",
+    "allianceCoatLayout": "21+1814400",
+    "grantType": 2,
+    "addCommonTimber": 162000,
+    "addCommonStraw": 130000,
+    "addRareNails": 86500,
+    "addRareGlue": 5400,
+    "addEpicCobblestone": 2350,
+    "addLegendaryFabric": 115,
+    "constructionItemIDs": 1376
+  },
+  {
+    "rewardID": 11943,
+    "comment1": 1,
+    "comment2": "Jade Alliance - Materials + TCI + CoA",
+    "allianceCoatLayout": "20+1814400",
+    "grantType": 2,
+    "addCommonTimber": 180000,
+    "addCommonStraw": 140000,
+    "addRareNails": 91000,
+    "addRareGlue": 6000,
+    "addEpicCobblestone": 2600,
+    "addLegendaryFabric": 130,
+    "constructionItemIDs": 1376
+  },
+  {
+    "rewardID": 11944,
+    "comment1": "2501-5000",
+    "comment2": "Jade Individual - Materials",
+    "grantType": 2,
+    "addJadeStone": 100,
+    "constructionItemIDs": 1385
+  },
+  {
+    "rewardID": 11945,
+    "comment1": "1001-2500",
+    "comment2": "Jade Individual - Materials",
+    "grantType": 2,
+    "addJadeStone": 120,
+    "constructionItemIDs": 1385
+  },
+  {
+    "rewardID": 11946,
+    "comment1": "901-1000",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 140,
+    "constructionItemIDs": 1384
+  },
+  {
+    "rewardID": 11947,
+    "comment1": "801-900",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 160,
+    "constructionItemIDs": 1384
+  },
+  {
+    "rewardID": 11948,
+    "comment1": "701-800",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 180,
+    "constructionItemIDs": 1384
+  },
+  {
+    "rewardID": 11949,
+    "comment1": "601-700",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 200,
+    "constructionItemIDs": 1383
+  },
+  {
+    "rewardID": 11950,
+    "comment1": "501-600",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 250,
+    "constructionItemIDs": 1383
+  },
+  {
+    "rewardID": 11951,
+    "comment1": "401-500",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 300,
+    "constructionItemIDs": 1383
+  },
+  {
+    "rewardID": 11952,
+    "comment1": "301-400",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 350,
+    "constructionItemIDs": 1382
+  },
+  {
+    "rewardID": 11953,
+    "comment1": "201-300",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 400,
+    "constructionItemIDs": 1382
+  },
+  {
+    "rewardID": 11954,
+    "comment1": "101-200",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 450,
+    "constructionItemIDs": 1382
+  },
+  {
+    "rewardID": 11955,
+    "comment1": "51-100",
+    "comment2": "Jade Individual - Materials + TCI  (1)",
+    "grantType": 2,
+    "addJadeStone": 500,
+    "constructionItemIDs": 1381
+  },
+  {
+    "rewardID": 11956,
+    "comment1": "31-50",
+    "comment2": "Jade Individual - Materials + TCI (2)",
+    "grantType": 2,
+    "addJadeStone": 550,
+    "constructionItemIDs": "1381#1375"
+  },
+  {
+    "rewardID": 11957,
+    "comment1": "21-30",
+    "comment2": "Jade Individual - Materials + TCI (2)",
+    "grantType": 2,
+    "addJadeStone": 600,
+    "constructionItemIDs": "1381#1374"
+  },
+  {
+    "rewardID": 11958,
+    "comment1": "11-20",
+    "comment2": "Jade Individual - Materials + TCI (2)",
+    "grantType": 2,
+    "addJadeStone": 750,
+    "constructionItemIDs": "1381#1373"
+  },
+  {
+    "rewardID": 11959,
+    "comment1": "6-10",
+    "comment2": "Jade Individual - Materials + TCI (2)",
+    "grantType": 2,
+    "addJadeStone": 1000,
+    "constructionItemIDs": "1381#1373"
+  },
+  {
+    "rewardID": 11960,
+    "comment1": "4-5",
+    "comment2": "Jade Individual - Materials + TCI (2)",
+    "grantType": 2,
+    "addJadeStone": 1250,
+    "constructionItemIDs": "1381#1372"
+  },
+  {
+    "rewardID": 11961,
+    "comment1": 3,
+    "comment2": "Jade Individual - Materials + TCI (2)",
+    "grantType": 2,
+    "addJadeStone": 1500,
+    "constructionItemIDs": "1381#1372"
+  },
+  {
+    "rewardID": 11962,
+    "comment1": 2,
+    "comment2": "Jade Individual - Materials + TCI (2)",
+    "grantType": 2,
+    "addJadeStone": 1750,
+    "constructionItemIDs": "1381#1372"
+  },
+  {
+    "rewardID": 11963,
+    "comment1": 1,
+    "comment2": "Jade Individual - Materials + TCI (2)",
+    "grantType": 2,
+    "addJadeStone": 2000,
+    "constructionItemIDs": "1381#1371"
+  },
+  {
+    "rewardID": 11964,
+    "comment1": "Coins 1",
+    "comment2": "Randomized Loot Palace Fortress",
+    "grantType": 2,
+    "currency1": 65000
+  },
+  {
+    "rewardID": 11965,
+    "comment1": "Coins 2",
+    "comment2": "Randomized Loot Palace Fortress",
+    "grantType": 2,
+    "currency1": 108500
+  },
+  {
+    "rewardID": 11966,
+    "comment1": "Coins 3",
+    "comment2": "Randomized Loot Palace Fortress",
+    "grantType": 2,
+    "currency1": 217000
+  },
+  {
+    "rewardID": 11967,
+    "comment1": "Bronze Breaker Helmet",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1669,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11968,
+    "comment1": "Bronze Breaker Armor",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1670,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11969,
+    "comment1": "Bronze Breaker Mace",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1671,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11970,
+    "comment1": "Bronze Breaker Horn",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1672,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11971,
+    "comment1": "Bronze Caravaneer Helmet",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1693,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11972,
+    "comment1": "Bronze Caravaneer Armor",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1694,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11973,
+    "comment1": "Bronze Caravaneer Saber",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1695,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11974,
+    "comment1": "Bronze Caravaneer Ledger",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1696,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11975,
+    "comment1": "Bronze Caravaneer Trader",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1697,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11976,
+    "comment1": "Bronze Conqueror Helmet",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1616,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11977,
+    "comment1": "Bronze Conqueror Armor",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1617,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11978,
+    "comment1": "Bronze Conqueror Glaive",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1618,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11979,
+    "comment1": "Bronze Conqueror Banner",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1619,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11980,
+    "comment1": "Bronze Siege Marshal",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1620,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11981,
+    "comment1": "Bronze Warden Helmet",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1654,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11982,
+    "comment1": "Bronze Warden Armor",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1655,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11983,
+    "comment1": "Bronze Warden Helbard",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1656,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11984,
+    "comment1": "Bronze Warden Ledger",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1657,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11985,
+    "comment1": "Bronze Warden",
+    "comment2": "Randomized Loot Palace Fortress",
+    "equipmentIDs": 1658,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11986,
+    "comment1": "901-1000",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 1,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11987,
+    "comment1": "801-900",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 2,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11988,
+    "comment1": "701-800",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 3,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11989,
+    "comment1": "601-700",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 4,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11990,
+    "comment1": "501-600",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 5,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11991,
+    "comment1": "401-500",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 6,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11992,
+    "comment1": "301-400",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 7,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11993,
+    "comment1": "201-300",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 8,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11994,
+    "comment1": "101-200",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 9,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11995,
+    "comment1": "51-100",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 10,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11996,
+    "comment1": "31-50",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 11,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11997,
+    "comment1": "21-30",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 12,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11998,
+    "comment1": "11-20",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 13,
+    "grantType": 2
+  },
+  {
+    "rewardID": 11999,
+    "comment1": "6-10",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 14,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12000,
+    "comment1": "4-5",
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 15,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12001,
+    "comment1": 3,
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 16,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12002,
+    "comment1": 2,
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 17,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12003,
+    "comment1": 1,
+    "comment2": "JADE OPEN BETA - C1 + Skin1",
+    "currency2": 18,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12004,
+    "comment1": "2501-5000",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 19,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12005,
+    "comment1": "1001-2500",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 20,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12006,
+    "comment1": "901-1000",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 21,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12007,
+    "comment1": "801-900",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 22,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12008,
+    "comment1": "701-800",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 23,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12009,
+    "comment1": "601-700",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 24,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12010,
+    "comment1": "501-600",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 25,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12011,
+    "comment1": "401-500",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 26,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12012,
+    "comment1": "301-400",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 27,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12013,
+    "comment1": "201-300",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 28,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12014,
+    "comment1": "101-200",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 29,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12015,
+    "comment1": "51-100",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 30,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12016,
+    "comment1": "31-50",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 31,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12017,
+    "comment1": "21-30",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 32,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12018,
+    "comment1": "11-20",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 33,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12019,
+    "comment1": "6-10",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 34,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12020,
+    "comment1": "4-5",
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 35,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12021,
+    "comment1": 3,
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 36,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12022,
+    "comment1": 2,
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 37,
+    "grantType": 2
+  },
+  {
+    "rewardID": 12023,
+    "comment1": 1,
+    "comment2": "JADE OPEN BETA - C1 + Skin2",
+    "currency2": 38,
+    "grantType": 2
   },
   {
     "rewardID": 1568,

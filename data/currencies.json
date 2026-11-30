@@ -1330,6 +1330,100 @@
     "assetName": "RiftPoint"
   },
   {
+    "currencyID": 93,
+    "crossplayID": 93,
+    "Name": "AncientJadeStatuette",
+    "JSONKey": "ASJ",
+    "assetName": "AncientJadeStatuette",
+    "currencySize": 250
+  },
+  {
+    "currencyID": 94,
+    "crossplayID": 94,
+    "Name": "RestoredJadeStatuette",
+    "JSONKey": "RSJ",
+    "assetName": "RestoredJadeStatuette",
+    "currencySize": 100
+  },
+  {
+    "currencyID": 95,
+    "crossplayID": 95,
+    "Name": "RawJadeite",
+    "JSONKey": "RJ",
+    "assetName": "RawJadeite",
+    "currencySize": 1
+  },
+  {
+    "currencyID": 96,
+    "crossplayID": 96,
+    "Name": "JadeArrowheads",
+    "JSONKey": "JA",
+    "assetName": "JadeArrowheads",
+    "currencySize": 100
+  },
+  {
+    "currencyID": 126,
+    "crossplayID": 126,
+    "Name": "JadeBlades",
+    "JSONKey": "JB",
+    "assetName": "JadeBlades",
+    "currencySize": 100
+  },
+  {
+    "currencyID": 97,
+    "crossplayID": 97,
+    "Name": "Varnish",
+    "JSONKey": "VA",
+    "assetName": "Varnish",
+    "currencySize": 1
+  },
+  {
+    "currencyID": 98,
+    "crossplayID": 98,
+    "Name": "RawSilk",
+    "JSONKey": "RSL",
+    "assetName": "RawSilk",
+    "currencySize": 1
+  },
+  {
+    "currencyID": 99,
+    "crossplayID": 99,
+    "Name": "SilkVeil",
+    "JSONKey": "SV",
+    "assetName": "SilkVeil",
+    "currencySize": 10
+  },
+  {
+    "currencyID": 129,
+    "crossplayID": 129,
+    "Name": "SilkCoat",
+    "JSONKey": "SCO",
+    "assetName": "SilkCoat",
+    "currencySize": 10
+  },
+  {
+    "currencyID": 123,
+    "crossplayID": 123,
+    "Name": "CaravanIngot",
+    "JSONKey": "CRV",
+    "assetName": "CaravanIngot",
+    "currencySize": 10
+  },
+  {
+    "currencyID": 30019,
+    "crossplayID": 30019,
+    "Name": "JadeStone",
+    "JSONKey": "JDS",
+    "assetName": "JadeStone"
+  },
+  {
+    "currencyID": 130,
+    "crossplayID": 130,
+    "Name": "JadeGachaToken",
+    "JSONKey": "JGT",
+    "assetName": "JadeGachaToken"
+  },
+  {
     "currencyID": 100000,
     "crossplayID": 100000,
     "Name": "DecoDust",

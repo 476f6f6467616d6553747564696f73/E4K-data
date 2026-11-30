@@ -9572,6 +9572,51 @@
     ],
     "fx": []
   },
+  "Deco_Building_ExaltedGreenImperialJadePagoda": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedGreenImperialJadePagoda/Deco_Building_ExaltedGreenImperialJadePagoda.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 760,
+        "h": 444,
+        "rx": 638,
+        "ry": 941
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedGreenJadeCaravanserai": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedGreenJadeCaravanserai/Deco_Building_ExaltedGreenJadeCaravanserai.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 581,
+        "h": 393,
+        "rx": 631,
+        "ry": 890
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedGreenJadeShrine": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedGreenJadeShrine/Deco_Building_ExaltedGreenJadeShrine.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 267,
+        "h": 194,
+        "rx": 834,
+        "ry": 940
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_ExaltedGreenJestersMask": {
     "pid": 0,
     "url": "x768/Buildings/Deco/Deco_Building_ExaltedGreenJestersMask/Deco_Building_ExaltedGreenJestersMask.png",
@@ -10172,6 +10217,21 @@
     ],
     "fx": []
   },
+  "Deco_Building_exaltedKingsCrypt": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_exaltedKingsCrypt/Deco_Building_exaltedKingsCrypt.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 325,
+        "rx": 813,
+        "ry": 812
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_exaltedLivestockHut": {
     "pid": 0,
     "url": "x768/Buildings/Deco/Deco_Building_exaltedLivestockHut/Deco_Building_exaltedLivestockHut.png",
@@ -10618,6 +10678,51 @@
         "h": 272,
         "rx": 813,
         "ry": 860
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedPurpleImperialJadePagoda": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedPurpleImperialJadePagoda/Deco_Building_ExaltedPurpleImperialJadePagoda.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 760,
+        "h": 444,
+        "rx": 638,
+        "ry": 941
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedPurpleJadeCaravanserai": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedPurpleJadeCaravanserai/Deco_Building_ExaltedPurpleJadeCaravanserai.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 582,
+        "h": 394,
+        "rx": 631,
+        "ry": 890
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedPurpleJadeShrine": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedPurpleJadeShrine/Deco_Building_ExaltedPurpleJadeShrine.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 267,
+        "h": 194,
+        "rx": 834,
+        "ry": 940
       }
     ],
     "fx": []
@@ -11522,6 +11627,51 @@
     ],
     "fx": []
   },
+  "Deco_Building_ExaltedRedImperialJadePagoda": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedRedImperialJadePagoda/Deco_Building_ExaltedRedImperialJadePagoda.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 760,
+        "h": 444,
+        "rx": 638,
+        "ry": 941
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedRedJadeCaravanserai": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedRedJadeCaravanserai/Deco_Building_ExaltedRedJadeCaravanserai.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 581,
+        "h": 393,
+        "rx": 631,
+        "ry": 890
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedRedJadeShrine": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_ExaltedRedJadeShrine/Deco_Building_ExaltedRedJadeShrine.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 267,
+        "h": 194,
+        "rx": 834,
+        "ry": 940
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_ExaltedRedKegForest": {
     "pid": 0,
     "url": "x768/Buildings/Deco/Deco_Building_ExaltedRedKegForest/Deco_Building_ExaltedRedKegForest.png",
@@ -12002,6 +12152,36 @@
     ],
     "fx": []
   },
+  "Deco_Building_exaltedSagaoftheTerrorBird": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_exaltedSagaoftheTerrorBird/Deco_Building_exaltedSagaoftheTerrorBird.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 291,
+        "h": 336,
+        "rx": 832,
+        "ry": 792
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_exaltedScorpionTemple": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_exaltedScorpionTemple/Deco_Building_exaltedScorpionTemple.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 254,
+        "h": 225,
+        "rx": 845,
+        "ry": 905
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_exaltedShabbyLivestockHut": {
     "pid": 0,
     "url": "x768/Buildings/Deco/Deco_Building_exaltedShabbyLivestockHut/Deco_Building_exaltedShabbyLivestockHut.png",
@@ -12028,6 +12208,21 @@
         "h": 265,
         "rx": 837,
         "ry": 864
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_exaltedThroneoftheCommunity": {
+    "pid": 0,
+    "url": "x768/Buildings/Deco/Deco_Building_exaltedThroneoftheCommunity/Deco_Building_exaltedThroneoftheCommunity.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 214,
+        "rx": 836,
+        "ry": 922
       }
     ],
     "fx": []
@@ -29529,6 +29724,29 @@
       }
     ]
   },
+  "fortressRaider": {
+    "pid": 0,
+    "url": "x768/BuildingSkins/fortressRaider/fortressRaider.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 215,
+        "h": 352,
+        "rx": 918,
+        "ry": 753
+      }
+    ],
+    "fx": [
+      {
+        "x": 14,
+        "y": -104,
+        "scale": 0.5,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
   "GenericAnniversaryKeep": {
     "pid": 0,
     "url": "x768/BuildingSkins/GenericAnniversaryKeep/GenericAnniversaryKeep.png",
@@ -30334,6 +30552,75 @@
       }
     ],
     "fx": []
+  },
+  "jadeDrillmaster": {
+    "pid": 0,
+    "url": "x768/BuildingSkins/jadeDrillmaster/jadeDrillmaster.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 287,
+        "h": 344,
+        "rx": 832,
+        "ry": 795
+      }
+    ],
+    "fx": [
+      {
+        "x": 31,
+        "y": -41,
+        "scale": 0.5,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "jadeEmperorHall": {
+    "pid": 0,
+    "url": "x768/BuildingSkins/jadeEmperorHall/jadeEmperorHall.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 200,
+        "h": 357,
+        "rx": 909,
+        "ry": 738
+      }
+    ],
+    "fx": [
+      {
+        "x": 40,
+        "y": -151,
+        "scale": 0.5,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "jadeHarvestHall": {
+    "pid": 0,
+    "url": "x768/BuildingSkins/jadeHarvestHall/jadeHarvestHall.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 205,
+        "h": 309,
+        "rx": 919,
+        "ry": 790
+      }
+    ],
+    "fx": [
+      {
+        "x": 36,
+        "y": -126,
+        "scale": 0.5,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
   },
   "MayaHunter": {
     "pid": 0,
@@ -31960,6 +32247,29 @@
       }
     ],
     "fx": []
+  },
+  "statuetteWarden": {
+    "pid": 0,
+    "url": "x768/BuildingSkins/statuetteWarden/statuetteWarden.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 215,
+        "h": 286,
+        "rx": 915,
+        "ry": 820
+      }
+    ],
+    "fx": [
+      {
+        "x": -26,
+        "y": -103,
+        "scale": 0.5,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
   },
   "StPatrickStables": {
     "pid": 0,
@@ -53066,6 +53376,216 @@
     ],
     "fx": []
   },
+  "Gacha_JadeGacha_Arm_Left": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Arm_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 145,
+        "h": 214,
+        "rx": 929,
+        "ry": 918
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Arm_Right": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Arm_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 145,
+        "h": 214,
+        "rx": 963,
+        "ry": 910
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Chest": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Chest.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 395,
+        "h": 286,
+        "rx": 813,
+        "ry": 858
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Hand_Left": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Hand_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 113,
+        "h": 101,
+        "rx": 963,
+        "ry": 963
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Hand_Right": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Hand_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 113,
+        "h": 101,
+        "rx": 978,
+        "ry": 943
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Head_Blink": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Head_Blink.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 477,
+        "h": 478,
+        "rx": 743,
+        "ry": 753
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Head_Open": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Head_Open.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 477,
+        "h": 480,
+        "rx": 743,
+        "ry": 753
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Head": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Head.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 477,
+        "h": 478,
+        "rx": 743,
+        "ry": 753
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Legs": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Legs.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 461,
+        "h": 389,
+        "rx": 795,
+        "ry": 843
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Lowerarm_Left": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Lowerarm_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 151,
+        "h": 154,
+        "rx": 932,
+        "ry": 921
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Lowerarm_Right": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Lowerarm_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 151,
+        "h": 154,
+        "rx": 961,
+        "ry": 910
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Orb_Bottom": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Orb_Bottom.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 249,
+        "h": 128,
+        "rx": 897,
+        "ry": 918
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Orb_Top": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Orb_Top.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 252,
+        "h": 89,
+        "rx": 897,
+        "ry": 959
+      }
+    ],
+    "fx": []
+  },
+  "Gacha_JadeGacha_Shadow": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/Gacha_JadeGacha/Gacha_JadeGacha_Shadow.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 461,
+        "h": 72,
+        "rx": 769,
+        "ry": 1054
+      }
+    ],
+    "fx": []
+  },
   "Gacha_MotherPlant_Body": {
     "pid": 1,
     "url": "x768/Characters/Gachas/Gacha_MotherPlant/Gacha_MotherPlant_Body.png",
@@ -53827,6 +54347,21 @@
         "h": 2572,
         "rx": 999,
         "ry": 1000
+      }
+    ],
+    "fx": []
+  },
+  "Background_Gacha_JadeGacha": {
+    "pid": 2,
+    "url": "x768/Characters/Gachas/GachaBackgrounds/Background_Gacha_JadeGacha.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 2049,
+        "rx": 999,
+        "ry": 999
       }
     ],
     "fx": []
@@ -78253,6 +78788,186 @@
     ],
     "fx": []
   },
+  "items_unique_1616": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1616.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1617": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1617.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1618": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1618.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1619": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1619.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1621": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1621.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1622": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1622.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1623": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1623.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1624": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1624.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1626": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1626.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1627": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1627.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1628": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1628.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1629": {
+    "pid": 0,
+    "url": "x768/Equipment/Equipment/items_unique_1629.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
   "items_unique_treasurechest_sword": {
     "pid": 1,
     "url": "x768/Equipment/Equipment/items_unique_treasurechest_sword.png",
@@ -84178,6 +84893,546 @@
     ],
     "fx": []
   },
+  "items_unique_1654": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1654_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1655": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1655_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1656": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1656_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1657": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1657_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1659": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1659_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1660": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1660_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1661": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1661_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1662": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1662_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1664": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1664_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1665": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1665_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1666": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1666_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1667": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1667_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1669": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1669_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1670": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1670_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1671": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1671_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1672": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1672_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1674": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1674_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1675": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1675_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1676": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1676_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1677": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1677_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1679": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1679_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1680": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1680_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1681": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1681_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1682": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1682_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1693": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1693_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1694": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1694_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1695": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1695_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1696": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1696_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1698": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1698_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1699": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1699_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1700": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1700_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1701": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1701_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1703": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1703_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1704": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1704_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1705": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1705_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1706": {
+    "pid": 2,
+    "url": "x768/Equipment/EquipmentShared/items_unique_1706_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 129,
+        "rx": 935,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
   "items_unique_2005": {
     "pid": 0,
     "url": "x768/Equipment/EquipmentShared/items_unique_2004_Shared.png",
@@ -87594,6 +88849,546 @@
         "h": 103,
         "rx": 955,
         "ry": 947
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_539": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_539.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 94,
+        "rx": 957,
+        "ry": 955
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_540": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_540.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 95,
+        "rx": 954,
+        "ry": 947
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_541": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_541.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 81,
+        "h": 94,
+        "rx": 962,
+        "ry": 958
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_542": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_542.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 88,
+        "rx": 957,
+        "ry": 953
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_543": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_543.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 94,
+        "rx": 958,
+        "ry": 955
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_544": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_544.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 95,
+        "rx": 955,
+        "ry": 947
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_545": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_545.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 81,
+        "h": 94,
+        "rx": 962,
+        "ry": 958
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_546": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_546.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 88,
+        "rx": 958,
+        "ry": 953
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_547": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_547.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 94,
+        "rx": 956,
+        "ry": 955
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_548": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_548.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 95,
+        "rx": 953,
+        "ry": 947
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_549": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_549.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 81,
+        "h": 94,
+        "rx": 961,
+        "ry": 958
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_550": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_550.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 88,
+        "rx": 956,
+        "ry": 962
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_551": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_551.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 106,
+        "h": 104,
+        "rx": 948,
+        "ry": 949
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_552": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_552.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 91,
+        "h": 94,
+        "rx": 956,
+        "ry": 952
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_553": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_553.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 85,
+        "h": 101,
+        "rx": 960,
+        "ry": 949
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_554": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_554.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 101,
+        "rx": 952,
+        "ry": 951
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_555": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_555.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 106,
+        "h": 104,
+        "rx": 948,
+        "ry": 949
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_556": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_556.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 91,
+        "h": 94,
+        "rx": 956,
+        "ry": 952
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_557": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_557.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 101,
+        "rx": 959,
+        "ry": 949
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_558": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_558.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 101,
+        "rx": 952,
+        "ry": 951
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_559": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_559.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 106,
+        "h": 104,
+        "rx": 947,
+        "ry": 949
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_560": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_560.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 94,
+        "rx": 955,
+        "ry": 952
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_561": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_561.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 101,
+        "rx": 959,
+        "ry": 949
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_562": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_562.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 101,
+        "rx": 951,
+        "ry": 951
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_563": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_563.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 84,
+        "rx": 953,
+        "ry": 958
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_564": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_564.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 97,
+        "rx": 954,
+        "ry": 956
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_565": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_565.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 97,
+        "rx": 961,
+        "ry": 950
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_566": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_566.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 91,
+        "rx": 954,
+        "ry": 956
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_567": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_567.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 84,
+        "rx": 953,
+        "ry": 958
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_568": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_568.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 97,
+        "rx": 955,
+        "ry": 956
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_569": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_569.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 97,
+        "rx": 962,
+        "ry": 950
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_570": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_570.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 91,
+        "rx": 955,
+        "ry": 956
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_571": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_571.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 84,
+        "rx": 954,
+        "ry": 958
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_572": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_572.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 97,
+        "rx": 955,
+        "ry": 956
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_573": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_573.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 97,
+        "rx": 962,
+        "ry": 950
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_574": {
+    "pid": 2,
+    "url": "x768/Equipment/UniqueGems/Item_Gem_Unique_574.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 91,
+        "rx": 955,
+        "ry": 957
       }
     ],
     "fx": []
@@ -92319,6 +94114,321 @@
   "Hero_1609": {
     "pid": 1,
     "url": "x768/Heroes/Heroes/Hero_1609.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1620": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1620.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1625": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1625.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1630": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1630.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1658": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1658.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1663": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1663.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1668": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1668.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1673": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1673.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1678": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1678.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1683": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1683.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1684": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1684.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1685": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1685.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1686": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1686.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1687": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1687.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1688": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1688.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1689": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1689.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1690": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1690.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1691": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1691.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1692": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1692.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1697": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1697.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1702": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1702.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 109,
+        "rx": 946,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1707": {
+    "pid": 2,
+    "url": "x768/Heroes/Heroes/Hero_1707.png",
     "frames": [
       {
         "x": 0,
@@ -97131,6 +99241,21 @@
     ],
     "fx": []
   },
+  "icon_ci_effect_bth_jade": {
+    "pid": 2,
+    "url": "x768/Icons/CI_Icons/icon_ci_effect_bth_jade.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 107,
+        "rx": 947,
+        "ry": 946
+      }
+    ],
+    "fx": []
+  },
   "icon_ci_effect_christmas": {
     "pid": 1,
     "url": "x768/Icons/CI_Icons/icon_ci_effect_christmas.png",
@@ -97839,6 +99964,51 @@
   "alliance_coa_layout_19": {
     "pid": 1,
     "url": "x768/Icons/CrestIcons/alliance_coa_layout_19.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 201,
+        "rx": 902,
+        "ry": 899
+      }
+    ],
+    "fx": []
+  },
+  "alliance_coa_layout_20": {
+    "pid": 1,
+    "url": "x768/Icons/CrestIcons/alliance_coa_layout_20.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 201,
+        "rx": 902,
+        "ry": 899
+      }
+    ],
+    "fx": []
+  },
+  "alliance_coa_layout_21": {
+    "pid": 1,
+    "url": "x768/Icons/CrestIcons/alliance_coa_layout_21.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 201,
+        "rx": 902,
+        "ry": 899
+      }
+    ],
+    "fx": []
+  },
+  "alliance_coa_layout_22": {
+    "pid": 1,
+    "url": "x768/Icons/CrestIcons/alliance_coa_layout_22.png",
     "frames": [
       {
         "x": 0,
@@ -99722,51 +101892,6 @@
         "h": 87,
         "rx": 941,
         "ry": 956
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_CaravanIngot_ds_medium": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_CaravanIngot_ds_medium.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 94,
-        "h": 69,
-        "rx": 953,
-        "ry": 965
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_CaravanIngot_ds_small": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_CaravanIngot_ds_small.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 50,
-        "h": 37,
-        "rx": 975,
-        "ry": 981
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_CaravanIngot_ds_xl": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_CaravanIngot_ds_xl.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 210,
-        "h": 155,
-        "rx": 895,
-        "ry": 922
       }
     ],
     "fx": []
@@ -104188,9 +106313,9 @@
       {
         "x": 0,
         "y": 0,
-        "w": 203,
+        "w": 201,
         "h": 200,
-        "rx": 898,
+        "rx": 899,
         "ry": 900
       }
     ],
@@ -104204,8 +106329,98 @@
         "x": 0,
         "y": 0,
         "w": 69,
-        "h": 67,
+        "h": 68,
         "rx": 965,
+        "ry": 966
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeGachaToken_big": {
+    "pid": 1,
+    "url": "x768/Icons/CurrencyIcons/icon_currency_JadeGachaToken_big.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 107,
+        "h": 111,
+        "rx": 946,
+        "ry": 944
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeGachaToken_medium": {
+    "pid": 1,
+    "url": "x768/Icons/CurrencyIcons/icon_currency_JadeGachaToken_medium.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 81,
+        "h": 85,
+        "rx": 959,
+        "ry": 957
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeGachaToken_small": {
+    "pid": 1,
+    "url": "x768/Icons/CurrencyIcons/icon_currency_JadeGachaToken_small.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 33,
+        "h": 35,
+        "rx": 983,
+        "ry": 982
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeGachaToken_xl": {
+    "pid": 1,
+    "url": "x768/Icons/CurrencyIcons/icon_currency_JadeGachaToken_xl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 147,
+        "h": 153,
+        "rx": 926,
+        "ry": 923
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeGachaToken": {
+    "pid": 1,
+    "url": "x768/Icons/CurrencyIcons/icon_currency_JadeGachaToken.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 67,
+        "rx": 967,
+        "ry": 966
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeStone": {
+    "pid": 1,
+    "url": "x768/Icons/CurrencyIcons/icon_currency_JadeStone.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 67,
+        "h": 68,
+        "rx": 966,
         "ry": 966
       }
     ],
@@ -105966,81 +108181,6 @@
     ],
     "fx": []
   },
-  "icon_currency_PolishedJade_big": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_PolishedJade_big.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 111,
-        "h": 111,
-        "rx": 944,
-        "ry": 944
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_PolishedJade_medium": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_PolishedJade_medium.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 89,
-        "h": 89,
-        "rx": 955,
-        "ry": 955
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_PolishedJade_small": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_PolishedJade_small.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 45,
-        "h": 45,
-        "rx": 977,
-        "ry": 977
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_PolishedJade_xl": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_PolishedJade_xl.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 202,
-        "h": 201,
-        "rx": 899,
-        "ry": 899
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_PolishedJade": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_PolishedJade.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 67,
-        "h": 67,
-        "rx": 966,
-        "ry": 966
-      }
-    ],
-    "fx": []
-  },
   "icon_currency_PrincessToken_big_ds": {
     "pid": 0,
     "url": "x768/Icons/CurrencyIcons/icon_currency_PrincessToken_big_ds.png",
@@ -106529,9 +108669,9 @@
         "x": 0,
         "y": 0,
         "w": 111,
-        "h": 100,
+        "h": 101,
         "rx": 944,
-        "ry": 950
+        "ry": 949
       }
     ],
     "fx": []
@@ -106649,7 +108789,7 @@
         "x": 0,
         "y": 0,
         "w": 201,
-        "h": 186,
+        "h": 185,
         "rx": 899,
         "ry": 907
       }
@@ -106664,9 +108804,9 @@
         "x": 0,
         "y": 0,
         "w": 67,
-        "h": 63,
+        "h": 62,
         "rx": 966,
-        "ry": 968
+        "ry": 969
       }
     ],
     "fx": []
@@ -108689,9 +110829,9 @@
         "x": 0,
         "y": 0,
         "w": 67,
-        "h": 61,
+        "h": 60,
         "rx": 966,
-        "ry": 969
+        "ry": 970
       }
     ],
     "fx": []
@@ -110519,9 +112659,9 @@
         "x": 0,
         "y": 0,
         "w": 201,
-        "h": 190,
+        "h": 191,
         "rx": 899,
-        "ry": 905
+        "ry": 904
       }
     ],
     "fx": []
@@ -110792,81 +112932,6 @@
         "h": 51,
         "rx": 955,
         "ry": 974
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_WovenSilk_big": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_WovenSilk_big.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 112,
-        "h": 99,
-        "rx": 944,
-        "ry": 950
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_WovenSilk_medium": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_WovenSilk_medium.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 90,
-        "h": 80,
-        "rx": 955,
-        "ry": 960
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_WovenSilk_small": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_WovenSilk_small.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 46,
-        "h": 41,
-        "rx": 977,
-        "ry": 979
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_WovenSilk_xl": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_WovenSilk_xl.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 201,
-        "h": 179,
-        "rx": 899,
-        "ry": 910
-      }
-    ],
-    "fx": []
-  },
-  "icon_currency_WovenSilk": {
-    "pid": 1,
-    "url": "x768/Icons/CurrencyIcons/icon_currency_WovenSilk.png",
-    "frames": [
-      {
-        "x": 0,
-        "y": 0,
-        "w": 68,
-        "h": 60,
-        "rx": 966,
-        "ry": 970
       }
     ],
     "fx": []
@@ -111951,6 +114016,21 @@
     ],
     "fx": []
   },
+  "icon_general_attack_avatar_JadeSentinel": {
+    "pid": 2,
+    "url": "x768/Icons/GeneralIcons/icon_general_attack_avatar_JadeSentinel.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 401,
+        "rx": 843,
+        "ry": 799
+      }
+    ],
+    "fx": []
+  },
   "icon_general_attack_avatar_Kaelrith": {
     "pid": 1,
     "url": "x768/Icons/GeneralIcons/icon_general_attack_avatar_Kaelrith.png",
@@ -112716,6 +114796,21 @@
     ],
     "fx": []
   },
+  "icon_general_JadeSentinel": {
+    "pid": 2,
+    "url": "x768/Icons/GeneralIcons/icon_general_JadeSentinel.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 135,
+        "h": 134,
+        "rx": 928,
+        "ry": 938
+      }
+    ],
+    "fx": []
+  },
   "icon_general_Kaelrith_xl": {
     "pid": 1,
     "url": "x768/Icons/GeneralIcons/icon_general_Kaelrith_xl.png",
@@ -113462,6 +115557,21 @@
         "h": 137,
         "rx": 928,
         "ry": 934
+      }
+    ],
+    "fx": []
+  },
+  "icon_general_preview_JadeSentinel": {
+    "pid": 2,
+    "url": "x768/Icons/GeneralIcons/icon_general_preview_JadeSentinel.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 135,
+        "h": 134,
+        "rx": 928,
+        "ry": 938
       }
     ],
     "fx": []
@@ -114876,6 +116986,21 @@
     ],
     "fx": []
   },
+  "icon_squared_general_JadeSentinel": {
+    "pid": 2,
+    "url": "x768/Icons/GeneralIcons/icon_squared_general_JadeSentinel.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 117,
+        "h": 113,
+        "rx": 941,
+        "ry": 945
+      }
+    ],
+    "fx": []
+  },
   "icon_squared_general_Kaelrith": {
     "pid": 1,
     "url": "x768/Icons/GeneralIcons/icon_squared_general_Kaelrith.png",
@@ -115423,9 +117548,9 @@
       {
         "x": 0,
         "y": 0,
-        "w": 118,
+        "w": 119,
         "h": 103,
-        "rx": 941,
+        "rx": 940,
         "ry": 948
       }
     ],
@@ -121086,6 +123211,21 @@
     ],
     "fx": []
   },
+  "icon_event_139": {
+    "pid": 1,
+    "url": "x768/Icons/Icons/icon_event_139.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 85,
+        "h": 117,
+        "rx": 957,
+        "ry": 941
+      }
+    ],
+    "fx": []
+  },
   "icon_event_crossplay_small_80": {
     "pid": 0,
     "url": "x768/Icons/Icons/icon_event_crossplay_small_80.png",
@@ -121457,6 +123597,21 @@
         "h": 205,
         "rx": 875,
         "ry": 897
+      }
+    ],
+    "fx": []
+  },
+  "icon_event_xl_139": {
+    "pid": 1,
+    "url": "x768/Icons/Icons/icon_event_xl_139.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 209,
+        "rx": 925,
+        "ry": 895
       }
     ],
     "fx": []
@@ -132096,6 +134251,81 @@
     ],
     "fx": []
   },
+  "icon_currency_CaravanIngot_ds_medium": {
+    "pid": 1,
+    "url": "x768/Icons/IconsShared/icon_currency_CaravanIngot_ds_medium_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 70,
+        "rx": 953,
+        "ry": 965
+      }
+    ],
+    "fx": []
+  },
+  "icon_event_126": {
+    "pid": 1,
+    "url": "x768/Icons/IconsShared/icon_currency_CaravanIngot_ds_medium_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 70,
+        "rx": 953,
+        "ry": 965
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_CaravanIngot_ds_small": {
+    "pid": 1,
+    "url": "x768/Icons/IconsShared/icon_currency_CaravanIngot_ds_small_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 37,
+        "rx": 975,
+        "ry": 981
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_CaravanIngot_ds_xl": {
+    "pid": 1,
+    "url": "x768/Icons/IconsShared/icon_currency_CaravanIngot_ds_xl_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 156,
+        "rx": 895,
+        "ry": 922
+      }
+    ],
+    "fx": []
+  },
+  "icon_event_xl_126": {
+    "pid": 1,
+    "url": "x768/Icons/IconsShared/icon_currency_CaravanIngot_ds_xl_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 156,
+        "rx": 895,
+        "ry": 922
+      }
+    ],
+    "fx": []
+  },
   "icon_currency_CargoPoints_big": {
     "pid": 1,
     "url": "x768/Icons/IconsShared/icon_currency_CargoPoints_Shared.png",
@@ -132872,6 +135102,51 @@
         "h": 90,
         "rx": 954,
         "ry": 955
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeStone_big": {
+    "pid": 1,
+    "url": "x768/Icons/IconsShared/icon_currency_JadeStone_big_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 171,
+        "h": 171,
+        "rx": 914,
+        "ry": 914
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeStone_medium": {
+    "pid": 1,
+    "url": "x768/Icons/IconsShared/icon_currency_JadeStone_medium_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 113,
+        "h": 112,
+        "rx": 943,
+        "ry": 944
+      }
+    ],
+    "fx": []
+  },
+  "icon_currency_JadeStone_small": {
+    "pid": 1,
+    "url": "x768/Icons/IconsShared/icon_currency_JadeStone_small_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 35,
+        "h": 35,
+        "rx": 982,
+        "ry": 982
       }
     ],
     "fx": []
@@ -134946,6 +137221,21 @@
     ],
     "fx": []
   },
+  "icon_effect_enableUnits": {
+    "pid": 0,
+    "url": "x768/Icons/IconsShared/icon_effect_enableUnits_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 67,
+        "rx": 965,
+        "ry": 966
+      }
+    ],
+    "fx": []
+  },
   "icon_effect_fameOffenseBonus": {
     "pid": 0,
     "url": "x768/Icons/IconsShared/icon_effect_fameDefenseBonus_Shared.png",
@@ -136326,6 +138616,21 @@
     ],
     "fx": []
   },
+  "icon_effect_baseRecruitmentTimeBoost": {
+    "pid": 0,
+    "url": "x768/Icons/IconsShared/icon_effect_recuitmentSpeedBoostAll_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 67,
+        "h": 68,
+        "rx": 966,
+        "ry": 966
+      }
+    ],
+    "fx": []
+  },
   "icon_effect_researchBoost": {
     "pid": 0,
     "url": "x768/Icons/IconsShared/icon_effect_researchBoost_Shared.png",
@@ -136607,6 +138912,21 @@
         "h": 67,
         "rx": 966,
         "ry": 966
+      }
+    ],
+    "fx": []
+  },
+  "icon_effect_tradeUnitsBoost": {
+    "pid": 0,
+    "url": "x768/Icons/IconsShared/icon_effect_tradeUnitsBoost_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 79,
+        "h": 72,
+        "rx": 960,
+        "ry": 964
       }
     ],
     "fx": []
@@ -137218,9 +139538,9 @@
       {
         "x": 0,
         "y": 0,
-        "w": 211,
-        "h": 184,
-        "rx": 894,
+        "w": 210,
+        "h": 183,
+        "rx": 895,
         "ry": 908
       }
     ],
@@ -137233,9 +139553,9 @@
       {
         "x": 0,
         "y": 0,
-        "w": 211,
-        "h": 184,
-        "rx": 894,
+        "w": 210,
+        "h": 183,
+        "rx": 895,
         "ry": 908
       }
     ],
@@ -142787,6 +145107,21 @@
         "h": 63,
         "rx": 965,
         "ry": 968
+      }
+    ],
+    "fx": []
+  },
+  "icon_message_special_event_139": {
+    "pid": 1,
+    "url": "x768/Kingdoms/Kingdoms/icon_message_special_event_139.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 53,
+        "h": 67,
+        "rx": 973,
+        "ry": 966
       }
     ],
     "fx": []
@@ -148416,6 +150751,66 @@
     ],
     "fx": []
   },
+  "teaser_allianceBattleGround_AllianceJade_Jade_1": {
+    "pid": 2,
+    "url": "x768/Misc/EventTeasers/teaser_allianceBattleGround_AllianceJade_Jade_1.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 413,
+        "rx": 231,
+        "ry": 793
+      }
+    ],
+    "fx": []
+  },
+  "teaser_allianceBattleGround_AllianceJade_Jade_2": {
+    "pid": 2,
+    "url": "x768/Misc/EventTeasers/teaser_allianceBattleGround_AllianceJade_Jade_2.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 413,
+        "rx": 231,
+        "ry": 793
+      }
+    ],
+    "fx": []
+  },
+  "teaser_allianceBattleGround_AllianceJade_Jade_3": {
+    "pid": 2,
+    "url": "x768/Misc/EventTeasers/teaser_allianceBattleGround_AllianceJade_Jade_3.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 413,
+        "rx": 231,
+        "ry": 793
+      }
+    ],
+    "fx": []
+  },
+  "teaser_allianceBattleGround_AllianceJade_Jade_end": {
+    "pid": 2,
+    "url": "x768/Misc/EventTeasers/teaser_allianceBattleGround_AllianceJade_Jade_end.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1221,
+        "h": 413,
+        "rx": 389,
+        "ry": 793
+      }
+    ],
+    "fx": []
+  },
   "teaser_allianceBattleGround_AllianceTower_Maya_2": {
     "pid": 2,
     "url": "x768/Misc/EventTeasers/teaser_allianceBattleGround_AllianceTower_Maya_2.png",
@@ -148457,6 +150852,21 @@
         "h": 413,
         "rx": 388,
         "ry": 793
+      }
+    ],
+    "fx": []
+  },
+  "teaser_allianceBattleGround_Jade_overview": {
+    "pid": 2,
+    "url": "x768/Misc/EventTeasers/teaser_allianceBattleGround_Jade_overview.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 759,
+        "h": 441,
+        "rx": 620,
+        "ry": 779
       }
     ],
     "fx": []
@@ -148531,6 +150941,21 @@
         "w": 760,
         "h": 1390,
         "rx": 619,
+        "ry": 305
+      }
+    ],
+    "fx": []
+  },
+  "teaser_allianceBattleGround_scoring_AllianceJade_Jade": {
+    "pid": 2,
+    "url": "x768/Misc/EventTeasers/teaser_allianceBattleGround_scoring_AllianceJade_Jade.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 759,
+        "h": 1389,
+        "rx": 620,
         "ry": 305
       }
     ],
@@ -150771,6 +153196,21 @@
     ],
     "fx": []
   },
+  "teaser_allianceBattleGround_Jade_castleTransport": {
+    "pid": 2,
+    "url": "x768/Misc/GenericTeasers/teaser_allianceBattleGround_Jade_castleTransport.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 509,
+        "rx": 231,
+        "ry": 745
+      }
+    ],
+    "fx": []
+  },
   "teaser_allianceBattleGround_Maya_performance": {
     "pid": 2,
     "url": "x768/Misc/GenericTeasers/teaser_allianceBattleGround_Maya_performance.png",
@@ -151581,6 +154021,21 @@
     ],
     "fx": []
   },
+  "announcement_teaser_139": {
+    "pid": 2,
+    "url": "x768/Misc/GenericTeasersShared/announcement_teaser_139_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 1311,
+        "rx": 999,
+        "ry": 999
+      }
+    ],
+    "fx": []
+  },
   "teaser_help_mail_16": {
     "pid": 1,
     "url": "x768/Misc/GenericTeasersShared/content_help_mail_0_Shared.png",
@@ -151704,6 +154159,21 @@
   "end_teaser_135": {
     "pid": 1,
     "url": "x768/Misc/GenericTeasersShared/end_teaser_135_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1221,
+        "h": 413,
+        "rx": 389,
+        "ry": 793
+      }
+    ],
+    "fx": []
+  },
+  "end_teaser_139": {
+    "pid": 2,
+    "url": "x768/Misc/GenericTeasersShared/end_teaser_139_Shared.png",
     "frames": [
       {
         "x": 0,
@@ -152331,6 +154801,21 @@
     ],
     "fx": []
   },
+  "global_primetime_background_Advent2024": {
+    "pid": 1,
+    "url": "x768/Misc/Offers/PrimeTimes/PTBackgrounds/global_primetime_background_Advent2024.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1281,
+        "h": 1601,
+        "rx": 359,
+        "ry": 199
+      }
+    ],
+    "fx": []
+  },
   "global_primetime_background_BlackFriday2024": {
     "pid": 1,
     "url": "x768/Misc/Offers/PrimeTimes/PTBackgrounds/global_primetime_background_BlackFriday2024.png",
@@ -152342,6 +154827,21 @@
         "h": 1760,
         "rx": 349,
         "ry": 120
+      }
+    ],
+    "fx": []
+  },
+  "global_primetime_background_Christmas2024": {
+    "pid": 1,
+    "url": "x768/Misc/Offers/PrimeTimes/PTBackgrounds/global_primetime_background_Christmas2024.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1535,
+        "h": 1731,
+        "rx": 232,
+        "ry": 134
       }
     ],
     "fx": []
@@ -152387,6 +154887,21 @@
         "h": 1760,
         "rx": 349,
         "ry": 120
+      }
+    ],
+    "fx": []
+  },
+  "global_primetime_background_NewYear2025": {
+    "pid": 1,
+    "url": "x768/Misc/Offers/PrimeTimes/PTBackgrounds/global_primetime_background_NewYear2025.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1535,
+        "h": 1729,
+        "rx": 232,
+        "ry": 135
       }
     ],
     "fx": []
@@ -152451,6 +154966,21 @@
     ],
     "fx": []
   },
+  "global_primetime_hub_teaser_Advent2024": {
+    "pid": 1,
+    "url": "x768/Misc/Offers/PrimeTimes/PTTeasers/global_primetime_hub_teaser_Advent2024.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 1331,
+        "rx": 231,
+        "ry": 334
+      }
+    ],
+    "fx": []
+  },
   "global_primetime_hub_teaser_BlackFriday2024": {
     "pid": 1,
     "url": "x768/Misc/Offers/PrimeTimes/PTTeasers/global_primetime_hub_teaser_BlackFriday2024.png",
@@ -152484,6 +155014,21 @@
   "global_primetime_hub_teaser_generic3": {
     "pid": 1,
     "url": "x768/Misc/Offers/PrimeTimes/PTTeasers/global_primetime_hub_teaser_generic3.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 1331,
+        "rx": 231,
+        "ry": 334
+      }
+    ],
+    "fx": []
+  },
+  "global_primetime_hub_teaser_NewYear2025": {
+    "pid": 1,
+    "url": "x768/Misc/Offers/PrimeTimes/PTTeasers/global_primetime_hub_teaser_NewYear2025.png",
     "frames": [
       {
         "x": 0,
@@ -152556,6 +155101,21 @@
     ],
     "fx": []
   },
+  "global_primetime_teaser_Advent2024": {
+    "pid": 1,
+    "url": "x768/Misc/Offers/PrimeTimes/PTTeasers/global_primetime_teaser_Advent2024.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1249,
+        "h": 985,
+        "rx": 375,
+        "ry": 507
+      }
+    ],
+    "fx": []
+  },
   "global_primetime_teaser_BlackFriday2024": {
     "pid": 1,
     "url": "x768/Misc/Offers/PrimeTimes/PTTeasers/global_primetime_teaser_BlackFriday2024.png",
@@ -152582,6 +155142,21 @@
         "h": 240,
         "rx": 231,
         "ry": 860
+      }
+    ],
+    "fx": []
+  },
+  "global_primetime_teaser_Christmas2024": {
+    "pid": 1,
+    "url": "x768/Misc/Offers/PrimeTimes/PTTeasers/global_primetime_teaser_Christmas2024.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1301,
+        "h": 1171,
+        "rx": 349,
+        "ry": 414
       }
     ],
     "fx": []
@@ -152642,6 +155217,21 @@
         "h": 985,
         "rx": 375,
         "ry": 507
+      }
+    ],
+    "fx": []
+  },
+  "global_primetime_teaser_NewYear2025": {
+    "pid": 1,
+    "url": "x768/Misc/Offers/PrimeTimes/PTTeasers/global_primetime_teaser_NewYear2025.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1301,
+        "h": 1171,
+        "rx": 349,
+        "ry": 414
       }
     ],
     "fx": []
@@ -153576,6 +156166,36 @@
     ],
     "fx": []
   },
+  "Teaser_OffersHub_Big_WhaleChest_18": {
+    "pid": 1,
+    "url": "x768/Misc/OffersHub/OffersHubTeasers/Teaser_OffersHub_Big_WhaleChest_18.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 665,
+        "rx": 231,
+        "ry": 667
+      }
+    ],
+    "fx": []
+  },
+  "Teaser_OffersHub_Big_WhaleChest_19": {
+    "pid": 1,
+    "url": "x768/Misc/OffersHub/OffersHubTeasers/Teaser_OffersHub_Big_WhaleChest_19.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 665,
+        "rx": 231,
+        "ry": 667
+      }
+    ],
+    "fx": []
+  },
   "Teaser_OffersHub_Big_WhaleChest_21": {
     "pid": 1,
     "url": "x768/Misc/OffersHub/OffersHubTeasers/Teaser_OffersHub_Big_WhaleChest_21.png",
@@ -153639,6 +156259,51 @@
   "Teaser_OffersHub_Big_WhaleChest_25": {
     "pid": 1,
     "url": "x768/Misc/OffersHub/OffersHubTeasers/Teaser_OffersHub_Big_WhaleChest_25.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 665,
+        "rx": 231,
+        "ry": 667
+      }
+    ],
+    "fx": []
+  },
+  "Teaser_OffersHub_Big_WhaleChest_26": {
+    "pid": 1,
+    "url": "x768/Misc/OffersHub/OffersHubTeasers/Teaser_OffersHub_Big_WhaleChest_26.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 665,
+        "rx": 231,
+        "ry": 667
+      }
+    ],
+    "fx": []
+  },
+  "Teaser_OffersHub_Big_WhaleChest_27": {
+    "pid": 1,
+    "url": "x768/Misc/OffersHub/OffersHubTeasers/Teaser_OffersHub_Big_WhaleChest_27.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 665,
+        "rx": 231,
+        "ry": 667
+      }
+    ],
+    "fx": []
+  },
+  "Teaser_OffersHub_Big_WhaleChest_28": {
+    "pid": 1,
+    "url": "x768/Misc/OffersHub/OffersHubTeasers/Teaser_OffersHub_Big_WhaleChest_28.png",
     "frames": [
       {
         "x": 0,
@@ -155004,6 +157669,51 @@
   "Teaser_OffersHub_Big_45": {
     "pid": 1,
     "url": "x768/Misc/TeasersShared/Teaser_OffersHub_Big_45_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 665,
+        "rx": 231,
+        "ry": 667
+      }
+    ],
+    "fx": []
+  },
+  "Teaser_OffersHub_Big_46": {
+    "pid": 1,
+    "url": "x768/Misc/TeasersShared/Teaser_OffersHub_Big_46_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 665,
+        "rx": 231,
+        "ry": 667
+      }
+    ],
+    "fx": []
+  },
+  "Teaser_OffersHub_Big_47": {
+    "pid": 1,
+    "url": "x768/Misc/TeasersShared/Teaser_OffersHub_Big_47_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1537,
+        "h": 665,
+        "rx": 231,
+        "ry": 667
+      }
+    ],
+    "fx": []
+  },
+  "Teaser_OffersHub_Big_48": {
+    "pid": 1,
+    "url": "x768/Misc/TeasersShared/Teaser_OffersHub_Big_48_Shared.png",
     "frames": [
       {
         "x": 0,
@@ -168866,6 +171576,231 @@
     ],
     "fx": []
   },
+  "Eventtool_Unit_JadeIdol1": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeIdol1.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 126,
+        "rx": 937,
+        "ry": 937
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeIdol2": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeIdol2.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 124,
+        "h": 126,
+        "rx": 938,
+        "ry": 937
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeIdol3": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeIdol3.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 126,
+        "rx": 937,
+        "ry": 937
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeLadder1": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeLadder1.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 132,
+        "rx": 951,
+        "ry": 934
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeLadder2": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeLadder2.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 132,
+        "rx": 951,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeLadder3": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeLadder3.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 131,
+        "rx": 953,
+        "ry": 935
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeRam1": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeRam1.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 135,
+        "h": 116,
+        "rx": 933,
+        "ry": 944
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeRam2": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeRam2.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 134,
+        "h": 116,
+        "rx": 934,
+        "ry": 943
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeRam3": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeRam3.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 135,
+        "h": 116,
+        "rx": 933,
+        "ry": 943
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeShield1": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeShield1.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 106,
+        "h": 134,
+        "rx": 947,
+        "ry": 934
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeShield2": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeShield2.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 106,
+        "h": 134,
+        "rx": 947,
+        "ry": 934
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeShield3": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeShield3.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 135,
+        "rx": 947,
+        "ry": 933
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeWarBanner1": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeWarBanner1.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 135,
+        "rx": 950,
+        "ry": 932
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeWarBanner2": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeWarBanner2.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 134,
+        "rx": 950,
+        "ry": 933
+      }
+    ],
+    "fx": []
+  },
+  "Eventtool_Unit_JadeWarBanner3": {
+    "pid": 2,
+    "url": "x768/Units/UnitAssets/Eventtool_Unit_JadeWarBanner3.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 135,
+        "rx": 950,
+        "ry": 932
+      }
+    ],
+    "fx": []
+  },
   "Eventtool_Unit_LadderOfTheShogun": {
     "pid": 0,
     "url": "x768/Units/UnitAssets/Eventtool_Unit_LadderOfTheShogun.png",
@@ -173703,9 +176638,9 @@
       {
         "x": 0,
         "y": 0,
-        "w": 134,
-        "h": 115,
-        "rx": 999,
+        "w": 122,
+        "h": 100,
+        "rx": 998,
         "ry": 999
       }
     ],
@@ -173749,7 +176684,7 @@
         "x": 0,
         "y": 0,
         "w": 109,
-        "h": 117,
+        "h": 102,
         "rx": 1004,
         "ry": 999
       }

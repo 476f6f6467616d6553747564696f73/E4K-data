@@ -14,5 +14,9 @@
   {
     "mapID": 4,
     "name": "Wastelands"
+  },
+  {
+    "mapID": 5,
+    "name": "Jade"
   }
 ]

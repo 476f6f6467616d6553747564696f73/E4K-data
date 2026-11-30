@@ -123,5 +123,10 @@
     "currencyID": 5003,
     "crossplayID": 5003,
     "rareness": 4
+  },
+  {
+    "currencyID": 30019,
+    "crossplayID": 30019,
+    "rareness": 4
   }
 ]

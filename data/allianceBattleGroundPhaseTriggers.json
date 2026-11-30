@@ -1,0 +1,17 @@
+[
+  {
+    "phaseTriggerID": 1,
+    "type": 1,
+    "timerOffset": 172800,
+    "warningLeadTime": 3600
+  },
+  {
+    "phaseTriggerID": 2,
+    "type": 2,
+    "warningLeadTime": 3000,
+    "citadelLevel": 4,
+    "allianceShare": 85,
+    "minAlliances": 50,
+    "evaluationDelay": 57600
+  }
+]

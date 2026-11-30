@@ -112,5 +112,11 @@
     "group": "Mapmovement",
     "name": "WolfKingTaunt",
     "type": "-"
+  },
+  {
+    "wodID": 905121,
+    "group": "Mapmovement",
+    "name": "AllianceBattleGroundTrade",
+    "type": "-"
   }
 ]

@@ -1602,5 +1602,27 @@
     "name": "rangeDefenseMalusYard",
     "sortCategory": 6,
     "sortGroup": 48
+  },
+  {
+    "effectTypeID": 219,
+    "crossplayID": 219,
+    "name": "tradeUnitsBoost",
+    "sortCategory": 6,
+    "sortGroup": 49
+  },
+  {
+    "effectTypeID": 220,
+    "crossplayID": 220,
+    "name": "tradeArmySizeBoost",
+    "sortCategory": 4,
+    "sortGroup": 5
+  },
+  {
+    "effectTypeID": 221,
+    "crossplayID": 221,
+    "combatType": 2,
+    "name": "currencyLootMalus",
+    "sortCategory": 6,
+    "sortGroup": 50
   }
 ]

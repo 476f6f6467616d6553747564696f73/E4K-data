@@ -590,5 +590,13 @@
     "crossplayID": -401,
     "type": "Dungeonbaron",
     "wearerID": 1
+  },
+  {
+    "lordID": -229,
+    "crossplayID": -229,
+    "type": "Dungeonbaron",
+    "wearerID": 1,
+    "generalID": 138,
+    "effects": "10&amp;15,11&amp;15"
   }
 ]

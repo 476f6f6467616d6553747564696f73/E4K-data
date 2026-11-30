@@ -1,0 +1,80 @@
+[
+  {
+    "tradingCampID": 100,
+    "name": "Oasis Settlement Level 1",
+    "tradingCampTypeID": 1,
+    "level": 1,
+    "tradeGroupID": 1,
+    "cooldownSeconds": 28800,
+    "resourceLimit": 90000,
+    "maxArmySize": 1000,
+    "travelCostMultiplier": 1,
+    "speedMultiplier": 1,
+    "allianceBattleGroundScoringID": 3
+  },
+  {
+    "tradingCampID": 101,
+    "name": "Oasis Settlement Level 2",
+    "tradingCampTypeID": 1,
+    "level": 2,
+    "tradeGroupID": 2,
+    "cooldownSeconds": 28800,
+    "resourceLimit": 100000,
+    "maxArmySize": 1000,
+    "travelCostMultiplier": 1,
+    "speedMultiplier": 1,
+    "allianceBattleGroundScoringID": 3
+  },
+  {
+    "tradingCampID": 102,
+    "name": "Oasis Settlement Level 3",
+    "tradingCampTypeID": 1,
+    "level": 3,
+    "tradeGroupID": 3,
+    "cooldownSeconds": 28800,
+    "resourceLimit": 110000,
+    "maxArmySize": 1000,
+    "travelCostMultiplier": 1,
+    "speedMultiplier": 1,
+    "allianceBattleGroundScoringID": 3
+  },
+  {
+    "tradingCampID": 103,
+    "name": "Oasis Settlement Level 4",
+    "tradingCampTypeID": 1,
+    "level": 4,
+    "tradeGroupID": 4,
+    "cooldownSeconds": 28800,
+    "resourceLimit": 120000,
+    "maxArmySize": 1000,
+    "travelCostMultiplier": 1,
+    "speedMultiplier": 1,
+    "allianceBattleGroundScoringID": 3
+  },
+  {
+    "tradingCampID": 104,
+    "name": "Oasis Settlement Level 5",
+    "tradingCampTypeID": 1,
+    "level": 5,
+    "tradeGroupID": 5,
+    "cooldownSeconds": 28800,
+    "resourceLimit": 130000,
+    "maxArmySize": 1000,
+    "travelCostMultiplier": 1,
+    "speedMultiplier": 1,
+    "allianceBattleGroundScoringID": 3
+  },
+  {
+    "tradingCampID": 105,
+    "name": "Oasis Settlement Level 6",
+    "tradingCampTypeID": 1,
+    "level": 6,
+    "tradeGroupID": 6,
+    "cooldownSeconds": 28800,
+    "resourceLimit": 140000,
+    "maxArmySize": 1000,
+    "travelCostMultiplier": 1,
+    "speedMultiplier": 1,
+    "allianceBattleGroundScoringID": 3
+  }
+]

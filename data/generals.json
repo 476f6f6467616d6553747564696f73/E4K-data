@@ -530,5 +530,19 @@
     "bgColorPreview": "0xC8D7DC",
     "isPreview": 0,
     "isNPCGeneral": 0
+  },
+  {
+    "generalID": 138,
+    "crossplayID": 138,
+    "generalName": "JadeSentinel",
+    "generalRarityID": 4,
+    "maxLevel": 100,
+    "maxStarLevel": 10,
+    "upgradeCurrencyIDs": "10000,",
+    "bgColor": "0x222D35",
+    "bgColorPreview": "0x2E4247",
+    "isPreview": 0,
+    "isNPCGeneral": 1,
+    "isHiddenInOverview": 1
   }
 ]

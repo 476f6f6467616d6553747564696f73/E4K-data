@@ -138,5 +138,32 @@
     "eventID": 133,
     "noofColors": 3,
     "effectIconID": 1
+  },
+  {
+    "allianceCoatLayoutID": 20,
+    "comment1": "BtHJadeGold",
+    "maxDuration": 1814400,
+    "effects": "374&amp;20000",
+    "eventID": 113,
+    "noofColors": 3,
+    "effectIconID": 1
+  },
+  {
+    "allianceCoatLayoutID": 21,
+    "comment1": "BtHJadeSilver",
+    "maxDuration": 1814400,
+    "effects": "374&amp;35000",
+    "eventID": 113,
+    "noofColors": 3,
+    "effectIconID": 1
+  },
+  {
+    "allianceCoatLayoutID": 22,
+    "comment1": "BtHJadeBronze",
+    "maxDuration": 1814400,
+    "effects": "374&amp;50000",
+    "eventID": 113,
+    "noofColors": 3,
+    "effectIconID": 1
   }
 ]

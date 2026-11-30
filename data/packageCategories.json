@@ -136,5 +136,10 @@
     "categoryID": 999,
     "name": "Overall",
     "sortOrder": 1
+  },
+  {
+    "categoryID": 126,
+    "name": "CaravanIngot",
+    "sortOrder": 1
   }
 ]

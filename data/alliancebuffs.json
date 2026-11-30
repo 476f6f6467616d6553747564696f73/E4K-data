@@ -2477,7 +2477,8 @@
     "maxLevel": 1,
     "isDefaultLevel": 1,
     "isTemporary": 1,
-    "isBattleground": 1
+    "isBattleground": 1,
+    "allianceBattleGroundScoringIDs": 1
   },
   {
     "allianceBuffID": 219,
@@ -2489,7 +2490,8 @@
     "effects": "286&amp;15",
     "duration": 86400,
     "isTemporary": 1,
-    "isBattleground": 1
+    "isBattleground": 1,
+    "allianceBattleGroundScoringIDs": 1
   },
   {
     "allianceBuffID": 220,
@@ -3008,7 +3010,8 @@
     "level": 0,
     "maxLevel": 4,
     "isDefaultLevel": 1,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 257,
@@ -3022,7 +3025,8 @@
     "costLegendaryRiftCoin": 0,
     "effects": "775&amp;20",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 258,
@@ -3036,7 +3040,8 @@
     "costLegendaryRiftCoin": 50,
     "effects": "775&amp;50",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 259,
@@ -3050,7 +3055,8 @@
     "costLegendaryRiftCoin": 100,
     "effects": "775&amp;75",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 260,
@@ -3064,7 +3070,8 @@
     "costLegendaryRiftCoin": 150,
     "effects": "775&amp;100",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 261,
@@ -3073,7 +3080,8 @@
     "level": 0,
     "maxLevel": 4,
     "isDefaultLevel": 1,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 262,
@@ -3087,7 +3095,8 @@
     "costLegendaryRiftCoin": 0,
     "effects": "776&amp;40",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 263,
@@ -3101,7 +3110,8 @@
     "costLegendaryRiftCoin": 100,
     "effects": "776&amp;100",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 264,
@@ -3115,7 +3125,8 @@
     "costLegendaryRiftCoin": 150,
     "effects": "776&amp;175",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 265,
@@ -3129,7 +3140,8 @@
     "costLegendaryRiftCoin": 200,
     "effects": "776&amp;250",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 271,
@@ -3138,7 +3150,8 @@
     "level": 0,
     "maxLevel": 4,
     "isDefaultLevel": 1,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 272,
@@ -3152,7 +3165,8 @@
     "costLegendaryRiftCoin": 0,
     "effects": "778&amp;60",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 273,
@@ -3166,7 +3180,8 @@
     "costLegendaryRiftCoin": 200,
     "effects": "778&amp;150",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 274,
@@ -3180,7 +3195,8 @@
     "costLegendaryRiftCoin": 250,
     "effects": "778&amp;250",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
   },
   {
     "allianceBuffID": 275,
@@ -3194,6 +3210,951 @@
     "costLegendaryRiftCoin": 300,
     "effects": "778&amp;350",
     "duration": 3600,
-    "isTemporary": 1
+    "isTemporary": 1,
+    "hiddenBattleGround": 1
+  },
+  {
+    "allianceBuffID": 276,
+    "crossplayID": 276,
+    "allianceBuffSeriesID": 26,
+    "level": 0,
+    "maxLevel": 10,
+    "isDefaultLevel": 1,
+    "effects": "861&amp;0",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 277,
+    "crossplayID": 277,
+    "allianceBuffSeriesID": 26,
+    "level": 1,
+    "maxLevel": 10,
+    "costCaravanIngot": 1000000,
+    "effects": "861&amp;50",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 278,
+    "crossplayID": 278,
+    "allianceBuffSeriesID": 26,
+    "level": 2,
+    "maxLevel": 10,
+    "costCaravanIngot": 1500000,
+    "effects": "861&amp;75",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 279,
+    "crossplayID": 279,
+    "allianceBuffSeriesID": 26,
+    "level": 3,
+    "maxLevel": 10,
+    "costCaravanIngot": 2500000,
+    "effects": "861&amp;100",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 280,
+    "crossplayID": 280,
+    "allianceBuffSeriesID": 26,
+    "level": 4,
+    "maxLevel": 10,
+    "costC2": 1999,
+    "effects": "861&amp;150",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 281,
+    "crossplayID": 281,
+    "allianceBuffSeriesID": 26,
+    "level": 5,
+    "maxLevel": 10,
+    "costC2": 2999,
+    "effects": "861&amp;200",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 282,
+    "crossplayID": 282,
+    "allianceBuffSeriesID": 26,
+    "level": 6,
+    "maxLevel": 10,
+    "costC2": 4999,
+    "effects": "861&amp;250",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 283,
+    "crossplayID": 283,
+    "allianceBuffSeriesID": 26,
+    "level": 7,
+    "maxLevel": 10,
+    "costC2": 7999,
+    "effects": "861&amp;300",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 284,
+    "crossplayID": 284,
+    "allianceBuffSeriesID": 26,
+    "level": 8,
+    "maxLevel": 10,
+    "costC2": 11999,
+    "effects": "861&amp;400",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 285,
+    "crossplayID": 285,
+    "allianceBuffSeriesID": 26,
+    "level": 9,
+    "maxLevel": 10,
+    "costC2": 24999,
+    "effects": "861&amp;500",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 286,
+    "crossplayID": 286,
+    "allianceBuffSeriesID": 26,
+    "level": 10,
+    "maxLevel": 10,
+    "costC2": 34999,
+    "effects": "861&amp;600",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 287,
+    "crossplayID": 287,
+    "allianceBuffSeriesID": 27,
+    "level": 0,
+    "maxLevel": 10,
+    "isDefaultLevel": 1,
+    "effects": "862&amp;0",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 288,
+    "crossplayID": 288,
+    "allianceBuffSeriesID": 27,
+    "level": 1,
+    "maxLevel": 10,
+    "costCaravanIngot": 1000000,
+    "effects": "862&amp;25",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 289,
+    "crossplayID": 289,
+    "allianceBuffSeriesID": 27,
+    "level": 2,
+    "maxLevel": 10,
+    "costCaravanIngot": 1500000,
+    "effects": "862&amp;35",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 290,
+    "crossplayID": 290,
+    "allianceBuffSeriesID": 27,
+    "level": 3,
+    "maxLevel": 10,
+    "costCaravanIngot": 2500000,
+    "effects": "862&amp;50",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 291,
+    "crossplayID": 291,
+    "allianceBuffSeriesID": 27,
+    "level": 4,
+    "maxLevel": 10,
+    "costC2": 1999,
+    "effects": "862&amp;75",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 292,
+    "crossplayID": 292,
+    "allianceBuffSeriesID": 27,
+    "level": 5,
+    "maxLevel": 10,
+    "costC2": 2999,
+    "effects": "862&amp;100",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 293,
+    "crossplayID": 293,
+    "allianceBuffSeriesID": 27,
+    "level": 6,
+    "maxLevel": 10,
+    "costC2": 4999,
+    "effects": "862&amp;125",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 294,
+    "crossplayID": 294,
+    "allianceBuffSeriesID": 27,
+    "level": 7,
+    "maxLevel": 10,
+    "costC2": 7999,
+    "effects": "862&amp;150",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 295,
+    "crossplayID": 295,
+    "allianceBuffSeriesID": 27,
+    "level": 8,
+    "maxLevel": 10,
+    "costC2": 11999,
+    "effects": "862&amp;200",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 296,
+    "crossplayID": 296,
+    "allianceBuffSeriesID": 27,
+    "level": 9,
+    "maxLevel": 10,
+    "costC2": 24999,
+    "effects": "862&amp;250",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 297,
+    "crossplayID": 297,
+    "allianceBuffSeriesID": 27,
+    "level": 10,
+    "maxLevel": 10,
+    "costC2": 34999,
+    "effects": "862&amp;300",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 298,
+    "crossplayID": 298,
+    "allianceBuffSeriesID": 28,
+    "level": 0,
+    "maxLevel": 10,
+    "isDefaultLevel": 1,
+    "effects": "863&amp;0",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 299,
+    "crossplayID": 299,
+    "allianceBuffSeriesID": 28,
+    "level": 1,
+    "maxLevel": 10,
+    "costCaravanIngot": 1000000,
+    "effects": "863&amp;10",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 300,
+    "crossplayID": 300,
+    "allianceBuffSeriesID": 28,
+    "level": 2,
+    "maxLevel": 10,
+    "costCaravanIngot": 1500000,
+    "effects": "863&amp;15",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 301,
+    "crossplayID": 301,
+    "allianceBuffSeriesID": 28,
+    "level": 3,
+    "maxLevel": 10,
+    "costCaravanIngot": 2500000,
+    "effects": "863&amp;20",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 302,
+    "crossplayID": 302,
+    "allianceBuffSeriesID": 28,
+    "level": 4,
+    "maxLevel": 10,
+    "costC2": 1999,
+    "effects": "863&amp;40",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 303,
+    "crossplayID": 303,
+    "allianceBuffSeriesID": 28,
+    "level": 5,
+    "maxLevel": 10,
+    "costC2": 2999,
+    "effects": "863&amp;60",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 304,
+    "crossplayID": 304,
+    "allianceBuffSeriesID": 28,
+    "level": 6,
+    "maxLevel": 10,
+    "costC2": 4999,
+    "effects": "863&amp;80",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 305,
+    "crossplayID": 305,
+    "allianceBuffSeriesID": 28,
+    "level": 7,
+    "maxLevel": 10,
+    "costC2": 7999,
+    "effects": "863&amp;100",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 306,
+    "crossplayID": 306,
+    "allianceBuffSeriesID": 28,
+    "level": 8,
+    "maxLevel": 10,
+    "costC2": 11999,
+    "effects": "863&amp;130",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 307,
+    "crossplayID": 307,
+    "allianceBuffSeriesID": 28,
+    "level": 9,
+    "maxLevel": 10,
+    "costC2": 24999,
+    "effects": "863&amp;160",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 308,
+    "crossplayID": 308,
+    "allianceBuffSeriesID": 28,
+    "level": 10,
+    "maxLevel": 10,
+    "costC2": 34999,
+    "effects": "863&amp;200",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 309,
+    "crossplayID": 309,
+    "allianceBuffSeriesID": 29,
+    "level": 0,
+    "maxLevel": 6,
+    "isDefaultLevel": 1,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 310,
+    "crossplayID": 310,
+    "allianceBuffSeriesID": 29,
+    "level": 1,
+    "maxLevel": 6,
+    "costC2": 4999,
+    "effects": "864&amp;50",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 311,
+    "crossplayID": 311,
+    "allianceBuffSeriesID": 29,
+    "level": 2,
+    "maxLevel": 6,
+    "costC2": 7999,
+    "effects": "864&amp;100",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 312,
+    "crossplayID": 312,
+    "allianceBuffSeriesID": 29,
+    "level": 3,
+    "maxLevel": 6,
+    "costC2": 11999,
+    "effects": "864&amp;150",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 313,
+    "crossplayID": 313,
+    "allianceBuffSeriesID": 29,
+    "level": 4,
+    "maxLevel": 6,
+    "costC2": 9999,
+    "effects": "864&amp;50",
+    "duration": 32400,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 314,
+    "crossplayID": 314,
+    "allianceBuffSeriesID": 29,
+    "level": 5,
+    "maxLevel": 6,
+    "costC2": 14999,
+    "effects": "864&amp;100",
+    "duration": 32400,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 315,
+    "crossplayID": 315,
+    "allianceBuffSeriesID": 29,
+    "level": 6,
+    "maxLevel": 6,
+    "costC2": 24999,
+    "effects": "864&amp;150",
+    "duration": 32400,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 316,
+    "crossplayID": 316,
+    "allianceBuffSeriesID": 30,
+    "level": 0,
+    "maxLevel": 6,
+    "isDefaultLevel": 1,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 317,
+    "crossplayID": 317,
+    "allianceBuffSeriesID": 30,
+    "level": 1,
+    "maxLevel": 6,
+    "costC2": 4999,
+    "effects": "865&amp;50",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 318,
+    "crossplayID": 318,
+    "allianceBuffSeriesID": 30,
+    "level": 2,
+    "maxLevel": 6,
+    "costC2": 7999,
+    "effects": "865&amp;150",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 319,
+    "crossplayID": 319,
+    "allianceBuffSeriesID": 30,
+    "level": 3,
+    "maxLevel": 6,
+    "costC2": 11999,
+    "effects": "865&amp;250",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 320,
+    "crossplayID": 320,
+    "allianceBuffSeriesID": 30,
+    "level": 4,
+    "maxLevel": 6,
+    "costC2": 9999,
+    "effects": "865&amp;50",
+    "duration": 32400,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 321,
+    "crossplayID": 321,
+    "allianceBuffSeriesID": 30,
+    "level": 5,
+    "maxLevel": 6,
+    "costC2": 14999,
+    "effects": "865&amp;150",
+    "duration": 32400,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 322,
+    "crossplayID": 322,
+    "allianceBuffSeriesID": 30,
+    "level": 6,
+    "maxLevel": 6,
+    "costC2": 24999,
+    "effects": "865&amp;250",
+    "duration": 32400,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 323,
+    "crossplayID": 323,
+    "allianceBuffSeriesID": 31,
+    "level": 0,
+    "maxLevel": 5,
+    "isDefaultLevel": 1,
+    "effects": "803&amp;93+0",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 324,
+    "crossplayID": 324,
+    "allianceBuffSeriesID": 31,
+    "level": 1,
+    "maxLevel": 5,
+    "costCaravanIngot": 1500000,
+    "effects": "803&amp;93+1",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 325,
+    "crossplayID": 325,
+    "allianceBuffSeriesID": 31,
+    "level": 2,
+    "maxLevel": 5,
+    "costC2": 3999,
+    "effects": "803&amp;93+3",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 326,
+    "crossplayID": 326,
+    "allianceBuffSeriesID": 31,
+    "level": 3,
+    "maxLevel": 5,
+    "costC2": 7999,
+    "effects": "803&amp;93+5",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 327,
+    "crossplayID": 327,
+    "allianceBuffSeriesID": 31,
+    "level": 4,
+    "maxLevel": 5,
+    "costC2": 24999,
+    "effects": "803&amp;93+10",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 328,
+    "crossplayID": 328,
+    "allianceBuffSeriesID": 31,
+    "level": 5,
+    "maxLevel": 5,
+    "costC2": 34999,
+    "effects": "803&amp;93+15",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 329,
+    "crossplayID": 329,
+    "allianceBuffSeriesID": 32,
+    "level": 0,
+    "maxLevel": 5,
+    "isDefaultLevel": 1,
+    "effects": "871&amp;94+0",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 330,
+    "crossplayID": 330,
+    "allianceBuffSeriesID": 32,
+    "level": 1,
+    "maxLevel": 5,
+    "costCaravanIngot": 1500000,
+    "effects": "871&amp;94+1",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 331,
+    "crossplayID": 331,
+    "allianceBuffSeriesID": 32,
+    "level": 2,
+    "maxLevel": 5,
+    "costC2": 3999,
+    "effects": "871&amp;94+3",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 332,
+    "crossplayID": 332,
+    "allianceBuffSeriesID": 32,
+    "level": 3,
+    "maxLevel": 5,
+    "costC2": 7999,
+    "effects": "871&amp;94+5",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 333,
+    "crossplayID": 333,
+    "allianceBuffSeriesID": 32,
+    "level": 4,
+    "maxLevel": 5,
+    "costC2": 24999,
+    "effects": "871&amp;94+10",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 334,
+    "crossplayID": 334,
+    "allianceBuffSeriesID": 32,
+    "level": 5,
+    "maxLevel": 5,
+    "costC2": 34999,
+    "effects": "871&amp;94+15",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 335,
+    "crossplayID": 335,
+    "allianceBuffSeriesID": 33,
+    "level": 0,
+    "maxLevel": 5,
+    "isDefaultLevel": 1,
+    "effects": "800&amp;0",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 336,
+    "crossplayID": 336,
+    "allianceBuffSeriesID": 33,
+    "level": 1,
+    "maxLevel": 5,
+    "costCaravanIngot": 1500000,
+    "effects": "800&amp;1",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 337,
+    "crossplayID": 337,
+    "allianceBuffSeriesID": 33,
+    "level": 2,
+    "maxLevel": 5,
+    "costC2": 3999,
+    "effects": "800&amp;3",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 338,
+    "crossplayID": 338,
+    "allianceBuffSeriesID": 33,
+    "level": 3,
+    "maxLevel": 5,
+    "costC2": 7999,
+    "effects": "800&amp;5",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 339,
+    "crossplayID": 339,
+    "allianceBuffSeriesID": 33,
+    "level": 4,
+    "maxLevel": 5,
+    "costC2": 24999,
+    "effects": "800&amp;10",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 340,
+    "crossplayID": 340,
+    "allianceBuffSeriesID": 33,
+    "level": 5,
+    "maxLevel": 5,
+    "costC2": 34999,
+    "effects": "800&amp;15",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 341,
+    "crossplayID": 341,
+    "allianceBuffSeriesID": 34,
+    "level": 0,
+    "maxLevel": 5,
+    "isDefaultLevel": 1,
+    "effects": "872&amp;0",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 342,
+    "crossplayID": 342,
+    "allianceBuffSeriesID": 34,
+    "level": 1,
+    "maxLevel": 5,
+    "costCaravanIngot": 1500000,
+    "effects": "872&amp;100000",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 343,
+    "crossplayID": 343,
+    "allianceBuffSeriesID": 34,
+    "level": 2,
+    "maxLevel": 5,
+    "costC2": 3999,
+    "effects": "872&amp;200000",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 344,
+    "crossplayID": 344,
+    "allianceBuffSeriesID": 34,
+    "level": 3,
+    "maxLevel": 5,
+    "costC2": 7999,
+    "effects": "872&amp;300000",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 345,
+    "crossplayID": 345,
+    "allianceBuffSeriesID": 34,
+    "level": 4,
+    "maxLevel": 5,
+    "costC2": 24999,
+    "effects": "872&amp;400000",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 346,
+    "crossplayID": 346,
+    "allianceBuffSeriesID": 34,
+    "level": 5,
+    "maxLevel": 5,
+    "costC2": 34999,
+    "effects": "872&amp;500000",
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 347,
+    "crossplayID": 347,
+    "allianceBuffSeriesID": 35,
+    "level": 0,
+    "maxLevel": 5,
+    "isDefaultLevel": 1,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 348,
+    "crossplayID": 348,
+    "allianceBuffSeriesID": 35,
+    "level": 1,
+    "maxLevel": 5,
+    "costC2": 1999,
+    "effects": "808&amp;95+5",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 349,
+    "crossplayID": 349,
+    "allianceBuffSeriesID": 35,
+    "level": 2,
+    "maxLevel": 5,
+    "costC2": 3999,
+    "effects": "808&amp;95+10",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 350,
+    "crossplayID": 350,
+    "allianceBuffSeriesID": 35,
+    "level": 3,
+    "maxLevel": 5,
+    "costC2": 11999,
+    "effects": "808&amp;95+15",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 351,
+    "crossplayID": 351,
+    "allianceBuffSeriesID": 35,
+    "level": 4,
+    "maxLevel": 5,
+    "costC2": 24999,
+    "effects": "808&amp;95+20",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 352,
+    "crossplayID": 352,
+    "allianceBuffSeriesID": 35,
+    "level": 5,
+    "maxLevel": 5,
+    "costC2": 34999,
+    "effects": "808&amp;95+25",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 353,
+    "crossplayID": 353,
+    "allianceBuffSeriesID": 36,
+    "level": 0,
+    "maxLevel": 5,
+    "isDefaultLevel": 1,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 354,
+    "crossplayID": 354,
+    "allianceBuffSeriesID": 36,
+    "level": 1,
+    "maxLevel": 5,
+    "costC2": 1999,
+    "effects": "809&amp;97+5",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 355,
+    "crossplayID": 355,
+    "allianceBuffSeriesID": 36,
+    "level": 2,
+    "maxLevel": 5,
+    "costC2": 3999,
+    "effects": "809&amp;97+10",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 356,
+    "crossplayID": 356,
+    "allianceBuffSeriesID": 36,
+    "level": 3,
+    "maxLevel": 5,
+    "costC2": 11999,
+    "effects": "809&amp;97+15",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 357,
+    "crossplayID": 357,
+    "allianceBuffSeriesID": 36,
+    "level": 4,
+    "maxLevel": 5,
+    "costC2": 24999,
+    "effects": "809&amp;97+20",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 358,
+    "crossplayID": 358,
+    "allianceBuffSeriesID": 36,
+    "level": 5,
+    "maxLevel": 5,
+    "costC2": 34999,
+    "effects": "809&amp;97+25",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 359,
+    "crossplayID": 359,
+    "allianceBuffSeriesID": 37,
+    "level": 0,
+    "maxLevel": 5,
+    "isDefaultLevel": 1,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 360,
+    "crossplayID": 360,
+    "allianceBuffSeriesID": 37,
+    "level": 1,
+    "maxLevel": 5,
+    "costC2": 1999,
+    "effects": "810&amp;98+5",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 361,
+    "crossplayID": 361,
+    "allianceBuffSeriesID": 37,
+    "level": 2,
+    "maxLevel": 5,
+    "costC2": 3999,
+    "effects": "810&amp;98+10",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 362,
+    "crossplayID": 362,
+    "allianceBuffSeriesID": 37,
+    "level": 3,
+    "maxLevel": 5,
+    "costC2": 11999,
+    "effects": "810&amp;98+15",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 363,
+    "crossplayID": 363,
+    "allianceBuffSeriesID": 37,
+    "level": 4,
+    "maxLevel": 5,
+    "costC2": 24999,
+    "effects": "810&amp;98+20",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
+  },
+  {
+    "allianceBuffID": 364,
+    "crossplayID": 364,
+    "allianceBuffSeriesID": 37,
+    "level": 5,
+    "maxLevel": 5,
+    "costC2": 34999,
+    "effects": "810&amp;98+25",
+    "duration": 10800,
+    "isTemporary": 1,
+    "allianceBattleGroundScoringIDs": 3
   }
 ]
