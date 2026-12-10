@@ -11371,5 +11371,965 @@
     "maxRank": 1000,
     "rewardIDs": 24196,
     "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1166,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 1",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 1,
+    "rewardIDs": 24835,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1167,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 2",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 2,
+    "rewardIDs": 24836,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1168,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 3",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 3,
+    "rewardIDs": 24837,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1169,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 4-7",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 7,
+    "rewardIDs": 24838,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1170,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 8-15",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 15,
+    "rewardIDs": 24839,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1171,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 16-30",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 30,
+    "rewardIDs": 24840,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1172,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 31-75",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 75,
+    "rewardIDs": 24841,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1173,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 76-150",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 150,
+    "rewardIDs": 24842,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1174,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 151-225",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 225,
+    "rewardIDs": 24843,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1175,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 226-450",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 450,
+    "rewardIDs": 24844,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1176,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 451-900",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 900,
+    "rewardIDs": 24845,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1177,
+    "comment1": "LTPE January 2026 Lvl 1020",
+    "comment2": "Rank 901-1500",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 1500,
+    "rewardIDs": 24846,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1178,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 1",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 1,
+    "rewardIDs": 24847,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1179,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 2",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 2,
+    "rewardIDs": 24848,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1180,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 3",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 3,
+    "rewardIDs": 24849,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1181,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 4-5",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 5,
+    "rewardIDs": 24850,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1182,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 6-10",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 10,
+    "rewardIDs": 24851,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1183,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 11-20",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 20,
+    "rewardIDs": 24852,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1184,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 21-40",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 40,
+    "rewardIDs": 24853,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1185,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 41-70",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 70,
+    "rewardIDs": 24854,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1186,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 71-120",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 120,
+    "rewardIDs": 24855,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1187,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 121-200",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 200,
+    "rewardIDs": 24856,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1188,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 201-300",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 300,
+    "rewardIDs": 24857,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1189,
+    "comment1": "LTPE January 2026 Lvl 720-1019",
+    "comment2": "Rank 301-500",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 500,
+    "rewardIDs": 24858,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1190,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 1",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 1,
+    "rewardIDs": 24859,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1191,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 2",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 2,
+    "rewardIDs": 24860,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1192,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 3",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 3,
+    "rewardIDs": 24861,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1193,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 4-5",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 5,
+    "rewardIDs": 24862,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1194,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 6-10",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 10,
+    "rewardIDs": 24863,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1195,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 11-20",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 20,
+    "rewardIDs": 24864,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1196,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 51",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 50,
+    "rewardIDs": 24865,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1197,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 51-100",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 100,
+    "rewardIDs": 24866,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1198,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 101-150",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 150,
+    "rewardIDs": 24867,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1199,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 151-300",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 300,
+    "rewardIDs": 24868,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1200,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 301-600",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 600,
+    "rewardIDs": 24869,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1201,
+    "comment1": "LTPE January 2026 Lvl 270-719",
+    "comment2": "Rank 601-1000",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 1000,
+    "rewardIDs": 24870,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1202,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 1",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 1,
+    "rewardIDs": 24871,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1203,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 2",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 2,
+    "rewardIDs": 24872,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1204,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 3",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 3,
+    "rewardIDs": 24873,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1205,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 4-5",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 5,
+    "rewardIDs": 24874,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1206,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 6-10",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 10,
+    "rewardIDs": 24875,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1207,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 11-20",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 20,
+    "rewardIDs": 24876,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1208,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 51",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 50,
+    "rewardIDs": 24877,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1209,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 51-100",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 100,
+    "rewardIDs": 24878,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1210,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 101-150",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 150,
+    "rewardIDs": 24879,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1211,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 151-300",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 300,
+    "rewardIDs": 24880,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1212,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 301-600",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 600,
+    "rewardIDs": 24881,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1213,
+    "comment1": "LTPE January 2026 Lvl 70-269",
+    "comment2": "Rank 601-1000",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 23,
+    "maxRank": 1000,
+    "rewardIDs": 24882,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1214,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 1",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 1,
+    "rewardIDs": 25203,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1215,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 2",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 2,
+    "rewardIDs": 25204,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1216,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 3",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 3,
+    "rewardIDs": 25205,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1217,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 4-7",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 7,
+    "rewardIDs": 25206,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1218,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 8-15",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 15,
+    "rewardIDs": 25207,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1219,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 16-30",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 30,
+    "rewardIDs": 25208,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1220,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 31-75",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 75,
+    "rewardIDs": 25209,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1221,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 76-150",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 150,
+    "rewardIDs": 25210,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1222,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 151-225",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 225,
+    "rewardIDs": 25211,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1223,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 226-450",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 450,
+    "rewardIDs": 25212,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1224,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 451-900",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 900,
+    "rewardIDs": 25213,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1225,
+    "comment1": "LTPE February 2026 Lvl 1020",
+    "comment2": "Rank 901-1500",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 1500,
+    "rewardIDs": 25214,
+    "leagueID": 4
+  },
+  {
+    "leaderboardRewardID": 1226,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 1",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 1,
+    "rewardIDs": 25215,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1227,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 2",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 2,
+    "rewardIDs": 25216,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1228,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 3",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 3,
+    "rewardIDs": 25217,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1229,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 4-5",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 5,
+    "rewardIDs": 25218,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1230,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 6-10",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 10,
+    "rewardIDs": 25219,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1231,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 11-20",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 20,
+    "rewardIDs": 25220,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1232,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 21-40",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 40,
+    "rewardIDs": 25221,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1233,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 41-70",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 70,
+    "rewardIDs": 25222,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1234,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 71-120",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 120,
+    "rewardIDs": 25223,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1235,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 121-200",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 200,
+    "rewardIDs": 25224,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1236,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 201-300",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 300,
+    "rewardIDs": 25225,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1237,
+    "comment1": "LTPE February 2026 Lvl 720-1019",
+    "comment2": "Rank 301-500",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 500,
+    "rewardIDs": 25226,
+    "leagueID": 3
+  },
+  {
+    "leaderboardRewardID": 1238,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 1",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 1,
+    "rewardIDs": 25227,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1239,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 2",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 2,
+    "rewardIDs": 25228,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1240,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 3",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 3,
+    "rewardIDs": 25229,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1241,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 4-5",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 5,
+    "rewardIDs": 25230,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1242,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 6-10",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 10,
+    "rewardIDs": 25231,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1243,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 11-20",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 20,
+    "rewardIDs": 25232,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1244,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 51",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 50,
+    "rewardIDs": 25233,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1245,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 51-100",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 100,
+    "rewardIDs": 25234,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1246,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 101-150",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 150,
+    "rewardIDs": 25235,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1247,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 151-300",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 300,
+    "rewardIDs": 25236,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1248,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 301-600",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 600,
+    "rewardIDs": 25237,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1249,
+    "comment1": "LTPE February 2026 Lvl 270-719",
+    "comment2": "Rank 601-1000",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 1000,
+    "rewardIDs": 25238,
+    "leagueID": 2
+  },
+  {
+    "leaderboardRewardID": 1250,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 1",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 1,
+    "rewardIDs": 25239,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1251,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 2",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 2,
+    "rewardIDs": 25240,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1252,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 3",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 3,
+    "rewardIDs": 25241,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1253,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 4-5",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 5,
+    "rewardIDs": 25242,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1254,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 6-10",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 10,
+    "rewardIDs": 25243,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1255,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 11-20",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 20,
+    "rewardIDs": 25244,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1256,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 51",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 50,
+    "rewardIDs": 25245,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1257,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 51-100",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 100,
+    "rewardIDs": 25246,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1258,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 101-150",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 150,
+    "rewardIDs": 25247,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1259,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 151-300",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 300,
+    "rewardIDs": 25248,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1260,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 301-600",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 600,
+    "rewardIDs": 25249,
+    "leagueID": 1
+  },
+  {
+    "leaderboardRewardID": 1261,
+    "comment1": "LTPE February 2026 Lvl 70-269",
+    "comment2": "Rank 601-1000",
+    "eventTypeID": 83,
+    "leaderboardRewardSetID": 24,
+    "maxRank": 1000,
+    "rewardIDs": 25250,
+    "leagueID": 1
   }
 ]

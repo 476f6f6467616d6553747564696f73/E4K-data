@@ -9347,6 +9347,21 @@
     ],
     "fx": []
   },
+  "Deco_Building_ExaltedGreenFestiveYeti": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedGreenFestiveYeti/Deco_Building_ExaltedGreenFestiveYeti.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 284,
+        "h": 230,
+        "rx": 818,
+        "ry": 912
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_ExaltedGreenFireworksSpire": {
     "pid": 0,
     "url": "x384/Buildings/Deco/Deco_Building_ExaltedGreenFireworksSpire/Deco_Building_ExaltedGreenFireworksSpire.png",
@@ -9463,6 +9478,21 @@
         "h": 250,
         "rx": 821,
         "ry": 940
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedGreenGuardianYeti": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedGreenGuardianYeti/Deco_Building_ExaltedGreenGuardianYeti.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 294,
+        "h": 233,
+        "rx": 814,
+        "ry": 907
       }
     ],
     "fx": []
@@ -9992,6 +10022,51 @@
     ],
     "fx": []
   },
+  "Deco_Building_ExaltedGreenStoneBull": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedGreenStoneBull/Deco_Building_ExaltedGreenStoneBull.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 291,
+        "h": 227,
+        "rx": 815,
+        "ry": 914
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedGreenStoneOwls": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedGreenStoneOwls/Deco_Building_ExaltedGreenStoneOwls.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 282,
+        "h": 204,
+        "rx": 817,
+        "ry": 936
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedGreenStoneWolf": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedGreenStoneWolf/Deco_Building_ExaltedGreenStoneWolf.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 299,
+        "h": 220,
+        "rx": 809,
+        "ry": 923
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_ExaltedGreenSweetSurpriseCake": {
     "pid": 0,
     "url": "x384/Buildings/Deco/Deco_Building_ExaltedGreenSweetSurpriseCake/Deco_Building_ExaltedGreenSweetSurpriseCake.png",
@@ -10502,6 +10577,21 @@
     ],
     "fx": []
   },
+  "Deco_Building_ExaltedPurpleFestiveYeti": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedPurpleFestiveYeti/Deco_Building_ExaltedPurpleFestiveYeti.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 284,
+        "h": 230,
+        "rx": 818,
+        "ry": 912
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_ExaltedPurpleFireworksSpire": {
     "pid": 0,
     "url": "x384/Buildings/Deco/Deco_Building_ExaltedPurpleFireworksSpire/Deco_Building_ExaltedPurpleFireworksSpire.png",
@@ -10618,6 +10708,21 @@
         "h": 250,
         "rx": 821,
         "ry": 940
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedPurpleGuardianYeti": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedPurpleGuardianYeti/Deco_Building_ExaltedPurpleGuardianYeti.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 294,
+        "h": 233,
+        "rx": 814,
+        "ry": 907
       }
     ],
     "fx": []
@@ -11042,6 +11147,36 @@
     ],
     "fx": []
   },
+  "Deco_Building_ExaltedPurpleStoneBull": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedPurpleStoneBull/Deco_Building_ExaltedPurpleStoneBull.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 291,
+        "h": 227,
+        "rx": 815,
+        "ry": 914
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedPurpleStoneWolf": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedPurpleStoneWolf/Deco_Building_ExaltedPurpleStoneWolf.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 299,
+        "h": 220,
+        "rx": 809,
+        "ry": 923
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_ExaltedPurpleSweetSurpriseCake": {
     "pid": 0,
     "url": "x384/Buildings/Deco/Deco_Building_ExaltedPurpleSweetSurpriseCake/Deco_Building_ExaltedPurpleSweetSurpriseCake.png",
@@ -11432,6 +11567,21 @@
     ],
     "fx": []
   },
+  "Deco_Building_ExaltedRedFestiveYeti": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedRedFestiveYeti/Deco_Building_ExaltedRedFestiveYeti.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 284,
+        "h": 230,
+        "rx": 818,
+        "ry": 912
+      }
+    ],
+    "fx": []
+  },
   "Deco_Building_ExaltedRedFireworksSpire": {
     "pid": 0,
     "url": "x384/Buildings/Deco/Deco_Building_ExaltedRedFireworksSpire/Deco_Building_ExaltedRedFireworksSpire.png",
@@ -11548,6 +11698,21 @@
         "h": 250,
         "rx": 821,
         "ry": 940
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedRedGuardianYeti": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedRedGuardianYeti/Deco_Building_ExaltedRedGuardianYeti.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 294,
+        "h": 233,
+        "rx": 814,
+        "ry": 907
       }
     ],
     "fx": []
@@ -11983,6 +12148,36 @@
         "h": 246,
         "rx": 807,
         "ry": 895
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedRedStoneBull": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedRedStoneBull/Deco_Building_ExaltedRedStoneBull.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 291,
+        "h": 227,
+        "rx": 814,
+        "ry": 914
+      }
+    ],
+    "fx": []
+  },
+  "Deco_Building_ExaltedRedStoneWolf": {
+    "pid": 0,
+    "url": "x384/Buildings/Deco/Deco_Building_ExaltedRedStoneWolf/Deco_Building_ExaltedRedStoneWolf.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 299,
+        "h": 220,
+        "rx": 809,
+        "ry": 923
       }
     ],
     "fx": []
@@ -33185,6 +33380,29 @@
       }
     ]
   },
+  "xmasBrewery": {
+    "pid": 0,
+    "url": "x384/BuildingSkins/xmasBrewery/xmasBrewery.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 108,
+        "h": 174,
+        "rx": 964,
+        "ry": 869
+      }
+    ],
+    "fx": [
+      {
+        "x": 12,
+        "y": -57,
+        "scale": 0.25,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
   "xmasDefensiveWorkshop": {
     "pid": 0,
     "url": "x384/BuildingSkins/xmasDefensiveWorkshop/xmasDefensiveWorkshop.png",
@@ -33202,6 +33420,135 @@
       {
         "x": 22,
         "y": -32,
+        "scale": 0.25,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "xmasGuardhouse": {
+    "pid": 0,
+    "url": "x384/BuildingSkins/xmasGuardhouse/xmasGuardhouse.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 119,
+        "h": 143,
+        "rx": 945,
+        "ry": 908
+      }
+    ],
+    "fx": [
+      {
+        "x": -24,
+        "y": -45,
+        "scale": 0.25,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "xmasKeep": {
+    "pid": 0,
+    "url": "x384/BuildingSkins/xmasKeep/xmasKeep.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 204,
+        "h": 208,
+        "rx": 898,
+        "ry": 894
+      }
+    ],
+    "fx": [
+      {
+        "x": -25,
+        "y": -132,
+        "scale": 0.25,
+        "name": "flagHolder",
+        "rotation": 0
+      },
+      {
+        "x": 70,
+        "y": -42,
+        "scale": 0.25,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "xmasMill": {
+    "pid": 0,
+    "url": "x384/BuildingSkins/xmasMill/xmasMill.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 170,
+        "h": 193,
+        "rx": 898,
+        "ry": 874
+      }
+    ],
+    "fx": [
+      {
+        "x": -112,
+        "y": -140,
+        "scale": 0.25,
+        "name": "flagHolder",
+        "rotation": 0
+      },
+      {
+        "x": -18,
+        "y": -50,
+        "scale": 0.25,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "xmasQuarry": {
+    "pid": 0,
+    "url": "x384/BuildingSkins/xmasQuarry/xmasQuarry.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 91,
+        "h": 141,
+        "rx": 960,
+        "ry": 903
+      }
+    ],
+    "fx": [
+      {
+        "x": 6,
+        "y": -52,
+        "scale": 0.25,
+        "name": "damageHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "xmasStonemason": {
+    "pid": 0,
+    "url": "x384/BuildingSkins/xmasStonemason/xmasStonemason.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 147,
+        "h": 163,
+        "rx": 922,
+        "ry": 908
+      }
+    ],
+    "fx": [
+      {
+        "x": 6,
+        "y": -42,
         "scale": 0.25,
         "name": "damageHolder",
         "rotation": 0
@@ -57441,6 +57788,471 @@
     ],
     "fx": []
   },
+  "General_Bram_Arm_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Arm_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 116,
+        "rx": 955,
+        "ry": 942
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Arm_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Arm_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 96,
+        "rx": 951,
+        "ry": 952
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Armour_Skirt_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Armour_Skirt_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 113,
+        "h": 177,
+        "rx": 943,
+        "ry": 911
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Armour_Skirt_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Armour_Skirt_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 167,
+        "rx": 952,
+        "ry": 916
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Belt_Small": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Belt_Small.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 107,
+        "h": 43,
+        "rx": 946,
+        "ry": 978
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Belt": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Belt.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 159,
+        "h": 60,
+        "rx": 920,
+        "ry": 970
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Body": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Body.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 75,
+        "rx": 925,
+        "ry": 962
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Boot_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Boot_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 85,
+        "h": 143,
+        "rx": 957,
+        "ry": 928
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Boot_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Boot_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 81,
+        "h": 133,
+        "rx": 959,
+        "ry": 933
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Bottle": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Bottle.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 57,
+        "h": 105,
+        "rx": 971,
+        "ry": 947
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Chest": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Chest.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 170,
+        "h": 93,
+        "rx": 915,
+        "ry": 953
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Cloth": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Cloth.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 197,
+        "rx": 958,
+        "ry": 901
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Eyes_Closed": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Eyes_Closed.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 38,
+        "h": 17,
+        "rx": 981,
+        "ry": 991
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Forearm_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Forearm_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 169,
+        "rx": 958,
+        "ry": 915
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Forearm_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Forearm_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 121,
+        "rx": 957,
+        "ry": 939
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Hammer": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Hammer.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 567,
+        "rx": 925,
+        "ry": 716
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Hand_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Hand_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 53,
+        "h": 61,
+        "rx": 973,
+        "ry": 969
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Head": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Head.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 182,
+        "h": 183,
+        "rx": 909,
+        "ry": 870
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Jade_Stones": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Jade_Stones.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 67,
+        "h": 105,
+        "rx": 966,
+        "ry": 947
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Leg_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Leg_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 114,
+        "rx": 951,
+        "ry": 943
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Leg_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Leg_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 119,
+        "rx": 951,
+        "ry": 940
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Scarf_Hanging_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Scarf_Hanging_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 41,
+        "h": 123,
+        "rx": 979,
+        "ry": 938
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Scarf_Hanging_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Scarf_Hanging_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 47,
+        "h": 99,
+        "rx": 976,
+        "ry": 950
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Scarf_Left_Shoulder": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Scarf_Left_Shoulder.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 135,
+        "h": 94,
+        "rx": 932,
+        "ry": 953
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Shadow": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Shadow.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 383,
+        "h": 43,
+        "rx": 808,
+        "ry": 978
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Shoulder_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Shoulder_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 85,
+        "rx": 949,
+        "ry": 957
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Shoulder_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Shoulder_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 79,
+        "h": 82,
+        "rx": 960,
+        "ry": 959
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Skirt_Back_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Skirt_Back_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 35,
+        "h": 32,
+        "rx": 982,
+        "ry": 984
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Skirt_Back_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Skirt_Back_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 143,
+        "h": 120,
+        "rx": 928,
+        "ry": 940
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Skirt_Front_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Skirt_Front_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 111,
+        "h": 181,
+        "rx": 944,
+        "ry": 909
+      }
+    ],
+    "fx": []
+  },
+  "General_Bram_Skirt_Front_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_Bram/General_Bram_Skirt_Front_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 109,
+        "h": 186,
+        "rx": 945,
+        "ry": 907
+      }
+    ],
+    "fx": []
+  },
   "General_Diana_Arm_Left": {
     "pid": 1,
     "url": "x384/Characters/Generals/General_Diana/General_Diana_Arm_Left.png",
@@ -58937,6 +59749,276 @@
         "h": 243,
         "rx": 953,
         "ry": 878
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Arm_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Arm_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 67,
+        "h": 109,
+        "rx": 966,
+        "ry": 945
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Arm_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Arm_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 79,
+        "h": 96,
+        "rx": 960,
+        "ry": 952
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Belt": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Belt.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 126,
+        "rx": 918,
+        "ry": 937
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Cape_Behind": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Cape_Behind.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 355,
+        "h": 401,
+        "rx": 822,
+        "ry": 799
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Chest": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Chest.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 163,
+        "h": 116,
+        "rx": 918,
+        "ry": 942
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Flaps": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Flaps.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 233,
+        "h": 225,
+        "rx": 885,
+        "ry": 880
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Forearm_Left": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Forearm_Left.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 118,
+        "h": 80,
+        "rx": 941,
+        "ry": 960
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Forearm_Right": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Forearm_Right.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 167,
+        "rx": 950,
+        "ry": 916
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Head": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Head.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 236,
+        "rx": 948,
+        "ry": 882
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Legs": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Legs.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 269,
+        "rx": 837,
+        "ry": 865
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Pebble_1": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Pebble_1.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 13,
+        "rx": 995,
+        "ry": 993
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Pebble_2": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Pebble_2.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 9,
+        "rx": 996,
+        "ry": 995
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Pebble_shadow": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Pebble_shadow.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 7,
+        "rx": 992,
+        "ry": 996
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Shadow": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Shadow.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 283,
+        "h": 30,
+        "rx": 858,
+        "ry": 985
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Shoulders_Behind": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Shoulders_Behind.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 283,
+        "h": 21,
+        "rx": 858,
+        "ry": 989
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Shoulders": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Shoulders.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 291,
+        "h": 110,
+        "rx": 854,
+        "ry": 944
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Skirt": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Skirt.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 111,
+        "h": 207,
+        "rx": 944,
+        "ry": 896
+      }
+    ],
+    "fx": []
+  },
+  "General_JadeSentinel_Weapon": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/General_JadeSentinel/General_JadeSentinel_Weapon.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 87,
+        "h": 651,
+        "rx": 956,
+        "ry": 674
       }
     ],
     "fx": []
@@ -64686,6 +65768,21 @@
     ],
     "fx": []
   },
+  "Background_Generals_Overview_Bram": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/GeneralsOverviewBackgrounds/Background_Generals_Overview_Bram.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1211,
+        "h": 1217,
+        "rx": 999,
+        "ry": 999
+      }
+    ],
+    "fx": []
+  },
   "Background_Generals_Overview_Diana": {
     "pid": 1,
     "url": "x384/Characters/Generals/GeneralsOverviewBackgrounds/Background_Generals_Overview_Diana.png",
@@ -64749,6 +65846,21 @@
   "Background_Generals_Overview_Horatio": {
     "pid": 1,
     "url": "x384/Characters/Generals/GeneralsOverviewBackgrounds/Background_Generals_Overview_Horatio.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1211,
+        "h": 1217,
+        "rx": 999,
+        "ry": 999
+      }
+    ],
+    "fx": []
+  },
+  "Background_Generals_Overview_JadeSentinel": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/GeneralsOverviewBackgrounds/Background_Generals_Overview_JadeSentinel.png",
     "frames": [
       {
         "x": 0,
@@ -64941,6 +66053,21 @@
     ],
     "fx": []
   },
+  "Background_Generals_Overview_Preview_Bram": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/GeneralsOverviewBackgrounds/Background_Generals_Overview_Preview_Bram.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1211,
+        "h": 1217,
+        "rx": 999,
+        "ry": 999
+      }
+    ],
+    "fx": []
+  },
   "Background_Generals_Overview_Preview_Diana": {
     "pid": 1,
     "url": "x384/Characters/Generals/GeneralsOverviewBackgrounds/Background_Generals_Overview_Preview_Diana.png",
@@ -65004,6 +66131,21 @@
   "Background_Generals_Overview_Preview_Horatio": {
     "pid": 1,
     "url": "x384/Characters/Generals/GeneralsOverviewBackgrounds/Background_Generals_Overview_Preview_Horatio.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1211,
+        "h": 1217,
+        "rx": 999,
+        "ry": 999
+      }
+    ],
+    "fx": []
+  },
+  "Background_Generals_Overview_Preview_JadeSentinel": {
+    "pid": 2,
+    "url": "x384/Characters/Generals/GeneralsOverviewBackgrounds/Background_Generals_Overview_Preview_JadeSentinel.png",
     "frames": [
       {
         "x": 0,
@@ -83678,7 +84820,37 @@
     ],
     "fx": []
   },
+  "items_unique_1648": {
+    "pid": 0,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1388_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
   "items_unique_1389": {
+    "pid": 0,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1389_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1649": {
     "pid": 0,
     "url": "x384/Equipment/EquipmentShared/items_unique_1389_Shared.png",
     "frames": [
@@ -84881,6 +86053,276 @@
   "items_unique_1612": {
     "pid": 1,
     "url": "x384/Equipment/EquipmentShared/items_unique_1612_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1631": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1631_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1632": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1632_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1633": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1633_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1634": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1634_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1635": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1635_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1636": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1636_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1638": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1638_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1639": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1639_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1640": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1640_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1641": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1641_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1643": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1643_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1644": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1644_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1645": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1645_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1646": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1646_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1653": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1650_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1652": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1650_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1651": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1650_Shared.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 65,
+        "rx": 967,
+        "ry": 967
+      }
+    ],
+    "fx": []
+  },
+  "items_unique_1650": {
+    "pid": 1,
+    "url": "x384/Equipment/EquipmentShared/items_unique_1650_Shared.png",
     "frames": [
       {
         "x": 0,
@@ -89389,6 +90831,186 @@
         "h": 47,
         "rx": 977,
         "ry": 978
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_575": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_575.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 48,
+        "rx": 978,
+        "ry": 976
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_576": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_576.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 49,
+        "h": 50,
+        "rx": 976,
+        "ry": 975
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_577": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_577.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 50,
+        "rx": 975,
+        "ry": 974
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_578": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_578.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 49,
+        "h": 47,
+        "rx": 976,
+        "ry": 977
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_579": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_579.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 48,
+        "rx": 975,
+        "ry": 976
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_580": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_580.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 49,
+        "h": 50,
+        "rx": 974,
+        "ry": 975
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_581": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_581.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 51,
+        "h": 51,
+        "rx": 972,
+        "ry": 974
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_582": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_582.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 49,
+        "h": 47,
+        "rx": 974,
+        "ry": 977
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_583": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_583.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 48,
+        "rx": 977,
+        "ry": 976
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_584": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_584.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 50,
+        "rx": 975,
+        "ry": 975
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_585": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_585.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 51,
+        "rx": 974,
+        "ry": 974
+      }
+    ],
+    "fx": []
+  },
+  "Item_Gem_Unique_586": {
+    "pid": 1,
+    "url": "x384/Equipment/UniqueGems/Item_Gem_Unique_586.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 49,
+        "h": 47,
+        "rx": 975,
+        "ry": 977
       }
     ],
     "fx": []
@@ -94167,6 +95789,51 @@
         "h": 55,
         "rx": 973,
         "ry": 973
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1637": {
+    "pid": 1,
+    "url": "x384/Heroes/Heroes/Hero_1637.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 54,
+        "h": 54,
+        "rx": 973,
+        "ry": 973
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1642": {
+    "pid": 1,
+    "url": "x384/Heroes/Heroes/Hero_1642.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 53,
+        "h": 55,
+        "rx": 974,
+        "ry": 972
+      }
+    ],
+    "fx": []
+  },
+  "Hero_1647": {
+    "pid": 1,
+    "url": "x384/Heroes/Heroes/Hero_1647.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 55,
+        "h": 55,
+        "rx": 972,
+        "ry": 972
       }
     ],
     "fx": []
@@ -113941,6 +115608,21 @@
     ],
     "fx": []
   },
+  "icon_general_attack_avatar_Bram": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_attack_avatar_Bram.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 157,
+        "h": 197,
+        "rx": 921,
+        "ry": 901
+      }
+    ],
+    "fx": []
+  },
   "icon_general_attack_avatar_Diana": {
     "pid": 1,
     "url": "x384/Icons/GeneralIcons/icon_general_attack_avatar_Diana.png",
@@ -114023,9 +115705,9 @@
       {
         "x": 0,
         "y": 0,
-        "w": 157,
+        "w": 158,
         "h": 201,
-        "rx": 921,
+        "rx": 920,
         "ry": 899
       }
     ],
@@ -114421,6 +116103,51 @@
     ],
     "fx": []
   },
+  "icon_general_Bram_xl": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_Bram_xl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 109,
+        "rx": 947,
+        "ry": 945
+      }
+    ],
+    "fx": []
+  },
+  "icon_general_Bram_xxl": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_Bram_xxl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 131,
+        "rx": 937,
+        "ry": 934
+      }
+    ],
+    "fx": []
+  },
+  "icon_general_Bram": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_Bram.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 73,
+        "rx": 965,
+        "ry": 963
+      }
+    ],
+    "fx": []
+  },
   "icon_general_Diana_xl": {
     "pid": 1,
     "url": "x384/Icons/GeneralIcons/icon_general_Diana_xl.png",
@@ -114796,6 +116523,36 @@
     ],
     "fx": []
   },
+  "icon_general_JadeSentinel_xl": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_JadeSentinel_xl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 109,
+        "rx": 948,
+        "ry": 944
+      }
+    ],
+    "fx": []
+  },
+  "icon_general_JadeSentinel_xxl": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_JadeSentinel_xxl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 139,
+        "rx": 937,
+        "ry": 931
+      }
+    ],
+    "fx": []
+  },
   "icon_general_JadeSentinel": {
     "pid": 2,
     "url": "x384/Icons/GeneralIcons/icon_general_JadeSentinel.png",
@@ -114803,10 +116560,10 @@
       {
         "x": 0,
         "y": 0,
-        "w": 69,
-        "h": 67,
-        "rx": 963,
-        "ry": 969
+        "w": 66,
+        "h": 73,
+        "rx": 964,
+        "ry": 963
       }
     ],
     "fx": []
@@ -115336,6 +117093,51 @@
     ],
     "fx": []
   },
+  "icon_general_preview_Bram_xl": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_preview_Bram_xl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 103,
+        "rx": 949,
+        "ry": 948
+      }
+    ],
+    "fx": []
+  },
+  "icon_general_preview_Bram_xxl": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_preview_Bram_xxl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 131,
+        "rx": 936,
+        "ry": 934
+      }
+    ],
+    "fx": []
+  },
+  "icon_general_preview_Bram": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_preview_Bram.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 67,
+        "h": 68,
+        "rx": 966,
+        "ry": 966
+      }
+    ],
+    "fx": []
+  },
   "icon_general_preview_Diana_xl": {
     "pid": 1,
     "url": "x384/Icons/GeneralIcons/icon_general_preview_Diana_xl.png",
@@ -115561,6 +117363,36 @@
     ],
     "fx": []
   },
+  "icon_general_preview_JadeSentinel_xl": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_preview_JadeSentinel_xl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 109,
+        "rx": 948,
+        "ry": 944
+      }
+    ],
+    "fx": []
+  },
+  "icon_general_preview_JadeSentinel_xxl": {
+    "pid": 2,
+    "url": "x384/Icons/GeneralIcons/icon_general_preview_JadeSentinel_xxl.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 139,
+        "rx": 937,
+        "ry": 931
+      }
+    ],
+    "fx": []
+  },
   "icon_general_preview_JadeSentinel": {
     "pid": 2,
     "url": "x384/Icons/GeneralIcons/icon_general_preview_JadeSentinel.png",
@@ -115568,10 +117400,10 @@
       {
         "x": 0,
         "y": 0,
-        "w": 69,
-        "h": 67,
-        "rx": 963,
-        "ry": 969
+        "w": 67,
+        "h": 72,
+        "rx": 964,
+        "ry": 964
       }
     ],
     "fx": []
@@ -116994,9 +118826,9 @@
         "x": 0,
         "y": 0,
         "w": 59,
-        "h": 57,
+        "h": 59,
         "rx": 970,
-        "ry": 972
+        "ry": 970
       }
     ],
     "fx": []
@@ -179847,6 +181679,29 @@
       }
     ]
   },
+  "Castle_Mapobject_Special_SunforgeBeacon": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Castles/Castle/Castle_Mapobject_Special_SunforgeBeacon.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 47,
+        "h": 47,
+        "rx": 997,
+        "ry": 994
+      }
+    ],
+    "fx": [
+      {
+        "x": 14,
+        "y": -3,
+        "scale": 0.52,
+        "name": "flagHolder",
+        "rotation": 0
+      }
+    ]
+  },
   "Castle_Mapobject_Special_TreasureChest": {
     "pid": 0,
     "url": "x384/WorldmapObjects/Castles/Castle/Castle_Mapobject_Special_TreasureChest.png",
@@ -180031,6 +181886,29 @@
       {
         "x": 16,
         "y": -6,
+        "scale": 0.52,
+        "name": "flagHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "Castle_Mapobject_Special_WintertidePyramid": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Castles/Castle/Castle_Mapobject_Special_WintertidePyramid.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 47,
+        "h": 48,
+        "rx": 997,
+        "ry": 993
+      }
+    ],
+    "fx": [
+      {
+        "x": 16,
+        "y": -4,
         "scale": 0.52,
         "name": "flagHolder",
         "rotation": 0
@@ -184408,6 +186286,29 @@
       }
     ]
   },
+  "Castle_Mapobject_Capital_Classic_Special_SunforgeBeacon": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Landmarks/Capital_Mapobject_Basic/Castle_Mapobject_Capital_Classic_Special_SunforgeBeacon.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 96,
+        "rx": 981,
+        "ry": 964
+      }
+    ],
+    "fx": [
+      {
+        "x": 0,
+        "y": -11,
+        "scale": 0.52,
+        "name": "flagHolder",
+        "rotation": 0
+      }
+    ]
+  },
   "Castle_Mapobject_Capital_Classic_Special_TreasureChest": {
     "pid": 0,
     "url": "x384/WorldmapObjects/Landmarks/Capital_Mapobject_Basic/Castle_Mapobject_Capital_Classic_Special_TreasureChest.png",
@@ -184540,6 +186441,29 @@
       {
         "x": -3,
         "y": -18,
+        "scale": 0.52,
+        "name": "flagHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "Castle_Mapobject_Capital_Classic_Special_WintertidePyramid": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Landmarks/Capital_Mapobject_Basic/Castle_Mapobject_Capital_Classic_Special_WintertidePyramid.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 101,
+        "rx": 981,
+        "ry": 959
+      }
+    ],
+    "fx": [
+      {
+        "x": -1,
+        "y": -20,
         "scale": 0.52,
         "name": "flagHolder",
         "rotation": 0
@@ -186881,6 +188805,29 @@
       }
     ]
   },
+  "Metropol_Mapobject_Basic_Special_SunforgeBeacon": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Landmarks/Metropol_Mapobject_Basic/Metropol_Mapobject_Basic_Special_SunforgeBeacon.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 55,
+        "h": 62,
+        "rx": 994,
+        "ry": 988
+      }
+    ],
+    "fx": [
+      {
+        "x": 7,
+        "y": 6,
+        "scale": 0.52,
+        "name": "flagHolder",
+        "rotation": 0
+      }
+    ]
+  },
   "Metropol_Mapobject_Basic_Special_TreasureChest": {
     "pid": 0,
     "url": "x384/WorldmapObjects/Landmarks/Metropol_Mapobject_Basic/Metropol_Mapobject_Basic_Special_TreasureChest.png",
@@ -187013,6 +188960,29 @@
       {
         "x": 8,
         "y": -15,
+        "scale": 0.52,
+        "name": "flagHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "Metropol_Mapobject_Basic_Special_WintertidePyramid": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Landmarks/Metropol_Mapobject_Basic/Metropol_Mapobject_Basic_Special_WintertidePyramid.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 54,
+        "h": 62,
+        "rx": 994,
+        "ry": 988
+      }
+    ],
+    "fx": [
+      {
+        "x": 8,
+        "y": 1,
         "scale": 0.52,
         "name": "flagHolder",
         "rotation": 0
@@ -189039,6 +191009,29 @@
       }
     ]
   },
+  "Outpost_Mapobject_Level_Special_SunforgeBeacon": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Outposts/Outpost_Mapobject_Level_Special_SunforgeBeacon/Outpost_Mapobject_Level_Special_SunforgeBeacon.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 40,
+        "rx": 1008,
+        "ry": 991
+      }
+    ],
+    "fx": [
+      {
+        "x": 23,
+        "y": -5,
+        "scale": 0.52,
+        "name": "flagHolder",
+        "rotation": 0
+      }
+    ]
+  },
   "Outpost_Mapobject_Level_Special_TreasureChest": {
     "pid": 0,
     "url": "x384/WorldmapObjects/Outposts/Outpost_Mapobject_Level_Special_TreasureChest/Outpost_Mapobject_Level_Special_TreasureChest.png",
@@ -189125,6 +191118,29 @@
       {
         "x": 24,
         "y": -9,
+        "scale": 0.52,
+        "name": "flagHolder",
+        "rotation": 0
+      }
+    ]
+  },
+  "Outpost_Mapobject_Level_Special_WintertidePyramid": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Outposts/Outpost_Mapobject_Level_Special_WintertidePyramid/Outpost_Mapobject_Level_Special_WintertidePyramid.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 40,
+        "rx": 1009,
+        "ry": 992
+      }
+    ],
+    "fx": [
+      {
+        "x": 25,
+        "y": -5,
         "scale": 0.52,
         "name": "flagHolder",
         "rotation": 0
@@ -191563,6 +193579,21 @@
     ],
     "fx": []
   },
+  "Preview_Castle_Mapobject_Special_SunforgeBeacon": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Previews/Mapobjects_Preview/Preview_Castle_Mapobject_Special_SunforgeBeacon.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 96,
+        "rx": 982,
+        "ry": 969
+      }
+    ],
+    "fx": []
+  },
   "Preview_Castle_Mapobject_Special_TreasureChest": {
     "pid": 0,
     "url": "x384/WorldmapObjects/Previews/Mapobjects_Preview/Preview_Castle_Mapobject_Special_TreasureChest.png",
@@ -191709,6 +193740,21 @@
         "h": 119,
         "rx": 972,
         "ry": 946
+      }
+    ],
+    "fx": []
+  },
+  "Preview_Castle_Mapobject_Special_WintertidePyramid": {
+    "pid": 0,
+    "url": "x384/WorldmapObjects/Previews/Mapobjects_Preview/Preview_Castle_Mapobject_Special_WintertidePyramid.png",
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 91,
+        "h": 92,
+        "rx": 976,
+        "ry": 971
       }
     ],
     "fx": []

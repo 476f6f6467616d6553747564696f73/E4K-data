@@ -1800,5 +1800,132 @@
     "donationTypeID": 2,
     "currencyID": 1,
     "ratio": 2600
+  },
+  {
+    "donationItemID": 211,
+    "crossplayID": 211,
+    "donationItemSetID": 15,
+    "donationTypeID": 1,
+    "currencyID": 28,
+    "ratio": 15,
+    "maxPointLimit": 565
+  },
+  {
+    "donationItemID": 212,
+    "crossplayID": 212,
+    "donationItemSetID": 15,
+    "donationTypeID": 1,
+    "currencyID": 15,
+    "ratio": 10,
+    "maxPointLimit": 550
+  },
+  {
+    "donationItemID": 213,
+    "crossplayID": 213,
+    "donationItemSetID": 15,
+    "donationTypeID": 1,
+    "currencyID": 29,
+    "ratio": 85,
+    "maxPointLimit": 575
+  },
+  {
+    "donationItemID": 214,
+    "crossplayID": 214,
+    "donationItemSetID": 15,
+    "donationTypeID": 1,
+    "currencyID": 13,
+    "ratio": 200,
+    "maxPointLimit": 565
+  },
+  {
+    "donationItemID": 215,
+    "crossplayID": 215,
+    "donationItemSetID": 15,
+    "donationTypeID": 1,
+    "currencyID": 7,
+    "ratio": 420,
+    "maxPointLimit": 570
+  },
+  {
+    "donationItemID": 216,
+    "crossplayID": 216,
+    "donationItemSetID": 15,
+    "donationTypeID": 1,
+    "currencyID": 10,
+    "ratio": 750,
+    "maxPointLimit": 570
+  },
+  {
+    "donationItemID": 217,
+    "crossplayID": 217,
+    "donationItemSetID": 15,
+    "donationTypeID": 1,
+    "currencyID": 1,
+    "ratio": 700,
+    "maxPointLimit": 570
+  },
+  {
+    "donationItemID": 218,
+    "crossplayID": 218,
+    "donationItemSetID": 15,
+    "donationTypeID": 2,
+    "currencyID": 8000,
+    "ratio": 1
+  },
+  {
+    "donationItemID": 219,
+    "crossplayID": 219,
+    "donationItemSetID": 15,
+    "donationTypeID": 2,
+    "currencyID": 28,
+    "ratio": 6
+  },
+  {
+    "donationItemID": 220,
+    "crossplayID": 220,
+    "donationItemSetID": 15,
+    "donationTypeID": 2,
+    "currencyID": 15,
+    "ratio": 7
+  },
+  {
+    "donationItemID": 221,
+    "crossplayID": 221,
+    "donationItemSetID": 15,
+    "donationTypeID": 2,
+    "currencyID": 29,
+    "ratio": 15
+  },
+  {
+    "donationItemID": 222,
+    "crossplayID": 222,
+    "donationItemSetID": 15,
+    "donationTypeID": 2,
+    "currencyID": 13,
+    "ratio": 110
+  },
+  {
+    "donationItemID": 223,
+    "crossplayID": 223,
+    "donationItemSetID": 15,
+    "donationTypeID": 2,
+    "currencyID": 7,
+    "ratio": 2200
+  },
+  {
+    "donationItemID": 224,
+    "crossplayID": 224,
+    "donationItemSetID": 15,
+    "donationTypeID": 2,
+    "currencyID": 10,
+    "ratio": 2300
+  },
+  {
+    "donationItemID": 225,
+    "crossplayID": 225,
+    "donationItemSetID": 15,
+    "donationTypeID": 2,
+    "currencyID": 1,
+    "ratio": 2400
   }
 ]

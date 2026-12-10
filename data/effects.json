@@ -4710,7 +4710,7 @@
     "name": "newDefenseSupportUnitsPVP",
     "effectTypeID": 47,
     "capID": 99,
-    "areaTypeID": "1,3,4,10,12,15,21,22,23,24,26,28,32,34,36",
+    "areaTypeID": "1,3,4,10,12,21,22,23,24,26,28,32,34,36",
     "isPvPFight": 1
   },
   {
@@ -4806,6 +4806,167 @@
     "effectTypeID": 31,
     "capID": 2113,
     "isPvPFight": 1
+  },
+  {
+    "effectID": 566,
+    "crossplayID": 566,
+    "name": "newDefenseMeleeBonusPVE",
+    "effectTypeID": 9,
+    "capID": 2103,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 567,
+    "crossplayID": 567,
+    "name": "newDefenseRangeBonusPVE",
+    "effectTypeID": 10,
+    "capID": 2108,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 568,
+    "crossplayID": 568,
+    "name": "newDefenseWallBonusPVE",
+    "effectTypeID": 6,
+    "capID": 2100,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 569,
+    "crossplayID": 569,
+    "name": "newDefenseGateBonusPVE",
+    "effectTypeID": 7,
+    "capID": 2105,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 570,
+    "crossplayID": 570,
+    "name": "newDefenseMoatBonusPVE",
+    "effectTypeID": 8,
+    "capID": 2110,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 571,
+    "crossplayID": 571,
+    "name": "newDefenseUnitAmountYardBonusPVE",
+    "effectTypeID": 181,
+    "capID": 99,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 572,
+    "crossplayID": 572,
+    "name": "newDefenseSupportUnitsPVE",
+    "effectTypeID": 47,
+    "capID": 99,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 573,
+    "crossplayID": 573,
+    "name": "newDefenseUnitAmountWallPVE",
+    "effectTypeID": 12,
+    "capID": 2111,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 574,
+    "crossplayID": 574,
+    "name": "newDefenseBoostYardPVE",
+    "effectTypeID": 32,
+    "capID": 2112,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 575,
+    "crossplayID": 575,
+    "name": "newPerceptionBonusPVE",
+    "effectTypeID": 3,
+    "capID": 2102,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 576,
+    "crossplayID": 576,
+    "name": "newDefenseBonusMainCastlePVE",
+    "effectTypeID": 31,
+    "capID": 2104,
+    "areaTypeID": "1,12,38",
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 577,
+    "crossplayID": 577,
+    "name": "newDefenseBonusNotMainCastlePVE",
+    "effectTypeID": 31,
+    "capID": 2109,
+    "areaTypeID": "4,3,22,23,26,28",
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 578,
+    "crossplayID": 578,
+    "name": "newDefenseBoostFrontPVE",
+    "effectTypeID": 49,
+    "capID": 2101,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 579,
+    "crossplayID": 579,
+    "name": "newDefenseBoostFlankPVE",
+    "effectTypeID": 50,
+    "capID": 2106,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 580,
+    "crossplayID": 580,
+    "name": "newDefenseBonusPVE",
+    "effectTypeID": 31,
+    "capID": 2125,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 581,
+    "crossplayID": 581,
+    "name": "newLootReductionPVE",
+    "effectTypeID": 2,
+    "capID": 2107,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 582,
+    "crossplayID": 582,
+    "name": "newMeadProductionBoostPVE",
+    "effectTypeID": 164,
+    "capID": 99
+  },
+  {
+    "effectID": 583,
+    "crossplayID": 583,
+    "name": "newPublicOrderBonusPVE",
+    "effectTypeID": 123,
+    "capID": 99
+  },
+  {
+    "effectID": 875,
+    "crossplayID": 875,
+    "name": "newDefenseSamuraiMedalBoostPVE",
+    "effectTypeID": 168,
+    "capID": 99,
+    "areaTypeID": 38,
+    "isPvEFight": 1
+  },
+  {
+    "effectID": 876,
+    "crossplayID": 876,
+    "name": "newDefenseRagePointGainBoostPVE",
+    "effectTypeID": 135,
+    "capID": 99,
+    "isPvEFight": 1
   },
   {
     "effectID": 534,
@@ -5615,7 +5776,7 @@
     "effectID": 826,
     "crossplayID": 826,
     "name": "BtHLootCapacity",
-    "effectTypeID": 37,
+    "effectTypeID": 114,
     "capID": 99,
     "areaTypeID": "1,46"
   },
@@ -5735,7 +5896,7 @@
     "effectID": 842,
     "crossplayID": 842,
     "name": "BtHRecruitmentTimeBoost",
-    "effectTypeID": 126,
+    "effectTypeID": 86,
     "capID": 99,
     "areaTypeID": "1,46"
   },

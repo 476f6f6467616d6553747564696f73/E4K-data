@@ -1362,6 +1362,11 @@
     "maxTotalBonus": 38
   },
   {
+    "capID": 2125,
+    "crossplayID": 2125,
+    "maxTotalBonus": 27
+  },
+  {
     "capID": 2114,
     "crossplayID": 2114,
     "maxTotalBonus": 225000

@@ -2238,5 +2238,165 @@
     "donationTypeID": 2,
     "minPoints": 78200,
     "rewardID": 9876
+  },
+  {
+    "donationRewardID": 281,
+    "crossplayID": 281,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 20,
+    "rewardID": 9877
+  },
+  {
+    "donationRewardID": 282,
+    "crossplayID": 282,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 65,
+    "rewardID": 9878
+  },
+  {
+    "donationRewardID": 283,
+    "crossplayID": 283,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 120,
+    "rewardID": 9879
+  },
+  {
+    "donationRewardID": 284,
+    "crossplayID": 284,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 210,
+    "rewardID": 9880
+  },
+  {
+    "donationRewardID": 285,
+    "crossplayID": 285,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 360,
+    "rewardID": 9881
+  },
+  {
+    "donationRewardID": 286,
+    "crossplayID": 286,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 550,
+    "rewardID": 9882
+  },
+  {
+    "donationRewardID": 287,
+    "crossplayID": 287,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 800,
+    "rewardID": 9883
+  },
+  {
+    "donationRewardID": 288,
+    "crossplayID": 288,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 1160,
+    "rewardID": 9884
+  },
+  {
+    "donationRewardID": 289,
+    "crossplayID": 289,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 2160,
+    "rewardID": 9885
+  },
+  {
+    "donationRewardID": 290,
+    "crossplayID": 290,
+    "rewardSetID": 15,
+    "donationTypeID": 1,
+    "minPoints": 3960,
+    "rewardID": 9886
+  },
+  {
+    "donationRewardID": 291,
+    "crossplayID": 291,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 300,
+    "rewardID": 9887
+  },
+  {
+    "donationRewardID": 292,
+    "crossplayID": 292,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 1200,
+    "rewardID": 9888
+  },
+  {
+    "donationRewardID": 293,
+    "crossplayID": 293,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 3200,
+    "rewardID": 9889
+  },
+  {
+    "donationRewardID": 294,
+    "crossplayID": 294,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 6700,
+    "rewardID": 9890
+  },
+  {
+    "donationRewardID": 295,
+    "crossplayID": 295,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 11900,
+    "rewardID": 9891
+  },
+  {
+    "donationRewardID": 296,
+    "crossplayID": 296,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 18400,
+    "rewardID": 9892
+  },
+  {
+    "donationRewardID": 297,
+    "crossplayID": 297,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 27500,
+    "rewardID": 9893
+  },
+  {
+    "donationRewardID": 298,
+    "crossplayID": 298,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 40500,
+    "rewardID": 9894
+  },
+  {
+    "donationRewardID": 299,
+    "crossplayID": 299,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 54500,
+    "rewardID": 9895
+  },
+  {
+    "donationRewardID": 300,
+    "crossplayID": 300,
+    "rewardSetID": 15,
+    "donationTypeID": 2,
+    "minPoints": 79500,
+    "rewardID": 9896
   }
 ]

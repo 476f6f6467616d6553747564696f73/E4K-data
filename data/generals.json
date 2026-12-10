@@ -539,10 +539,24 @@
     "maxLevel": 100,
     "maxStarLevel": 10,
     "upgradeCurrencyIDs": "10000,",
-    "bgColor": "0x222D35",
-    "bgColorPreview": "0x2E4247",
+    "bgColor": "0xD0715A",
+    "bgColorPreview": "0x94A8AD",
     "isPreview": 0,
     "isNPCGeneral": 1,
-    "isHiddenInOverview": 1
+    "isHiddenInOverview": 0
+  },
+  {
+    "generalID": 139,
+    "crossplayID": 139,
+    "generalName": "Bram",
+    "generalRarityID": 4,
+    "maxLevel": 100,
+    "maxStarLevel": 10,
+    "upgradeCurrencyIDs": "10000,",
+    "bgColor": "0xEFBC4C",
+    "bgColorPreview": "0xACBFC4",
+    "isPreview": 0,
+    "isNPCGeneral": 1,
+    "isHiddenInOverview": 0
   }
 ]

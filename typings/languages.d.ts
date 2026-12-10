@@ -1258,6 +1258,8 @@ export interface Language {
         "ci_appearance_jadeEmperorHall_flavour": string;
         "ci_appearance_jadeGranary": string;
         "ci_appearance_jadeGranary_flavour": string;
+        "ci_appearance_jadeHarvestHall": string;
+        "ci_appearance_jadeHarvestHall_flavour": string;
         "ci_appearance_mistwoodBarracks": string;
         "ci_appearance_mistwoodBarracks_flavour": string;
         "ci_appearance_natureResearchTower": string;
@@ -11275,6 +11277,9 @@ export interface Language {
         "generals_characters_138_name": string;
         "generals_characters_138_narrative": string;
         "generals_characters_138_summary": string;
+        "generals_characters_139_name": string;
+        "generals_characters_139_narrative": string;
+        "generals_characters_139_summary": string;
         "generals_introduction_cinematic01_desc": string;
         "generals_introduction_cinematic01_name": string;
         "generals_introduction_cinematic02_desc": string;
@@ -14304,6 +14309,16 @@ export interface Language {
         "ci_effect_BeefProductionIncrease": string;
         "ci_effect_Beefreduction": string;
         "ci_effect_Beefreduction_tt": string;
+        "ci_effect_BtHCurrencyLootMalus": string;
+        "ci_effect_BtHPvEAdditionalWaves": string;
+        "ci_effect_BtHPvEAttackBonus": string;
+        "ci_effect_BtHRawJadeiteFortressLootBoost": string;
+        "ci_effect_BtHRawSilkFortressLootBoost": string;
+        "ci_effect_BtHRawVarnishFortressLootBoost": string;
+        "ci_effect_BtHRecruitmentTimeBoost": string;
+        "ci_effect_BtHStatuetteCastleLootBoost": string;
+        "ci_effect_BtHStatuetteFortressLootBoost": string;
+        "ci_effect_BtHTradeUnitsBoost": string;
         "ci_effect_Coalproduction": string;
         "ci_effect_EspionageSpeedBoost": string;
         "ci_effect_EspionageSpeedBoost_blueprint": string;
@@ -14559,6 +14574,7 @@ export interface Language {
         "dialog_battleLogDetail_gemEffekt_gemAttackLootBoost": string;
         "dialog_battleLogDetail_gemEffekt_gemDefenseBoostFlank": string;
         "dialog_fame_rewardAttackBoost": string;
+        "effect_category_0": string;
         "effect_category_1": string;
         "effect_category_2": string;
         "effect_category_3": string;
@@ -14567,6 +14583,7 @@ export interface Language {
         "effect_category_6": string;
         "effect_category_7": string;
         "effect_category_8": string;
+        "effect_category_9": string;
         "effect_category_commonEffectCap": string;
         "effect_desc_CraftingQueueProductionBoost_4": string;
         "effect_description_AREAttackBoost": string;
@@ -14603,6 +14620,7 @@ export interface Language {
         "effect_description_meadStorageTCI": string;
         "effect_description_meleeBonusTCI": string;
         "effect_description_noValue_AttackBoostYard": string;
+        "effect_description_noValue_BtHStatuetteFortressLootBoost": string;
         "effect_description_noValue_additionalWaves": string;
         "effect_description_noValue_attackBonus": string;
         "effect_description_noValue_bonusDefencePower": string;
@@ -14643,6 +14661,7 @@ export interface Language {
         "effect_description_transportTaxDecreaseBoostIsland": string;
         "effect_description_transportTaxDecreaseBoostSand": string;
         "effect_description_transportTaxDecreaseBoostVulcano": string;
+        "effect_description_unboostedBeefProduction": string;
         "effect_description_unboostedFoodProductionTCI": string;
         "effect_description_unboostedMeadProductionCapped": string;
         "effect_description_unitWallCountTCI": string;
@@ -14703,6 +14722,8 @@ export interface Language {
         "effect_group_4_1_passive": string;
         "effect_group_4_2_active": string;
         "effect_group_4_2_passive": string;
+        "effect_group_4_4_active": string;
+        "effect_group_4_4_passive": string;
         "effect_group_5_11_active": string;
         "effect_group_5_1_active": string;
         "effect_group_5_1_active_malus": string;
@@ -14771,9 +14792,13 @@ export interface Language {
         "effect_group_6_46_passive": string;
         "effect_group_6_47_active": string;
         "effect_group_6_47_passive": string;
+        "effect_group_6_49_active": string;
+        "effect_group_6_49_passive": string;
         "effect_group_6_4_active": string;
         "effect_group_6_4_active_malus": string;
         "effect_group_6_4_passive": string;
+        "effect_group_6_50_active": string;
+        "effect_group_6_50_passive": string;
         "effect_group_6_5_active": string;
         "effect_group_6_5_active_malus": string;
         "effect_group_6_5_passive": string;
@@ -14793,6 +14818,16 @@ export interface Language {
         "effect_name_AttackBoostFlankCapped": string;
         "effect_name_AttackBoostFrontCapped": string;
         "effect_name_AttackBoostYardDecoCapped": string;
+        "effect_name_BtHBuffTradeUnitsBoost": string;
+        "effect_name_BtHDefenceBonus": string;
+        "effect_name_BtHDefenceUnitAmountWall": string;
+        "effect_name_BtHPvPAttackBonus": string;
+        "effect_name_BtHRawJadeiteFortressLootBoost": string;
+        "effect_name_BtHRawSilkFortressLootBoost": string;
+        "effect_name_BtHRawVarnishFortressLootBoost": string;
+        "effect_name_BtHRecruitmentTimeBoost": string;
+        "effect_name_BtHToolProductionSpeedBoostAll": string;
+        "effect_name_BtHTradeUnitsBoost": string;
         "effect_name_CraftingQueueProductionBoost_4": string;
         "effect_name_aREunboostedBeefProductionCapped": string;
         "effect_name_aREunboostedFoodProductionCapped": string;
@@ -14986,6 +15021,7 @@ export interface Language {
         "equip_effect_description_BtHAttackUnitAmountCourtyardBoost": string;
         "equip_effect_description_BtHAttackUnitAmountFlankBoost": string;
         "equip_effect_description_BtHAttackUnitAmountFrontBoost": string;
+        "equip_effect_description_BtHBuffTradeUnitsBoost": string;
         "equip_effect_description_BtHCollectorBoost": string;
         "equip_effect_description_BtHCurrencyLootMalus": string;
         "equip_effect_description_BtHDefenceBonus": string;
@@ -20401,6 +20437,12 @@ export interface Language {
         "hero_unique_1625_desc": string;
         "hero_unique_1630": string;
         "hero_unique_1630_desc": string;
+        "hero_unique_1637": string;
+        "hero_unique_1637_desc": string;
+        "hero_unique_1642": string;
+        "hero_unique_1642_desc": string;
+        "hero_unique_1647": string;
+        "hero_unique_1647_desc": string;
         "hero_unique_1658": string;
         "hero_unique_1658_desc": string;
         "hero_unique_1663": string;
@@ -21590,6 +21632,9 @@ export interface Language {
         "allianceCoat_Layout_name_17": string;
         "allianceCoat_Layout_name_18": string;
         "allianceCoat_Layout_name_19": string;
+        "allianceCoat_Layout_name_20": string;
+        "allianceCoat_Layout_name_21": string;
+        "allianceCoat_Layout_name_22": string;
         "allianceCoat_Layout_name_9": string;
         "allianceContest": string;
         "allianceContracts": string;
