@@ -796,5 +796,20 @@
     "skinID": 172,
     "crossplayID": 172,
     "name": "AstrolabeKnight"
+  },
+  {
+    "skinID": 173,
+    "crossplayID": 173,
+    "name": "WintertideChest"
+  },
+  {
+    "skinID": 174,
+    "crossplayID": 174,
+    "name": "WintertidePyramid"
+  },
+  {
+    "skinID": 175,
+    "crossplayID": 175,
+    "name": "SunforgeBeacon"
   }
 ]

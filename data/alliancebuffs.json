@@ -3229,7 +3229,7 @@
     "allianceBuffSeriesID": 26,
     "level": 1,
     "maxLevel": 10,
-    "costCaravanIngot": 1000000,
+    "costCaravanIngot": 50000,
     "effects": "861&amp;50",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3239,7 +3239,7 @@
     "allianceBuffSeriesID": 26,
     "level": 2,
     "maxLevel": 10,
-    "costCaravanIngot": 1500000,
+    "costCaravanIngot": 75000,
     "effects": "861&amp;75",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3249,7 +3249,7 @@
     "allianceBuffSeriesID": 26,
     "level": 3,
     "maxLevel": 10,
-    "costCaravanIngot": 2500000,
+    "costCaravanIngot": 125000,
     "effects": "861&amp;100",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3339,7 +3339,7 @@
     "allianceBuffSeriesID": 27,
     "level": 1,
     "maxLevel": 10,
-    "costCaravanIngot": 1000000,
+    "costCaravanIngot": 50000,
     "effects": "862&amp;25",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3349,7 +3349,7 @@
     "allianceBuffSeriesID": 27,
     "level": 2,
     "maxLevel": 10,
-    "costCaravanIngot": 1500000,
+    "costCaravanIngot": 75000,
     "effects": "862&amp;35",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3359,7 +3359,7 @@
     "allianceBuffSeriesID": 27,
     "level": 3,
     "maxLevel": 10,
-    "costCaravanIngot": 2500000,
+    "costCaravanIngot": 125000,
     "effects": "862&amp;50",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3449,7 +3449,7 @@
     "allianceBuffSeriesID": 28,
     "level": 1,
     "maxLevel": 10,
-    "costCaravanIngot": 1000000,
+    "costCaravanIngot": 50000,
     "effects": "863&amp;10",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3459,7 +3459,7 @@
     "allianceBuffSeriesID": 28,
     "level": 2,
     "maxLevel": 10,
-    "costCaravanIngot": 1500000,
+    "costCaravanIngot": 75000,
     "effects": "863&amp;15",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3469,7 +3469,7 @@
     "allianceBuffSeriesID": 28,
     "level": 3,
     "maxLevel": 10,
-    "costCaravanIngot": 2500000,
+    "costCaravanIngot": 125000,
     "effects": "863&amp;20",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3723,7 +3723,7 @@
     "allianceBuffSeriesID": 31,
     "level": 1,
     "maxLevel": 5,
-    "costCaravanIngot": 1500000,
+    "costCaravanIngot": 75000,
     "effects": "803&amp;93+1",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3783,7 +3783,7 @@
     "allianceBuffSeriesID": 32,
     "level": 1,
     "maxLevel": 5,
-    "costCaravanIngot": 1500000,
+    "costCaravanIngot": 75000,
     "effects": "871&amp;94+1",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3843,7 +3843,7 @@
     "allianceBuffSeriesID": 33,
     "level": 1,
     "maxLevel": 5,
-    "costCaravanIngot": 1500000,
+    "costCaravanIngot": 75000,
     "effects": "800&amp;1",
     "allianceBattleGroundScoringIDs": 3
   },
@@ -3903,7 +3903,7 @@
     "allianceBuffSeriesID": 34,
     "level": 1,
     "maxLevel": 5,
-    "costCaravanIngot": 1500000,
+    "costCaravanIngot": 75000,
     "effects": "872&amp;100000",
     "allianceBattleGroundScoringIDs": 3
   },

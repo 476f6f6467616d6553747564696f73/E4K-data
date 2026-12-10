@@ -3713,5 +3713,143 @@
     "crossplayID": 576,
     "effectID": 874,
     "wearerID": 2
+  },
+  {
+    "equipmentEffectID": 577,
+    "crossplayID": 577,
+    "effectID": 875,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 578,
+    "crossplayID": 578,
+    "effectID": 876,
+    "wearerID": 1
+  },
+  {
+    "equipmentEffectID": 580,
+    "crossplayID": 580,
+    "effectID": 566,
+    "wearerID": 1,
+    "name": "newDefenseMeleeBonusPVE"
+  },
+  {
+    "equipmentEffectID": 581,
+    "crossplayID": 581,
+    "effectID": 567,
+    "wearerID": 1,
+    "name": "newDefenseRangeBonusPVE"
+  },
+  {
+    "equipmentEffectID": 582,
+    "crossplayID": 582,
+    "effectID": 568,
+    "wearerID": 1,
+    "name": "newDefenseWallBonusPVE"
+  },
+  {
+    "equipmentEffectID": 583,
+    "crossplayID": 583,
+    "effectID": 569,
+    "wearerID": 1,
+    "name": "newDefenseGateBonusPVE"
+  },
+  {
+    "equipmentEffectID": 584,
+    "crossplayID": 584,
+    "effectID": 570,
+    "wearerID": 1,
+    "name": "newDefenseMoatBonusPVE"
+  },
+  {
+    "equipmentEffectID": 585,
+    "crossplayID": 585,
+    "effectID": 571,
+    "wearerID": 1,
+    "name": "newDefenseUnitAmountYardBonusPVE"
+  },
+  {
+    "equipmentEffectID": 586,
+    "crossplayID": 586,
+    "effectID": 572,
+    "wearerID": 1,
+    "name": "newDefenseSupportUnitsPVE"
+  },
+  {
+    "equipmentEffectID": 587,
+    "crossplayID": 587,
+    "effectID": 573,
+    "wearerID": 1,
+    "name": "newDefenseUnitAmountWallPVE"
+  },
+  {
+    "equipmentEffectID": 588,
+    "crossplayID": 588,
+    "effectID": 574,
+    "wearerID": 1,
+    "name": "newDefenseBoostYardPVE"
+  },
+  {
+    "equipmentEffectID": 589,
+    "crossplayID": 589,
+    "effectID": 575,
+    "wearerID": 1,
+    "name": "newPerceptionBonusPVE"
+  },
+  {
+    "equipmentEffectID": 590,
+    "crossplayID": 590,
+    "effectID": 576,
+    "wearerID": 1,
+    "name": "newDefenseBonusMainCastlePVE"
+  },
+  {
+    "equipmentEffectID": 591,
+    "crossplayID": 591,
+    "effectID": 577,
+    "wearerID": 1,
+    "name": "newDefenseBonusNotMainCastlePVE"
+  },
+  {
+    "equipmentEffectID": 592,
+    "crossplayID": 592,
+    "effectID": 578,
+    "wearerID": 1,
+    "name": "newDefenseBoostFrontPVE"
+  },
+  {
+    "equipmentEffectID": 593,
+    "crossplayID": 593,
+    "effectID": 579,
+    "wearerID": 1,
+    "name": "newDefenseBoostFlankPVE"
+  },
+  {
+    "equipmentEffectID": 594,
+    "crossplayID": 594,
+    "effectID": 580,
+    "wearerID": 1,
+    "name": "newDefenseBonusPVE"
+  },
+  {
+    "equipmentEffectID": 595,
+    "crossplayID": 595,
+    "effectID": 581,
+    "wearerID": 1,
+    "name": "newLootReductionPVE"
+  },
+  {
+    "equipmentEffectID": 596,
+    "crossplayID": 596,
+    "effectID": 582,
+    "wearerID": 1,
+    "name": "newMeadProductionBoostPVE"
+  },
+  {
+    "equipmentEffectID": 597,
+    "crossplayID": 597,
+    "effectID": 583,
+    "wearerID": 1,
+    "name": "newPublicOrderBonusPVE"
   }
 ]

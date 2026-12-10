@@ -1295,7 +1295,7 @@
     "effectID": 826,
     "crossplayID": 826,
     "name": "BtHLootCapacity",
-    "effectTypeID": 37,
+    "effectTypeID": 114,
     "areaTypeID": "1,46"
   },
   {
@@ -1584,5 +1584,128 @@
     "name": "BtHToolProductionSpeedBoostAll",
     "effectTypeID": 117,
     "areaTypeID": 45
+  },
+  {
+    "effectID": 875,
+    "crossplayID": 875,
+    "name": "newDefenseSamuraiMedalBoostPVE",
+    "effectTypeID": 168,
+    "areaTypeID": 38
+  },
+  {
+    "effectID": 876,
+    "crossplayID": 876,
+    "name": "newDefenseRagePointGainBoostPVE",
+    "effectTypeID": 135
+  },
+  {
+    "effectID": 566,
+    "crossplayID": 566,
+    "name": "newDefenseMeleeBonusPVE",
+    "effectTypeID": 9
+  },
+  {
+    "effectID": 567,
+    "crossplayID": 567,
+    "name": "newDefenseRangeBonusPVE",
+    "effectTypeID": 10
+  },
+  {
+    "effectID": 568,
+    "crossplayID": 568,
+    "name": "newDefenseWallBonusPVE",
+    "effectTypeID": 6
+  },
+  {
+    "effectID": 569,
+    "crossplayID": 569,
+    "name": "newDefenseGateBonusPVE",
+    "effectTypeID": 7
+  },
+  {
+    "effectID": 570,
+    "crossplayID": 570,
+    "name": "newDefenseMoatBonusPVE",
+    "effectTypeID": 8
+  },
+  {
+    "effectID": 571,
+    "crossplayID": 571,
+    "name": "newDefenseUnitAmountYardBonusPVE",
+    "effectTypeID": 181
+  },
+  {
+    "effectID": 572,
+    "crossplayID": 572,
+    "name": "newDefenseSupportUnitsPVE",
+    "effectTypeID": 47
+  },
+  {
+    "effectID": 573,
+    "crossplayID": 573,
+    "name": "newDefenseUnitAmountWallPVE",
+    "effectTypeID": 12
+  },
+  {
+    "effectID": 574,
+    "crossplayID": 574,
+    "name": "newDefenseBoostYardPVE",
+    "effectTypeID": 32
+  },
+  {
+    "effectID": 575,
+    "crossplayID": 575,
+    "name": "newPerceptionBonusPVE",
+    "effectTypeID": 3
+  },
+  {
+    "effectID": 576,
+    "crossplayID": 576,
+    "name": "newDefenseBonusMainCastlePVE",
+    "effectTypeID": 31,
+    "areaTypeID": "1,12,38"
+  },
+  {
+    "effectID": 577,
+    "crossplayID": 577,
+    "name": "newDefenseBonusNotMainCastlePVE",
+    "effectTypeID": 31,
+    "areaTypeID": "4,3,22,23,26,28"
+  },
+  {
+    "effectID": 578,
+    "crossplayID": 578,
+    "name": "newDefenseBoostFrontPVE",
+    "effectTypeID": 49
+  },
+  {
+    "effectID": 579,
+    "crossplayID": 579,
+    "name": "newDefenseBoostFlankPVE",
+    "effectTypeID": 50
+  },
+  {
+    "effectID": 580,
+    "crossplayID": 580,
+    "name": "newDefenseBonusPVE",
+    "effectTypeID": 31
+  },
+  {
+    "effectID": 581,
+    "crossplayID": 581,
+    "name": "newLootReductionPVE",
+    "effectTypeID": 2
+  },
+  {
+    "effectID": 582,
+    "crossplayID": 582,
+    "name": "newMeadProductionBoostPVE",
+    "effectTypeID": 164
+  },
+  {
+    "effectID": 583,
+    "crossplayID": 583,
+    "name": "newPublicOrderBonusPVE",
+    "effectTypeID": 123
   }
 ]

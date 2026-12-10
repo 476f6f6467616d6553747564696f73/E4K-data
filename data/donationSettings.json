@@ -82,5 +82,11 @@
     "crossplayID": 14,
     "donationItemSetID": 14,
     "rewardSetID": 14
+  },
+  {
+    "donationSettingID": 15,
+    "crossplayID": 15,
+    "donationItemSetID": 15,
+    "rewardSetID": 15
   }
 ]

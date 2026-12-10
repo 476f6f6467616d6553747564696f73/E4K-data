@@ -39550,6 +39550,321 @@
     "effects": "296&amp;12500"
   },
   {
+    "constructionItemID": 1352,
+    "crossplayID": 1352,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasKeep",
+    "constructionItemGroupID": 3399,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1353,
+    "crossplayID": 1353,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasBrewery",
+    "constructionItemGroupID": 3435,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1354,
+    "crossplayID": 1354,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasMill",
+    "constructionItemGroupID": 3431,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1355,
+    "crossplayID": 1355,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasGuardhouse",
+    "constructionItemGroupID": 3413,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1356,
+    "crossplayID": 1356,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasQuarry",
+    "constructionItemGroupID": 3428,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1357,
+    "crossplayID": 1357,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasStonemason",
+    "constructionItemGroupID": 3429,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1358,
+    "crossplayID": 1358,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasBakery",
+    "constructionItemGroupID": 3432,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1359,
+    "crossplayID": 1359,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasWorkshop",
+    "constructionItemGroupID": 3425,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1360,
+    "crossplayID": 1360,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Permanent",
+    "name": "xmasDefensiveWorkshop",
+    "constructionItemGroupID": 3424,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "constructionItemEffectGroupID": 28,
+    "decoPoints": 500,
+    "removalCostC1": 7200,
+    "disassemblingTombolaID": 4
+  },
+  {
+    "constructionItemID": 1361,
+    "crossplayID": 1361,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "xmasQuarry",
+    "constructionItemGroupID": 3428,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "413&amp;350"
+  },
+  {
+    "constructionItemID": 1362,
+    "crossplayID": 1362,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "xmasStonemason",
+    "constructionItemGroupID": 3429,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "361&amp;7500"
+  },
+  {
+    "constructionItemID": 1363,
+    "crossplayID": 1363,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "xmasStonemason",
+    "constructionItemGroupID": 3429,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "296&amp;25000"
+  },
+  {
+    "constructionItemID": 1364,
+    "crossplayID": 1364,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "xmasStonemason",
+    "constructionItemGroupID": 3429,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "298&amp;5000"
+  },
+  {
+    "constructionItemID": 1365,
+    "crossplayID": 1365,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "christmasDwelling",
+    "constructionItemGroupID": 3407,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "343&amp;25"
+  },
+  {
+    "constructionItemID": 1366,
+    "crossplayID": 1366,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "christmasDwelling",
+    "constructionItemGroupID": 3407,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "363&amp;25"
+  },
+  {
+    "constructionItemID": 1367,
+    "crossplayID": 1367,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "christmasDwelling",
+    "constructionItemGroupID": 3407,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "368&amp;25"
+  },
+  {
+    "constructionItemID": 1368,
+    "crossplayID": 1368,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "christmasDwelling",
+    "constructionItemGroupID": 3407,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "369&amp;25"
+  },
+  {
+    "constructionItemID": 1369,
+    "crossplayID": 1369,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "winterMarket",
+    "constructionItemGroupID": 3408,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "503&amp;25"
+  },
+  {
+    "constructionItemID": 1370,
+    "crossplayID": 1370,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "winterResearchtower",
+    "constructionItemGroupID": 3420,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 345600,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "504&amp;50"
+  },
+  {
+    "constructionItemID": 1404,
+    "crossplayID": 1404,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "winterKeep",
+    "constructionItemGroupID": 3399,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 1728000,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "503&amp;35,66&amp;35,29&amp;1"
+  },
+  {
+    "constructionItemID": 1405,
+    "crossplayID": 1405,
+    "comment1": "Event",
+    "comment2": "Christmas Sales 26, Temporary",
+    "name": "winterFarm",
+    "constructionItemGroupID": 3430,
+    "level": 4,
+    "rarenessID": 4,
+    "slotTypeID": 0,
+    "duration": 1728000,
+    "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 4,
+    "effects": "67&amp;5,298&amp;7500,296&amp;25000"
+  },
+  {
     "constructionItemID": 1371,
     "crossplayID": 1371,
     "comment1": "Event",
@@ -39561,6 +39876,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Beefreduction": 1,
     "effects": "298&amp;10000"
   },
@@ -39576,6 +39892,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Beefreduction": 2,
     "effects": "298&amp;10000"
   },
@@ -39591,6 +39908,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Beefreduction": 3,
     "effects": "298&amp;11000"
   },
@@ -39606,6 +39924,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Beefreduction": 4,
     "effects": "298&amp;13000"
   },
@@ -39621,6 +39940,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Beefreduction": 5,
     "effects": "298&amp;14000"
   },
@@ -39636,6 +39956,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Meadreduction": 5,
     "effects": "296&amp;5000"
   },
@@ -39651,6 +39972,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Meadreduction": 10,
     "effects": "296&amp;5500"
   },
@@ -39666,6 +39988,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Meadreduction": 15,
     "effects": "296&amp;6000"
   },
@@ -39681,6 +40004,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "Meadreduction": 20,
     "effects": "296&amp;6500"
   },
@@ -39696,7 +40020,8 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
-    "Meadreduction": 15,
+    "disassemblingTombolaID": 1,
+    "Meadreduction": 25,
     "effects": "296&amp;7000"
   },
   {
@@ -39711,6 +40036,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "296&amp;3500,298&amp;3500"
   },
   {
@@ -39725,6 +40051,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "296&amp;3750,298&amp;3750"
   },
   {
@@ -39739,6 +40066,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "296&amp;4000,298&amp;4000"
   },
   {
@@ -39753,6 +40081,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "296&amp;4250,298&amp;4250"
   },
   {
@@ -39767,6 +40096,7 @@
     "slotTypeID": 0,
     "duration": 3628800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "296&amp;4500,298&amp;4500"
   },
   {
@@ -39781,6 +40111,7 @@
     "slotTypeID": 0,
     "duration": 172800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "803&amp;93+5,860&amp;1"
   },
   {
@@ -39795,6 +40126,7 @@
     "slotTypeID": 0,
     "duration": 345600,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "803&amp;93+10,860&amp;1"
   },
   {
@@ -39809,6 +40141,7 @@
     "slotTypeID": 0,
     "duration": 604800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "803&amp;93+15,860&amp;1"
   },
   {
@@ -39823,7 +40156,8 @@
     "slotTypeID": 0,
     "duration": 172800,
     "constructionItemEffectGroupID": 28,
-    "effects": "808&amp;95+5,809&amp;97+5,810&amp;98+5,803&amp;93+5"
+    "disassemblingTombolaID": 1,
+    "effects": "808&amp;95+5,809&amp;97+5,810&amp;98+5"
   },
   {
     "constructionItemID": 1390,
@@ -39837,7 +40171,8 @@
     "slotTypeID": 0,
     "duration": 345600,
     "constructionItemEffectGroupID": 28,
-    "effects": "808&amp;95+10,809&amp;97+10,810&amp;98+10,803&amp;93+10"
+    "disassemblingTombolaID": 1,
+    "effects": "808&amp;95+10,809&amp;97+10,810&amp;98+10"
   },
   {
     "constructionItemID": 1391,
@@ -39851,7 +40186,8 @@
     "slotTypeID": 0,
     "duration": 604800,
     "constructionItemEffectGroupID": 28,
-    "effects": "808&amp;95+15,809&amp;97+15,810&amp;98+15,803&amp;93+15"
+    "disassemblingTombolaID": 1,
+    "effects": "808&amp;95+15,809&amp;97+15,810&amp;98+15"
   },
   {
     "constructionItemID": 1392,
@@ -39865,6 +40201,7 @@
     "slotTypeID": 0,
     "duration": 172800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "842&amp;30,800&amp;5,848&amp;5"
   },
   {
@@ -39879,6 +40216,7 @@
     "slotTypeID": 0,
     "duration": 345600,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "842&amp;40,800&amp;10,848&amp;10"
   },
   {
@@ -39893,6 +40231,7 @@
     "slotTypeID": 0,
     "duration": 604800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "842&amp;50,800&amp;15,848&amp;15"
   },
   {
@@ -39907,6 +40246,7 @@
     "slotTypeID": 0,
     "duration": 172800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "804&amp;93+5,836&amp;93+25"
   },
   {
@@ -39921,6 +40261,7 @@
     "slotTypeID": 0,
     "duration": 345600,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "804&amp;93+10,836&amp;93+30"
   },
   {
@@ -39935,6 +40276,7 @@
     "slotTypeID": 0,
     "duration": 604800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "804&amp;93+15,836&amp;93+35"
   },
   {
@@ -39949,6 +40291,7 @@
     "slotTypeID": 0,
     "duration": 172800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "803&amp;93+5,804&amp;93+5,800&amp;5"
   },
   {
@@ -39963,6 +40306,7 @@
     "slotTypeID": 0,
     "duration": 345600,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "803&amp;93+10,804&amp;93+10,800&amp;10"
   },
   {
@@ -39977,6 +40321,7 @@
     "slotTypeID": 0,
     "duration": 604800,
     "constructionItemEffectGroupID": 28,
+    "disassemblingTombolaID": 1,
     "effects": "803&amp;93+15,804&amp;93+15,800&amp;15"
   },
   {

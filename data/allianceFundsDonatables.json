@@ -76,5 +76,11 @@
     "currencyID": 86,
     "directlyByPlayer": 1,
     "sortOrder": 17
+  },
+  {
+    "allianceFundsDonatableID": 18,
+    "currencyID": 123,
+    "directlyByPlayer": 1,
+    "sortOrder": 18
   }
 ]
