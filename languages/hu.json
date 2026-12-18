@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Napkovácsló Lovag",
     "hero_unique_1642_desc": "Erős hős, aki jelentősen több Khan és Szamurájmedálok szerez az NPC-célok elleni védekezéskor, és növeli a Közrendet.",
     "hero_unique_1647": "Napkohó Nagymester",
-    "hero_unique_1647_desc": "Rendkívül erős hős, aki sokkal több Khan és Szamurájmedálokat szerez az NPC-célok elleni védekezéskor, és növeli a közrendet."
+    "hero_unique_1647_desc": "Rendkívül erős hős, aki sokkal több Khan és Szamurájmedálokat szerez az NPC-célok elleni védekezéskor, és növeli a közrendet.",
+    "merchantItem_packageBundle_5845_desc": "Ez a csomag felszereléseket és drágaköveket tartalmaz az Az új virágzás műtárgyai készletből. A készlet minden felszerelése a technikus által lett javítva.",
+    "merchantItem_packageBundle_5845_name": "Az új virágzás műtárgyai",
+    "merchantItem_packageBundle_5846_desc": "Ez a csomag felszereléseket és drágaköveket tartalmaz a Kala rejtélyei készletből. A készlet minden felszereléseit a technikus javította.",
+    "merchantItem_packageBundle_5846_name": "Kala rejtélyei"
   },
   "generic": {
     "activity": "Aktivitás",
@@ -27483,7 +27487,7 @@
     "questSeriesID_6005": "A Citadella Ereje",
     "questSeriesID_6006": "A Délibáb Felett",
     "questSeriesID_6007": "Hadsereg felállítása",
-    "questSeriesID_6008": "Ostrom Eszközei",
+    "questSeriesID_6008": "Ostrom Eszközök",
     "questSeriesID_6009": "Három Erőd",
     "questSeriesID_6010": "Kohó Jádekardok",
     "questSeriesID_6011": "Kohó Jáde Nyílhegyek",

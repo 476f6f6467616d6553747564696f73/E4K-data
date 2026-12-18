@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "太阳锻造骑士",
     "hero_unique_1642_desc": "强大的英雄，在防御NPC目标时获得明显更多的Khan和武士奖章，并提高公共秩序。",
     "hero_unique_1647": "太阳锻造大师",
-    "hero_unique_1647_desc": "极其强大的英雄，在防守NPC目标时获得更多的汗王奖章和武士奖章，并提高公共秩序。"
+    "hero_unique_1647_desc": "极其强大的英雄，在防守NPC目标时获得更多的汗王奖章和武士奖章，并提高公共秩序。",
+    "merchantItem_packageBundle_5845_desc": "此礼包包含来自新花饰品套装的装备物品和宝石。此套装中的每件装备物品都已由铸匠师改进。",
+    "merchantItem_packageBundle_5845_name": "新花饰品",
+    "merchantItem_packageBundle_5846_desc": "此礼包包含卡拉之谜套装中的装备物品和宝石。此套装中的每件装备物品都已由铸匠师改进。",
+    "merchantItem_packageBundle_5846_name": "卡拉之谜"
   },
   "generic": {
     "activity": "活动",

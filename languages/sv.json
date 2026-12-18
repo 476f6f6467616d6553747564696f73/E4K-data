@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Solsmeds Riddare",
     "hero_unique_1642_desc": "Kraftfull hjälte som tjänar betydligt mer Khan och samurajmedaljer när han försvarar sig mot NPC-mål och ökar Offentlig ordning.",
     "hero_unique_1647": "Solsmältans Stormästare",
-    "hero_unique_1647_desc": "Extremt kraftfull hjälte som tjänar mycket mer Khan- och samurajmedaljer när han försvarar sig mot NPC-mål och ökar den offentliga ordningen."
+    "hero_unique_1647_desc": "Extremt kraftfull hjälte som tjänar mycket mer Khan- och samurajmedaljer när han försvarar sig mot NPC-mål och ökar den offentliga ordningen.",
+    "merchantItem_packageBundle_5845_desc": "Det här paketet innehåller utrustningsföremål och ädelstenar från uppsättningen Nyblomstrens artefakter. Varje utrustningsföremål i denna uppsättning har förbättrats av Technicus.",
+    "merchantItem_packageBundle_5845_name": "Nyblomstrens artefakter",
+    "merchantItem_packageBundle_5846_desc": "Det här paketet innehåller utrustningsföremål och ädelstenar från Kalas mysterier-serien. Varje utrustningsföremål i denna serie har förbättrats av Technicus.",
+    "merchantItem_packageBundle_5846_name": "Kalas mysterier"
   },
   "generic": {
     "activity": "Aktivera",

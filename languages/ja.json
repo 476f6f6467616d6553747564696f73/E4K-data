@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "太陽鍛冶の騎士",
     "hero_unique_1642_desc": "NPC目標に対する防御時にKhanともののふメダルを大幅に多く獲得し、社会秩序を高める強力なヒーロー。",
     "hero_unique_1647": "太陽鍛冶の大師匠",
-    "hero_unique_1647_desc": "非常に強力なヒーローで、NPC目標に対する防御時にハン・もののふメダルをはるかに多く獲得し、社会秩序を高めます。"
+    "hero_unique_1647_desc": "非常に強力なヒーローで、NPC目標に対する防御時にハン・もののふメダルをはるかに多く獲得し、社会秩序を高めます。",
+    "merchantItem_packageBundle_5845_desc": "このバンドルには、咲く花の聖遺物セットの武具と宝石が含まれています。このセットの各武具は職人によって強化されています。",
+    "merchantItem_packageBundle_5845_name": "咲く花の聖遺物",
+    "merchantItem_packageBundle_5846_desc": "このバンドルには、カーラの謎セットの武具と宝石が含まれています。このセットの各武具は職人によって改善されています。",
+    "merchantItem_packageBundle_5846_name": "カーラの謎"
   },
   "generic": {
     "activity": "アクティビティ",

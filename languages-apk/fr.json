@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Chevalier Forge Solaire",
     "hero_unique_1642_desc": "Héros puissant qui gagne significativement plus de Khan et de Médailles de samouraïs en se défendant contre les cibles NPC et augmente lOrdre public.",
     "hero_unique_1647": "Grand Maître de la Forge Solaire",
-    "hero_unique_1647_desc": "Héros extrêmement puissant qui gagne beaucoup plus de Médailles Khan et de Médailles de samouraïs en défendant contre les cibles PNJ et augmente lordre public."
+    "hero_unique_1647_desc": "Héros extrêmement puissant qui gagne beaucoup plus de Médailles Khan et de Médailles de samouraïs en défendant contre les cibles PNJ et augmente lordre public.",
+    "merchantItem_packageBundle_5845_desc": "Ce lot contient des objets déquipement et des gemmes de lensemble Reliques de la floraison nouvelle. Chaque objet déquipement de cet ensemble a été amélioré par le Technicus.",
+    "merchantItem_packageBundle_5845_name": "Reliques de la floraison nouvelle",
+    "merchantItem_packageBundle_5846_desc": "Ce lot contient des objets déquipement et des gemmes de lensemble Mystères de Kala. Chaque objet déquipement de cet ensemble a été amélioré par le Technicus.",
+    "merchantItem_packageBundle_5846_name": "Mystères de Kala"
   },
   "generic": {
     "activity": "Activité",

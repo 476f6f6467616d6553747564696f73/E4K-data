@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Aurinkotulen Ritari",
     "hero_unique_1642_desc": "Voimakas sankari, joka ansaitsee huomattavasti enemmän Khan ja Samurai-mitaleja puolustaessaan NPC-kohteita vastaan ja nostaa Yleisen järjestyksen.",
     "hero_unique_1647": "Aurinkosulan Suurmestari",
-    "hero_unique_1647_desc": "Äärimmäisen voimakas sankari, joka ansaitsee paljon enemmän Khan- ja Samurai-mitaaleja puolustaessaan NPC-kohteita vastaan ja nostaa yleistä järjestystä."
+    "hero_unique_1647_desc": "Äärimmäisen voimakas sankari, joka ansaitsee paljon enemmän Khan- ja Samurai-mitaaleja puolustaessaan NPC-kohteita vastaan ja nostaa yleistä järjestystä.",
+    "merchantItem_packageBundle_5845_desc": "Tämä paketti sisältää varusteet ja jalokivet Uuden kasvun artefaktit -sarjasta. Jokainen varuste tässä sarjassa on parannettu Teknikko-mestarin toimesta.",
+    "merchantItem_packageBundle_5845_name": "Uuden kasvun artefaktit",
+    "merchantItem_packageBundle_5846_desc": "Tämä paketti sisältää varusteita ja jalokiviä Kalan mysteerit -sarjasta. Jokainen varuste tässä sarjassa on parannettu Teknikolla.",
+    "merchantItem_packageBundle_5846_name": "Kalan mysteerit"
   },
   "generic": {
     "activity": "Toiminta",
@@ -27483,7 +27487,7 @@
     "questSeriesID_6005": "Linnoituksen Voima",
     "questSeriesID_6006": "Keikalin Yli",
     "questSeriesID_6007": "Kouluta armeija",
-    "questSeriesID_6008": "Piirityksen Työkalut",
+    "questSeriesID_6008": "Piiritystyökalut",
     "questSeriesID_6009": "Kolme Linnoitusta",
     "questSeriesID_6010": "Paja Jaderikkarit",
     "questSeriesID_6011": "Paja Jaden Nuolenkärkiä",

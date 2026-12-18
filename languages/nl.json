@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Zonnesmid Ridder",
     "hero_unique_1642_desc": "Krachtige held die aanzienlijk meer Khan en Samoerai-medailles verdient bij verdediging tegen NPC-doelen en verhoogt de Openbare orde.",
     "hero_unique_1647": "Zonnegloed Grootmeester",
-    "hero_unique_1647_desc": "Extreem krachtige held die veel meer Khan- en Samoerai-medailles verdient bij verdediging tegen NPC-doelen en verhoogt de openbare orde."
+    "hero_unique_1647_desc": "Extreem krachtige held die veel meer Khan- en Samoerai-medailles verdient bij verdediging tegen NPC-doelen en verhoogt de openbare orde.",
+    "merchantItem_packageBundle_5845_desc": "Deze bundel bevat uitrustingsstukken en edelstenen uit de set Artefacten van de nieuwe bloei. Elk uitrustingsstuk in deze set is verbeterd door de techneut.",
+    "merchantItem_packageBundle_5845_name": "Artefacten van de nieuwe bloei",
+    "merchantItem_packageBundle_5846_desc": "Deze bundel bevat uitrustingsstukken en edelstenen uit de Kalas mysterie-set. Elk uitrustingsstuk in deze set is verbeterd door de techneut.",
+    "merchantItem_packageBundle_5846_name": "Kalas mysterie"
   },
   "generic": {
     "activity": "Activiteit",
@@ -27483,7 +27487,7 @@
     "questSeriesID_6005": "Kracht van de Citadel",
     "questSeriesID_6006": "Over de Luchtspiegeling",
     "questSeriesID_6007": "Bouw een leger op",
-    "questSeriesID_6008": "Beleg Tuigen",
+    "questSeriesID_6008": "Belegerings Tuigen",
     "questSeriesID_6009": "Drie Vestingen",
     "questSeriesID_6010": "Smederij Jademessen",
     "questSeriesID_6011": "Smederij Jade Pijlpunten",

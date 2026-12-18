@@ -1,7 +1,7 @@
 {
-  "version": "791.RC.03",
-  "date": "04/12/2026 19:28:06",
+  "version": "791.RC.04",
+  "date": "14/12/2026 15:22:48",
   "included": {
-    "features": "Live,Oasis,-,Q1LTPE,SalesEffectsFixes_BerimondSupport,DonationEvent,BtHGachaRebalance,BtHToolFix,DecemberSales,DecemberSales_Effects,JadeRecruitmentEffectFix,L11UnitFix,JadeAllianceBuffCost,JadeJaimeFixes,JadeAllianceCoatFixes"
+    "features": "Live,Oasis,-,Q1LTPE,SalesEffectsFixes_BerimondSupport,DonationEvent,BtHGachaRebalance,BtHToolFix,DecemberSales,DecemberSales_Effects,JadeRecruitmentEffectFix,L11UnitFix,JadeAllianceBuffCost,JadeJaimeFixes,JadeAllianceCoatFixes,JadeRewardFix"
   }
 }

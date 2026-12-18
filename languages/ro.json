@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Războinic Forjă Solară",
     "hero_unique_1642_desc": "Erou puternic care câștigă semnificativ mai mult Khan și Medalii samurai când se apără împotriva țintelor NPC și crește Ordinea publică.",
     "hero_unique_1647": "Marele Maestru al Forjei Solare",
-    "hero_unique_1647_desc": "Erou extrem de puternic care câștigă mult mai multe Medalii Khan și medalii samurai când se apără împotriva țintelor NPC și crește ordinea publică."
+    "hero_unique_1647_desc": "Erou extrem de puternic care câștigă mult mai multe Medalii Khan și medalii samurai când se apără împotriva țintelor NPC și crește ordinea publică.",
+    "merchantItem_packageBundle_5845_desc": "Acest pachet conține articole echipament și pietre prețioase din setul Artifacte ale înfloririi noi. Fiecare articol echipament din acest set a fost îmbunătățit de Tehnicus.",
+    "merchantItem_packageBundle_5845_name": "Artifacte ale înfloririi noi",
+    "merchantItem_packageBundle_5846_desc": "Acest pachet conține articole echipament și pietre prețioase din setul Misterele lui Kala. Fiecare articol echipament din acest set a fost îmbunătățit de Tehnicus.",
+    "merchantItem_packageBundle_5846_name": "Misterele lui Kala"
   },
   "generic": {
     "activity": "Activitate",

@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "태양대장간 기사",
     "hero_unique_1642_desc": "NPC 목표에 대해 방어할 때 Khan과 사무라이 메달을 훨씬 더 많이 획득하고 치안을 높이는 강력한 영웅입니다.",
     "hero_unique_1647": "태양대장간의 대장인",
-    "hero_unique_1647_desc": "NPC 목표에 대해 방어할 때 칸 메달과 사무라이 메달을 훨씬 더 많이 획득하고 치안을 높이는 극도로 강력한 영웅입니다."
+    "hero_unique_1647_desc": "NPC 목표에 대해 방어할 때 칸 메달과 사무라이 메달을 훨씬 더 많이 획득하고 치안을 높이는 극도로 강력한 영웅입니다.",
+    "merchantItem_packageBundle_5845_desc": "이 번들에는 새 봉오리의 아티팩트 세트의 장비 아이템과 보석이 포함되어 있습니다. 이 세트의 각 장비 아이템은 테크니쿠스에 의해 개선되었습니다.",
+    "merchantItem_packageBundle_5845_name": "새 봉오리의 아티팩트",
+    "merchantItem_packageBundle_5846_desc": "이 번들에는 칼라의 신비 세트의 장비 아이템과 보석이 포함되어 있습니다. 이 세트의 각 장비 아이템은 테크니쿠스에 의해 개선되었습니다.",
+    "merchantItem_packageBundle_5846_name": "칼라의 신비"
   },
   "generic": {
     "activity": "활동",

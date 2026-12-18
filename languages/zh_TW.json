@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "太陽鍛造騎士",
     "hero_unique_1642_desc": "強大的英雄，在防禦NPC目標時獲得明顯更多的Khan和武士獎章，並提高公共秩序。",
     "hero_unique_1647": "太陽鍛造大師",
-    "hero_unique_1647_desc": "極其強大的英雄，在防守NPC目標時獲得更多的汗王獎章和武士獎章，並提高公共秩序。"
+    "hero_unique_1647_desc": "極其強大的英雄，在防守NPC目標時獲得更多的汗王獎章和武士獎章，並提高公共秩序。",
+    "merchantItem_packageBundle_5845_desc": "此禮包包含來自初綻之花藝品套裝的裝備物品和寶石。此套裝中的每件裝備物品都已由鑄匠師改進。",
+    "merchantItem_packageBundle_5845_name": "初綻之花藝品",
+    "merchantItem_packageBundle_5846_desc": "此禮包包含卡拉的神祕裝備套裝中的裝備物品和寶石。此套裝中的每件裝備物品都已由鑄匠師改進。",
+    "merchantItem_packageBundle_5846_name": "卡拉的神祕裝備"
   },
   "generic": {
     "activity": "活動",

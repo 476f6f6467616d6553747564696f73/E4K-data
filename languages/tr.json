@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Güneş Dövüş Şövalyesi",
     "hero_unique_1642_desc": "NPC hedeflere karşı savunma yaparken önemli ölçüde daha fazla Khan ve Samuray madalyaları kazanan ve Kamu düzenini artıran güçlü bir kahraman.",
     "hero_unique_1647": "Güneş Dövüş Ustası",
-    "hero_unique_1647_desc": "NPC hedeflere karşı savunma yaparken çok daha fazla Khan ve Samuray madalyaları kazanan ve kamu düzenini artıran son derece güçlü bir kahraman."
+    "hero_unique_1647_desc": "NPC hedeflere karşı savunma yaparken çok daha fazla Khan ve Samuray madalyaları kazanan ve kamu düzenini artıran son derece güçlü bir kahraman.",
+    "merchantItem_packageBundle_5845_desc": "Bu paket, Yeni filizlenme kalıntıları setinden ekipman ve kıymetli taşları içerir. Bu setteki her ekipman, Tekniker tarafından iyileştirilmiştir.",
+    "merchantItem_packageBundle_5845_name": "Yeni filizlenme kalıntıları",
+    "merchantItem_packageBundle_5846_desc": "Bu paket, Kalanın gizemleri setinden ekipman ve kıymetli taşları içerir. Bu setteki her ekipman, Tekniker tarafından iyileştirilmiştir.",
+    "merchantItem_packageBundle_5846_name": "Kalanın gizemleri"
   },
   "generic": {
     "activity": "Etkinlik",

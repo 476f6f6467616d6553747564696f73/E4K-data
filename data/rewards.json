@@ -157326,7 +157326,7 @@
     "addRareGlue": 650,
     "addEpicCobblestone": 250,
     "addLegendaryFabric": 20,
-    "constructionItemIDs": 1380
+    "constructionItemIDs": 1376
   },
   {
     "rewardID": 11927,
@@ -157339,7 +157339,7 @@
     "addRareGlue": 700,
     "addEpicCobblestone": 325,
     "addLegendaryFabric": 20,
-    "constructionItemIDs": 1380
+    "constructionItemIDs": 1376
   },
   {
     "rewardID": 11928,
@@ -157352,7 +157352,7 @@
     "addRareGlue": 700,
     "addEpicCobblestone": 400,
     "addLegendaryFabric": 20,
-    "constructionItemIDs": 1380
+    "constructionItemIDs": 1376
   },
   {
     "rewardID": 11929,
@@ -157365,7 +157365,7 @@
     "addRareGlue": 800,
     "addEpicCobblestone": 475,
     "addLegendaryFabric": 20,
-    "constructionItemIDs": 1380
+    "constructionItemIDs": 1377
   },
   {
     "rewardID": 11930,
@@ -157378,7 +157378,7 @@
     "addRareGlue": 900,
     "addEpicCobblestone": 550,
     "addLegendaryFabric": 20,
-    "constructionItemIDs": 1380
+    "constructionItemIDs": 1377
   },
   {
     "rewardID": 11931,
@@ -157391,7 +157391,7 @@
     "addRareGlue": 1000,
     "addEpicCobblestone": 625,
     "addLegendaryFabric": 25,
-    "constructionItemIDs": 1379
+    "constructionItemIDs": 1377
   },
   {
     "rewardID": 11932,
@@ -157404,7 +157404,7 @@
     "addRareGlue": 1100,
     "addEpicCobblestone": 625,
     "addLegendaryFabric": 30,
-    "constructionItemIDs": 1379
+    "constructionItemIDs": 1377
   },
   {
     "rewardID": 11933,
@@ -157417,7 +157417,7 @@
     "addRareGlue": 1200,
     "addEpicCobblestone": 475,
     "addLegendaryFabric": 35,
-    "constructionItemIDs": 1379
+    "constructionItemIDs": 1378
   },
   {
     "rewardID": 11934,
@@ -157430,7 +157430,7 @@
     "addRareGlue": 1300,
     "addEpicCobblestone": 550,
     "addLegendaryFabric": 40,
-    "constructionItemIDs": 1379
+    "constructionItemIDs": 1378
   },
   {
     "rewardID": 11935,
@@ -157443,7 +157443,7 @@
     "addRareGlue": 1400,
     "addEpicCobblestone": 625,
     "addLegendaryFabric": 45,
-    "constructionItemIDs": 1378
+    "constructionItemIDs": 1379
   },
   {
     "rewardID": 11936,
@@ -157456,7 +157456,7 @@
     "addRareGlue": 1900,
     "addEpicCobblestone": 850,
     "addLegendaryFabric": 50,
-    "constructionItemIDs": 1378
+    "constructionItemIDs": 1379
   },
   {
     "rewardID": 11937,
@@ -157469,7 +157469,7 @@
     "addRareGlue": 2400,
     "addEpicCobblestone": 1100,
     "addLegendaryFabric": 55,
-    "constructionItemIDs": 1377
+    "constructionItemIDs": 1379
   },
   {
     "rewardID": 11938,
@@ -157482,7 +157482,7 @@
     "addRareGlue": 3000,
     "addEpicCobblestone": 1350,
     "addLegendaryFabric": 65,
-    "constructionItemIDs": 1377
+    "constructionItemIDs": 1379
   },
   {
     "rewardID": 11939,
@@ -157496,7 +157496,7 @@
     "addRareGlue": 3600,
     "addEpicCobblestone": 1600,
     "addLegendaryFabric": 75,
-    "constructionItemIDs": 1377
+    "constructionItemIDs": 1380
   },
   {
     "rewardID": 11940,
@@ -157510,7 +157510,7 @@
     "addRareGlue": 4200,
     "addEpicCobblestone": 1850,
     "addLegendaryFabric": 85,
-    "constructionItemIDs": 1377
+    "constructionItemIDs": 1380
   },
   {
     "rewardID": 11941,
@@ -157524,7 +157524,7 @@
     "addRareGlue": 4800,
     "addEpicCobblestone": 2100,
     "addLegendaryFabric": 100,
-    "constructionItemIDs": 1376
+    "constructionItemIDs": 1380
   },
   {
     "rewardID": 11942,
@@ -157538,7 +157538,7 @@
     "addRareGlue": 5400,
     "addEpicCobblestone": 2350,
     "addLegendaryFabric": 115,
-    "constructionItemIDs": 1376
+    "constructionItemIDs": 1380
   },
   {
     "rewardID": 11943,
@@ -157552,7 +157552,7 @@
     "addRareGlue": 6000,
     "addEpicCobblestone": 2600,
     "addLegendaryFabric": 130,
-    "constructionItemIDs": 1376
+    "constructionItemIDs": 1380
   },
   {
     "rewardID": 11944,
@@ -157560,7 +157560,7 @@
     "comment2": "Jade Individual - Materials",
     "grantType": 2,
     "addJadeStone": 100,
-    "constructionItemIDs": 1385
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11945,
@@ -157568,7 +157568,7 @@
     "comment2": "Jade Individual - Materials",
     "grantType": 2,
     "addJadeStone": 120,
-    "constructionItemIDs": 1385
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11946,
@@ -157576,7 +157576,7 @@
     "comment2": "Jade Individual - Materials + TCI  (1)",
     "grantType": 2,
     "addJadeStone": 140,
-    "constructionItemIDs": 1384
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11947,
@@ -157584,7 +157584,7 @@
     "comment2": "Jade Individual - Materials + TCI  (1)",
     "grantType": 2,
     "addJadeStone": 160,
-    "constructionItemIDs": 1384
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11948,
@@ -157592,7 +157592,7 @@
     "comment2": "Jade Individual - Materials + TCI  (1)",
     "grantType": 2,
     "addJadeStone": 180,
-    "constructionItemIDs": 1384
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11949,
@@ -157600,7 +157600,7 @@
     "comment2": "Jade Individual - Materials + TCI  (1)",
     "grantType": 2,
     "addJadeStone": 200,
-    "constructionItemIDs": 1383
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11950,
@@ -157608,7 +157608,7 @@
     "comment2": "Jade Individual - Materials + TCI  (1)",
     "grantType": 2,
     "addJadeStone": 250,
-    "constructionItemIDs": 1383
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11951,
@@ -157616,7 +157616,7 @@
     "comment2": "Jade Individual - Materials + TCI  (1)",
     "grantType": 2,
     "addJadeStone": 300,
-    "constructionItemIDs": 1383
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11952,
@@ -157624,7 +157624,7 @@
     "comment2": "Jade Individual - Materials + TCI  (1)",
     "grantType": 2,
     "addJadeStone": 350,
-    "constructionItemIDs": 1382
+    "constructionItemIDs": 1381
   },
   {
     "rewardID": 11953,
@@ -157648,7 +157648,7 @@
     "comment2": "Jade Individual - Materials + TCI  (1)",
     "grantType": 2,
     "addJadeStone": 500,
-    "constructionItemIDs": 1381
+    "constructionItemIDs": 1382
   },
   {
     "rewardID": 11956,
@@ -157656,7 +157656,7 @@
     "comment2": "Jade Individual - Materials + TCI (2)",
     "grantType": 2,
     "addJadeStone": 550,
-    "constructionItemIDs": "1381#1375"
+    "constructionItemIDs": "1383#1371"
   },
   {
     "rewardID": 11957,
@@ -157664,7 +157664,7 @@
     "comment2": "Jade Individual - Materials + TCI (2)",
     "grantType": 2,
     "addJadeStone": 600,
-    "constructionItemIDs": "1381#1374"
+    "constructionItemIDs": "1383#1372"
   },
   {
     "rewardID": 11958,
@@ -157672,7 +157672,7 @@
     "comment2": "Jade Individual - Materials + TCI (2)",
     "grantType": 2,
     "addJadeStone": 750,
-    "constructionItemIDs": "1381#1373"
+    "constructionItemIDs": "1383#1373"
   },
   {
     "rewardID": 11959,
@@ -157680,7 +157680,7 @@
     "comment2": "Jade Individual - Materials + TCI (2)",
     "grantType": 2,
     "addJadeStone": 1000,
-    "constructionItemIDs": "1381#1373"
+    "constructionItemIDs": "1384#1373"
   },
   {
     "rewardID": 11960,
@@ -157688,7 +157688,7 @@
     "comment2": "Jade Individual - Materials + TCI (2)",
     "grantType": 2,
     "addJadeStone": 1250,
-    "constructionItemIDs": "1381#1372"
+    "constructionItemIDs": "1384#1374"
   },
   {
     "rewardID": 11961,
@@ -157696,7 +157696,7 @@
     "comment2": "Jade Individual - Materials + TCI (2)",
     "grantType": 2,
     "addJadeStone": 1500,
-    "constructionItemIDs": "1381#1372"
+    "constructionItemIDs": "1384#1374"
   },
   {
     "rewardID": 11962,
@@ -157704,7 +157704,7 @@
     "comment2": "Jade Individual - Materials + TCI (2)",
     "grantType": 2,
     "addJadeStone": 1750,
-    "constructionItemIDs": "1381#1372"
+    "constructionItemIDs": "1385#1374"
   },
   {
     "rewardID": 11963,
@@ -157712,7 +157712,7 @@
     "comment2": "Jade Individual - Materials + TCI (2)",
     "grantType": 2,
     "addJadeStone": 2000,
-    "constructionItemIDs": "1381#1371"
+    "constructionItemIDs": "1385#1375"
   },
   {
     "rewardID": 11964,

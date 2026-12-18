@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Cavaliere Forgia Solare",
     "hero_unique_1642_desc": "Eroe potente che guadagna significativamente più Khan e medaglie samurai quando si difende da obiettivi NPC e aumenta lOrdine pubblico.",
     "hero_unique_1647": "Gran Maestro della Fucina Solare",
-    "hero_unique_1647_desc": "Eroe estremamente potente che guadagna molte più medaglie Khan e medaglie samurai quando difende da obiettivi NPC e aumenta lordine pubblico."
+    "hero_unique_1647_desc": "Eroe estremamente potente che guadagna molte più medaglie Khan e medaglie samurai quando difende da obiettivi NPC e aumenta lordine pubblico.",
+    "merchantItem_packageBundle_5845_desc": "Questo bundle contiene oggetti di equipaggiamento e gemme dal set Artefatti della fioritura. Ogni oggetto di equipaggiamento in questo set è stato migliorato dal Tecnomante.",
+    "merchantItem_packageBundle_5845_name": "Artefatti della fioritura",
+    "merchantItem_packageBundle_5846_desc": "Questo bundle contiene oggetti di equipaggiamento e gemme dal set Misteri di Kala. Ogni oggetto di equipaggiamento in questo set è stato migliorato dal Tecnomante.",
+    "merchantItem_packageBundle_5846_name": "Misteri di Kala"
   },
   "generic": {
     "activity": "Attività",
