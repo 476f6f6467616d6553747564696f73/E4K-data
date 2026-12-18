@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Sonnenfeuer-Ritter",
     "hero_unique_1642_desc": "Mächtiger Held, der deutlich mehr Khan und Samuraimedaillen verdient, wenn er sich gegen NPC-Ziele verteidigt und die Öffentliche Ordnung erhöht.",
     "hero_unique_1647": "Sonnenfeuer-Großmeister",
-    "hero_unique_1647_desc": "Äußerst mächtiger Held, der viel mehr Khan- und Samuraimedaillen verdient, wenn er gegen NPC-Ziele verteidigt, und erhöht die öffentliche Ordnung."
+    "hero_unique_1647_desc": "Äußerst mächtiger Held, der viel mehr Khan- und Samuraimedaillen verdient, wenn er gegen NPC-Ziele verteidigt, und erhöht die öffentliche Ordnung.",
+    "merchantItem_packageBundle_5845_desc": "Dieses Paket enthält Ausrüstungsgegenstände und Edelsteine aus dem Set Artefakte der neuen Blüte. Jeder Ausrüstungsgegenstand in diesem Set wurde vom Technikus verbessert.",
+    "merchantItem_packageBundle_5845_name": "Artefakte der neuen Blüte",
+    "merchantItem_packageBundle_5846_desc": "Dieses Paket enthält Ausrüstungsgegenstände und Edelsteine aus dem Set „Kalas Geheimnisse&quot;. Jeder Ausrüstungsgegenstand in diesem Set wurde vom Technikus verbessert.",
+    "merchantItem_packageBundle_5846_name": "Kalas Geheimnisse"
   },
   "generic": {
     "activity": "Aktivität",
@@ -27483,7 +27487,7 @@
     "questSeriesID_6005": "Stärke der Zitadelle",
     "questSeriesID_6006": "Über die Fata Morgana",
     "questSeriesID_6007": "Eine Armee aufbauen",
-    "questSeriesID_6008": "Werkzeuge der Belagerung",
+    "questSeriesID_6008": "Belagerungswerkzeuge",
     "questSeriesID_6009": "Drei Festungen",
     "questSeriesID_6010": "Schmiede Jadeklingen",
     "questSeriesID_6011": "Schmiede Jadepfeilspitzen",

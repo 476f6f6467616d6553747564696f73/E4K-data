@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Rytier Slnečnej Kováčne",
     "hero_unique_1642_desc": "Mocný hrdina, ktorý získava výrazne viac Khan a Samurajské medaily pri obrane proti NPC cieľom a zvyšuje Verejný poriadok.",
     "hero_unique_1647": "Majster Slnečnej Kováčne",
-    "hero_unique_1647_desc": "Mimoriadne silný hrdina, ktorý získava oveľa viac medailí Khána a Samurajských medailí pri obrane proti cieľom NPC a zvyšuje verejný poriadok."
+    "hero_unique_1647_desc": "Mimoriadne silný hrdina, ktorý získava oveľa viac medailí Khána a Samurajských medailí pri obrane proti cieľom NPC a zvyšuje verejný poriadok.",
+    "merchantItem_packageBundle_5845_desc": "Tento balík obsahuje položky vybavenia a drahokamy zo sady Artefakty nového kvetu. Každá položka vybavenia v tejto sade bola vylepšená Technikusom.",
+    "merchantItem_packageBundle_5845_name": "Artefakty nového kvetu",
+    "merchantItem_packageBundle_5846_desc": "Tento balík obsahuje položky vybavenia a drahokamy zo sady Kaline tajomstvá. Každá položka vybavenia v tejto sade bola vylepšená Technikusom.",
+    "merchantItem_packageBundle_5846_name": "Kaline tajomstvá"
   },
   "generic": {
     "activity": "Činnosť",
@@ -27483,7 +27487,7 @@
     "questSeriesID_6005": "Sila Citadely",
     "questSeriesID_6006": "Cez Miraž",
     "questSeriesID_6007": "Zozbieraj armádu",
-    "questSeriesID_6008": "Nástroje Obliehania",
+    "questSeriesID_6008": "Obliehačné nástroje",
     "questSeriesID_6009": "Tri pevnosti",
     "questSeriesID_6010": "Kováčňa Jadeitových Mečov",
     "questSeriesID_6011": "Kováčňa Nefritové Hrotov",

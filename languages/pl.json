@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Rycerz Słonecznej Kuźni",
     "hero_unique_1642_desc": "Potężny bohater, który zarabia znacznie więcej Khan i Medali samurajów podczas obrony przed celami NPC i podnosi Porządek publiczny.",
     "hero_unique_1647": "Mistrz Słonecznej Kuźni",
-    "hero_unique_1647_desc": "Niezwykle potężny bohater, który zarabia znacznie więcej Medali Khana i Medali samurajów podczas obrony przed celami NPC i podnosi porządek publiczny."
+    "hero_unique_1647_desc": "Niezwykle potężny bohater, który zarabia znacznie więcej Medali Khana i Medali samurajów podczas obrony przed celami NPC i podnosi porządek publiczny.",
+    "merchantItem_packageBundle_5845_desc": "Ten pakiet zawiera elementy wyposażenia i klejnoty z zestawu Artefakty rozkwitającej przyrody. Każdy element wyposażenia w tym zestawie został ulepszony przez Technika.",
+    "merchantItem_packageBundle_5845_name": "Artefakty rozkwitającej przyrody",
+    "merchantItem_packageBundle_5846_desc": "Ten pakiet zawiera elementy wyposażenia i klejnoty z zestawu Tajemnice Kali. Każdy element wyposażenia w tym zestawie został ulepszony przez Technika.",
+    "merchantItem_packageBundle_5846_name": "Tajemnice Kali"
   },
   "generic": {
     "activity": "Działania",

@@ -1,5 +1,4 @@
 export interface Languages {
-    cs: Language;
     da: Language;
     de: Language;
     el: Language;
@@ -20965,6 +20964,10 @@ export interface Language {
         "merchantItem_packageBundle_2038_name": string;
         "merchantItem_packageBundle_2052_desc": string;
         "merchantItem_packageBundle_2052_name": string;
+        "merchantItem_packageBundle_5845_desc": string;
+        "merchantItem_packageBundle_5845_name": string;
+        "merchantItem_packageBundle_5846_desc": string;
+        "merchantItem_packageBundle_5846_name": string;
         "merchantItem_relicGem_2109_desc": string;
         "merchantItem_relicGem_2109_name": string;
         "merchantItem_relicGem_2187_desc": string;

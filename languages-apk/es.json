@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Caballero Forja Solar",
     "hero_unique_1642_desc": "Héroe poderoso que gana significativamente más Khan y medallas samuráis al defender contra objetivos NPC y aumenta el Orden público.",
     "hero_unique_1647": "Gran Maestro de la Forja Solar",
-    "hero_unique_1647_desc": "Héroe extremadamente poderoso que gana muchas más medallas Khan y medallas samuráis al defender contra objetivos NPC y aumenta el orden público."
+    "hero_unique_1647_desc": "Héroe extremadamente poderoso que gana muchas más medallas Khan y medallas samuráis al defender contra objetivos NPC y aumenta el orden público.",
+    "merchantItem_packageBundle_5845_desc": "Este paquete contiene objetos de equipo y gemas del conjunto Artefactos de la nueva floración. Cada objeto de equipo en este conjunto ha sido mejorado por el Técnicus.",
+    "merchantItem_packageBundle_5845_name": "Artefactos de la nueva floración",
+    "merchantItem_packageBundle_5846_desc": "Este paquete contiene objetos de equipo y gemas del conjunto Misterios de Kala. Cada objeto de equipo en este conjunto ha sido mejorado por el Técnicus.",
+    "merchantItem_packageBundle_5846_name": "Los misterios de Kala"
   },
   "generic": {
     "activity": "Actividad",

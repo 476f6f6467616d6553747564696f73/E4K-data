@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Sunforge Knight",
     "hero_unique_1642_desc": "Powerful hero who earns significantly more Khan and Samurai medals when defending against NPC targets and raises public order.",
     "hero_unique_1647": "Sunforge Grandmaster",
-    "hero_unique_1647_desc": "Extremely powerful hero who earns much more Khan and Samurai medals when defending against NPC targets and raises public order."
+    "hero_unique_1647_desc": "Extremely powerful hero who earns much more Khan and Samurai medals when defending against NPC targets and raises public order.",
+    "merchantItem_packageBundle_5845_desc": "This bundle contains equipment items and gems from the Artifacts of the New Bloom set. Each equipment item in this set has been improved by the technicus.",
+    "merchantItem_packageBundle_5845_name": "Artifacts of the New Bloom",
+    "merchantItem_packageBundle_5846_desc": "This bundle contains equipment items and gems from the Kalas Mysteries set. Each equipment item in this set has been improved by the technicus.",
+    "merchantItem_packageBundle_5846_name": "Kalas Mysteries"
   },
   "generic": {
     "activity": "Activity",
@@ -27483,7 +27487,7 @@
     "questSeriesID_6005": "Strength of the Citadel",
     "questSeriesID_6006": "Across the Mirage",
     "questSeriesID_6007": "Raise an Army",
-    "questSeriesID_6008": "Tools of Siege",
+    "questSeriesID_6008": "Siege Tools",
     "questSeriesID_6009": "Three Fortresses",
     "questSeriesID_6010": "Forge Jade Blades",
     "questSeriesID_6011": "Forge Jade Arrowheads",

@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Solsmed Ridder",
     "hero_unique_1642_desc": "Kraftig helt som tjener betydelig mer Khan og Samurai-medaljer når han forsvarer seg mot NPC-mål og øker Ro og orden.",
     "hero_unique_1647": "Solsmeds Stormester",
-    "hero_unique_1647_desc": "Ekstremt kraftig helt som tjener mye mer Khan- og Samurai-medaljer når han forsvarer seg mot NPC-mål og øker ro og orden."
+    "hero_unique_1647_desc": "Ekstremt kraftig helt som tjener mye mer Khan- og Samurai-medaljer når han forsvarer seg mot NPC-mål og øker ro og orden.",
+    "merchantItem_packageBundle_5845_desc": "Denne pakken inneholder utstyrsgjenstandene og edelsteiner fra settet Oppblomstringens artefakter. Hver utstyrsgjenstand i dette settet har blitt forbedret av Teknikus.",
+    "merchantItem_packageBundle_5845_name": "Oppblomstringens artefakter",
+    "merchantItem_packageBundle_5846_desc": "Denne bundelen inneholder utstyrsgjenstand og edelsteiner fra Kalas mysterier-settet. Hver utstyrsgjenstand i dette settet har blitt forbedret av Teknikus.",
+    "merchantItem_packageBundle_5846_name": "Kalas mysterier"
   },
   "generic": {
     "activity": "Aktivitet",
@@ -27483,7 +27487,7 @@
     "questSeriesID_6005": "Citadelens Styrke",
     "questSeriesID_6006": "Over Luftspeiling",
     "questSeriesID_6007": "Bygg en hær",
-    "questSeriesID_6008": "Belejringsverktøy",
+    "questSeriesID_6008": "Beleiringverktøy",
     "questSeriesID_6009": "Tre Festninger",
     "questSeriesID_6010": "Smie Jadeklingen",
     "questSeriesID_6011": "Smie Jade Pilespiss",

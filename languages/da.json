@@ -21495,7 +21495,11 @@
     "hero_unique_1642": "Solsmedens Ridder",
     "hero_unique_1642_desc": "Kraftig helt som tjener betydeligt mere Khan og Samuraimedaljer når han forsvarer sig mod NPC-mål og øger Offentlig orden.",
     "hero_unique_1647": "Solsmedens Stormester",
-    "hero_unique_1647_desc": "Ekstremt kraftig helt, der tjener meget mere Khan og Samuraimedaljer ved forsvar mod NPC-mål og øger offentlig orden."
+    "hero_unique_1647_desc": "Ekstremt kraftig helt, der tjener meget mere Khan og Samuraimedaljer ved forsvar mod NPC-mål og øger offentlig orden.",
+    "merchantItem_packageBundle_5845_desc": "Dette bundt indeholder stykker udstyr og ædelsten fra sættet Blomsterskuddets genstande. Hvert stykke udstyr i dette sæt er blevet forbedret af Ingeniøren.",
+    "merchantItem_packageBundle_5845_name": "Blomsterskuddets genstande",
+    "merchantItem_packageBundle_5846_desc": "Dette bundt indeholder stykker udstyr og ædelsten fra Kalas mysterier-sættet. Hvert stykke udstyr i dette sæt er blevet forbedret af Ingeniøren.",
+    "merchantItem_packageBundle_5846_name": "Kalas mysterier"
   },
   "generic": {
     "activity": "Aktivitet",
@@ -27483,7 +27487,7 @@
     "questSeriesID_6005": "Citadelens Styrke",
     "questSeriesID_6006": "Gennem Luftspejlingen",
     "questSeriesID_6007": "Opbyg en hær",
-    "questSeriesID_6008": "Belejringredskaber",
+    "questSeriesID_6008": "Belejringsredskaber",
     "questSeriesID_6009": "Tre fæstninger",
     "questSeriesID_6010": "Smedjen Jade Blade",
     "questSeriesID_6011": "Smedjen Jade Pilespidser",
